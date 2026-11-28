@@ -19,18 +19,23 @@ function BoardColumn({
   rows,
 }: {
   title: string;
-  rows: { id: string; label: string; dot: string }[];
+  rows: { id: string; label: string; chip: string; swatch: string }[];
 }) {
   if (rows.length === 0) return null;
   return (
     <div className="text-left">
-      <div className="mb-5 border-b-2 border-stone-300 pb-1 font-semibold uppercase tracking-wide opacity-60 dark:border-stone-600" style={{ fontSize: "0.42em" }}>
+      <div className="mb-5 font-semibold uppercase tracking-wide opacity-60" style={{ fontSize: "0.42em" }}>
         {title}
       </div>
-      <div className="space-y-5">
+      <div className="space-y-4">
         {rows.map((r) => (
-          <div key={r.id} className="flex items-center gap-4 whitespace-nowrap">
-            <span className={`h-[0.35em] w-[0.35em] shrink-0 rounded-full ${r.dot}`} />
+          // Chaque créneau = une grande ÉTIQUETTE colorée (couleur de la matière).
+          <div
+            key={r.id}
+            className={`flex items-center gap-4 whitespace-nowrap rounded-[0.35em] ${r.chip} font-bold shadow-sm`}
+            style={{ padding: "0.18em 0.45em" }}
+          >
+            <span className={`shrink-0 rounded-full ${r.swatch}`} style={{ height: "0.52em", width: "0.52em" }} />
             <span>{r.label}</span>
           </div>
         ))}
@@ -73,12 +78,15 @@ export function EDTView() {
       const lieu = recreLieu(date, s.start);
       if (lieu) label = `${label} · ${lieu}`;
     }
+    const c = disciplineColor(settings, s.disciplineId);
     return {
       id: s.id,
       start: s.start,
       time: `${h(s.start)} → ${h(s.end)}`,
       label,
-      dot: disciplineColor(settings, s.disciplineId).dot,
+      dot: c.dot,
+      chip: c.chip,
+      swatch: c.swatch,
     };
   });
 
@@ -167,14 +175,18 @@ export function EDTView() {
           ici.
         </div>
       ) : (
-        <div className="card divide-y divide-stone-100 dark:divide-stone-800">
+        <div className="space-y-2.5">
           {rows.map((r) => (
-            <div key={r.id} className="flex items-center gap-3 px-4 py-2.5">
-              <span className={`h-2.5 w-2.5 shrink-0 rounded-full ${r.dot}`} />
-              <span className="w-32 shrink-0 font-mono text-sm text-stone-500 dark:text-stone-400">
+            // Étiquette colorée (couleur de la matière), plus grande et lisible.
+            <div
+              key={r.id}
+              className={`flex items-center gap-3 rounded-2xl ${r.chip} px-3 py-3 shadow-sm ring-1 ring-black/5 dark:ring-white/10`}
+            >
+              <span className={`h-10 w-2 shrink-0 rounded-full ${r.swatch}`} />
+              <span className="w-28 shrink-0 font-mono text-base font-bold opacity-70">
                 {r.time}
               </span>
-              <span className="font-ecole text-2xl text-stone-800 dark:text-stone-100">
+              <span className="font-ecole text-3xl font-bold leading-tight">
                 {r.label}
               </span>
             </div>
