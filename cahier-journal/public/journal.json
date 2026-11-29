@@ -12827,7 +12827,7 @@
   },
   {
    "date": "2026-12-01",
-   "updatedAt": 1795861241559,
+   "updatedAt": 1795950124947,
    "info": {
     "effectifPrevu": 23,
     "presents": null,
@@ -12835,7 +12835,7 @@
     "absentsNames": "",
     "events": [],
     "rappels": [],
-    "devoirs": "FRANÇAIS : finir le fichier des pronoms si besoin ; nouvelle liste de mots pour lundi prochain. MATHS : savoir tracer les types de triangles. GÉO : revoir les villes de France (éval faite). HISTOIRE : relire « Les dieux de l'Égypte »."
+    "devoirs": "FRANÇAIS : apprendre la leçon sur l'adjectif (cahier bleu) ; nouvelle liste de mots pour lundi prochain. MATHS : savoir tracer les types de triangles. GÉO : revoir les villes de France (éval faite). HISTOIRE : relire « Les dieux de l'Égypte »."
    },
    "slots": [
     {
@@ -12897,45 +12897,64 @@
        "niveaux": [
         "classe"
        ],
-       "title": "Français (grammaire) — Les pronoms personnels (fichiers)",
-       "objectif": "Poursuivre les pronoms personnels sujets, à partir des fichiers Graphémo / « 1, 2, 3 Étude de la langue ».",
-       "competence": "Identifier et employer les pronoms personnels sujets ; CE2 : accord sujet-verbe.",
-       "competenceRef": "Programme de français du cycle 2 — BO n° 41 du 31 octobre 2024, domaine « grammaire et orthographe ».",
+       "title": "Français (grammaire) — L'adjectif (introduction / découverte)",
+       "objectif": "Découvrir l'adjectif qualificatif : le mot qui dit comment est le nom (sa qualité). CE1 : le repérer et le choisir. CE2 : commencer à l'accorder avec le nom (genre et nombre).",
+       "competence": "Identifier l'adjectif dans le groupe nominal et comprendre son rôle (qualifier le nom) ; CE2 : accorder l'adjectif en genre et en nombre.",
+       "competenceRef": "Programme de français du cycle 2 — BO n° 41 du 31 octobre 2024 (en vigueur rentrée 2025), domaine « grammaire et orthographe » : le groupe nominal, les classes de mots, les accords dans le groupe nominal.",
        "progPeriode": "P2",
        "progDomaine": "",
-       "progSequence": "Les pronoms personnels sujets",
-       "progSeance": "Séance — entraînement sur fichiers",
+       "progSequence": "L'adjectif",
+       "progSeance": "Séance 1 — Découverte",
        "progRef": "",
        "organisation": [
         "collectif",
-        "individuel"
+        "individuel",
+        "binôme"
        ],
        "roleEnseignant": [
+        "découverte",
+        "guidage",
         "étayage"
        ],
        "deroulement": [
         {
          "id": "m01f1",
-         "label": "Rappel (10 min)",
-         "note": "« Qui me rappelle ce qu'est un pronom personnel sujet ? »\n« On récite : je, tu, il, elle, on, nous, vous, ils, elles. »\n« Un garçon → il ; plusieurs filles → elles ; un garçon et une fille → ils. »\n« CE2 : le pronom commande la terminaison du verbe. »\n« On reprend nos fichiers. »\n(ardoise : je dis un groupe, ils écrivent le pronom.)"
+         "label": "Accroche — le jeu du « quel ballon ? » (15 min)",
+         "note": "« Aujourd'hui, on va apprendre un nouveau petit mot magique qui sert à décrire : l'adjectif. »\n« Regardez : je dis “un ballon”. Mais lequel ? Il y en a plein ! »\n« Comment je fais pour qu'on sache lequel ? J'ajoute un mot : un GROS ballon… un ballon ROUGE… un NOUVEAU ballon. »\n« Ces petits mots — gros, rouge, nouveau — disent COMMENT est le ballon. On les appelle des adjectifs. »\n« On regarde la vidéo de Canopé “Le rôle des adjectifs qualificatifs”. »\n(je projette le diaporama de découverte et je laisse les élèves proposer des adjectifs à l'oral.)"
         },
         {
          "id": "m01f2",
-         "label": "Travail sur fichiers (50 min)",
-         "note": "« Chacun prend son fichier (Graphémo / 1, 2, 3 ÉdL) à la bonne page. »\n« CE1 : repérer et remplacer par un pronom. »\n« CE2 : + accorder le verbe. »\n« Vous travaillez seuls ; je passe aider. »\n« Mise en commun au tableau à la fin. »\n(je prends un petit groupe fragile si besoin.)"
+         "label": "Recherche — « je découvre » (20 min)",
+         "note": "« Je vous donne la feuille “L'adjectif — je découvre” : les CE1 ont la partie de gauche, les CE2 la partie de droite. »\n« D'abord, dans chaque groupe de mots, vous cherchez l'adjectif, celui qui dit comment c'est. »\n« Le truc pour le trouver : je me demande “Comment est le nom ?” »\n« CE1 : vous entourez l'adjectif et vous reliez. CE2 : vous observez aussi ce qui change dans petit → petite → petits. »\n« Vous travaillez à deux, à voix basse ; je passe dans les rangs. »\n(je prends un petit groupe fragile autour de la table pour chercher ensemble.)"
+        },
+        {
+         "id": "m01f3",
+         "label": "Mise en commun & leçon (15 min)",
+         "note": "« On corrige ensemble : qui a trouvé l'adjectif dans “une grande maison” ? Comment est la maison ? »\n« Les CE2 nous montrent : quand le nom devient féminin, l'adjectif change — petit devient petite. »\n« On retient : l'adjectif dit COMMENT EST le nom ; pour le trouver, je demande “comment est le nom ?”. »\n« Je distribue la leçon à coller dans le cahier bleu ; on la lit ensemble. »\n« Les CE2 ont en plus l'encadré sur l'accord, en genre et en nombre. »\n(je colle le modèle au tableau et je surligne l'adjectif en violet.)"
+        },
+        {
+         "id": "m01f4",
+         "label": "Entraînement — fiches différenciées (25 min)",
+         "note": "« Maintenant, chacun sa fiche d'entraînement : les CE1 d'un côté, les CE2 de l'autre. »\n« Regardez bien : il y a un exemple déjà fait au début de chaque exercice, vous pouvez démarrer tout seuls. »\n« CE1 : vous repérez l'adjectif, vous reliez, vous complétez. »\n« CE2 : vous repérez ET vous accordez l'adjectif avec le nom. »\n« Celui qui a fini fait le DÉFI d'écriture tout en bas. »\n(je circule et je relance avec « comment est… ? » ceux qui bloquent.)"
+        },
+        {
+         "id": "m01f5",
+         "label": "Bilan (5 min)",
+         "note": "« Alors, c'est quoi un adjectif ? Oui : le mot qui dit comment est le nom. »\n« Quelle question je me pose pour le trouver ? Comment est le nom ? »\n« Donnez-moi un adjectif pour décrire notre classe. »\n« Ce soir, pour la semaine prochaine, vous apprenez la leçon de l'adjectif. »\n(je note les CE2 à revoir en APC sur l'accord de l'adjectif.)"
         }
        ],
-       "materiel": "Fichiers Graphémo / « 1, 2, 3 Étude de la langue » (pronoms) — fournis par l'enseignant. Vidéo (ci-dessous).",
-       "video": "https://www.youtube.com/watch?v=pf9gPUVvMm8",
-       "differenciation": "CE1 : repérer / remplacer. CE2 : + accord du verbe. Élèves fragiles : table des pronoms.",
-       "depassement": "",
-       "correction": "",
-       "obstacles": "Erreurs fréquentes : il/ils, elle/elles ; oubli d'accord au CE2. Remédiation : « un seul / plusieurs », épeler la terminaison.",
+       "materiel": "Diaporama de découverte (projeté) + feuille « je découvre » CE1/CE2 + leçon à coller (cahier bleu) + fiches d'exercices CE1/CE2. Vidéo (ci-dessous).",
+       "video": "https://lesfondamentaux.reseau-canope.fr/video/le-role-des-adjectifs-qualificatifs.html",
+       "differenciation": "CE1 : repérer / choisir l'adjectif (comment est le nom ?). CE2 : + accorder l'adjectif en genre et en nombre. Élèves fragiles : on cherche ensemble à l'oral avec la question « comment est… ? », corpus d'adjectifs affiché ; binôme CE1-CE2 possible pour l'entraide.",
+       "depassement": "Écrire un petit portrait (un personnage, un animal) avec plusieurs adjectifs bien choisis ; pour les CE2, bien les accorder.",
+       "correction": "1) un chat (noir), une (grande) maison, un ballon (rouge), une (jolie) fleur. Relier : soleil-jaune, neige-blanche, géant-grand. Accord CE2 : une petite souris, des murs gris, une chienne méchante ; au féminin : une grande fille, une vendeuse polie ; au pluriel : des fleurs jaunes.",
+       "obstacles": "Erreurs fréquentes : confondre l'adjectif avec le nom (entourer « maison » au lieu de « grande ») ; au CE2, oublier le -e du féminin ou le -s du pluriel. Remédiation rapide : revenir à la question « comment est le nom ? » ; faire dire le groupe au féminin / pluriel à l'oral avant d'écrire (« une » → j'ajoute le e ; « des » → j'ajoute le s).",
        "bilan": "",
        "aReprendre": "",
-       "devoirs": "",
+       "devoirs": "Apprendre la leçon sur l'adjectif (cahier bleu).",
        "notesProchaine": "",
-       "disciplineId": "francais"
+       "disciplineId": "francais",
+       "updatedAt": 1795950103464
       }
      ]
     },
