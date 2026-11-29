@@ -36,6 +36,8 @@ import {
 } from "../lib/progDisciplines";
 import { printArea } from "../lib/print";
 import { AutoTextarea, ChevronRight, Printer } from "./ui";
+import { PreviewModal } from "./PreviewModal";
+import { ProgressionP2 } from "./ProgressionP2";
 
 const NIVEAU_STYLE = {
   CE1: {
@@ -65,6 +67,7 @@ export function PlansView({ kind }: { kind: PlanKind }) {
   const [disciplineId, setDisciplineId] = useState(teaching[0]?.id ?? "");
   const [showBO, setShowBO] = useState(true);
   const [overview, setOverview] = useState(false);
+  const [showP2, setShowP2] = useState(false);
 
   const id = planId(kind, disciplineId);
   const stored = plans.find((p) => p.id === id);
@@ -220,6 +223,11 @@ export function PlansView({ kind }: { kind: PlanKind }) {
                 📖 BO
               </button>
             )}
+            {!isProg && (
+              <button onClick={() => setShowP2(true)} className="btn-outline py-1.5 text-xs" title="La progression réalisée de la Période 2, toutes matières (à imprimer / projeter)">
+                🗂️ Progression P2
+              </button>
+            )}
             <button onClick={() => printArea("print-plan")} className="btn-ghost px-2" title="Imprimer">
               <Printer />
             </button>
@@ -349,6 +357,20 @@ export function PlansView({ kind }: { kind: PlanKind }) {
                 ))}
               </div>
             ))}
+      </div>
+
+      {/* Progression P2 (réalisée) — toutes matières : aperçu + impression */}
+      {showP2 && (
+        <PreviewModal
+          title="Progression — Période 2 (toutes matières)"
+          onClose={() => setShowP2(false)}
+          onPrint={() => printArea("print-prog-p2")}
+        >
+          <ProgressionP2 />
+        </PreviewModal>
+      )}
+      <div id="print-prog-p2" className="print-area">
+        <ProgressionP2 />
       </div>
     </div>
   );

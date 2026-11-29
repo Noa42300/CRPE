@@ -35,6 +35,7 @@ import { RituelsPronomsLundi, RituelsPronomsMardi, RituelsPronomsLundi2, Rituels
 import { QuizOperations } from "./QuizOperations";
 import { DossierAutonomieCE1 } from "./DossierAutonomieCE1";
 import { FormesPhrasesDiapo, FormesPhrasesLecon, FormesPhrasesDecouverte, FicheFormesCE1, FicheFormesCE2, FicheRevisionTypesFormesCE1, FicheRevisionTypesFormesCE2, EvalTypesFormesCE1, EvalTypesFormesCE2 } from "./FormesDePhrases";
+import { AdjectifDiapo, AdjectifDecouverte, AdjectifLecon, FicheAdjectifCE1, FicheAdjectifCE2 } from "./Adjectif";
 import { NumerationDiapo, NumerationLecon, FicheNumerationCE1, FicheNumerationCE2, SuiteNombresDiapo, SuiteNombresLecon, SuiteNombresLeconX2, FicheSuiteCE1, FicheSuiteCE2, EvalCollectionCE1, EvalCollectionCE2, AtelierEchanges } from "./Numeration";
 import { EvalLettresCE1, EvalLettresCE2 } from "./EvalEcritureLettres";
 import { GeoVillesDiapo, GeoVillesLecon, GeoVillesExos, CarteVillesAApprendre, CarteVillesMuetteFiche, EvalVillesMersFiche } from "./GeoVillesFrance";
@@ -1467,6 +1468,14 @@ export function supportsForActivity(activityId: string): SupportFourni[] {
         { key: "tri-lecon", label: "Les types de triangles — Leçon à coller (cahier rouge)", node: <TrianglesTypesLecon /> },
         { key: "tri-ce1", label: "Les triangles — Fiche CE1 (reconnaître, angle droit, tracer)", node: <FicheTrianglesTypesCE1 /> },
         { key: "tri-ce2", label: "Les types de triangles — Fiche CE2 (rectangle/isocèle/équilatéral, tracer)", node: <FicheTrianglesTypesCE2 /> },
+      ];
+    case "m01fr":
+      return [
+        { key: "adj-diapo", label: "L'adjectif — Diaporama de découverte (à projeter, vraies photos)", node: <AdjectifDiapo /> },
+        { key: "adj-decouverte", label: "L'adjectif — Je découvre (double page CE1 / CE2, A4 paysage)", node: <AdjectifDecouverte /> },
+        { key: "adj-lecon", label: "L'adjectif — Leçon à coller (cahier bleu)", node: <AdjectifLecon /> },
+        { key: "adj-ce1", label: "L'adjectif — Fiche CE1 (repérer, choisir, compléter)", node: <FicheAdjectifCE1 /> },
+        { key: "adj-ce2", label: "L'adjectif — Fiche CE2 (repérer + accord en genre et nombre)", node: <FicheAdjectifCE2 /> },
       ];
     case "m01mu":
       return [
