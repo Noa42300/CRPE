@@ -21,6 +21,7 @@ export type ViewId =
   | "projets"
   | "edt"
   | "tableau"
+  | "pause"
   | "eleves"
   | "admin"
   | "search"
@@ -43,6 +44,7 @@ const ITEMS: { id: ViewId; label: string; icon: string }[] = [
   { id: "rituals", label: "Rituels", icon: "🔔" },
   { id: "projets", label: "Projets", icon: "🌍" },
   { id: "tableau", label: "Tableau", icon: "✏️" },
+  { id: "pause", label: "Pause active", icon: "🧘" },
   { id: "eleves", label: "Info élèves", icon: "🧑‍🎓" },
   { id: "admin", label: "Réunion / Admin", icon: "🗂️" },
   { id: "search", label: "Recherche", icon: "🔍" },
