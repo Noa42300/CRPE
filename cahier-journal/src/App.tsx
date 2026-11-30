@@ -27,6 +27,7 @@ import { RitualsView } from "./components/RitualsView";
 import { ProjetsView } from "./components/ProjetsView";
 import { EDTView } from "./components/EDTView";
 import { TableauView } from "./components/TableauView";
+import { PauseActive } from "./components/PauseActive";
 import { AdminView } from "./components/AdminView";
 import { LockScreen } from "./components/LockScreen";
 import { hasPin } from "./lib/lock";
@@ -128,6 +129,7 @@ export function App() {
             {view === "projets" && <ProjetsView />}
             {view === "edt" && <EDTView />}
             {view === "tableau" && <TableauView />}
+            {view === "pause" && <PauseActive />}
             {view === "eleves" && <InfoElevesView />}
             {view === "admin" && <AdminView />}
             {view === "search" && <SearchView onOpenDate={openDate} />}
