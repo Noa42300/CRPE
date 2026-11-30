@@ -26,6 +26,11 @@ import {
 
 const KEY = "cj_tableau";
 const PAD = 24; // marge intérieure (1.5rem) — comptée dans l'alignement
+// Nombre d'interlignes entre deux lignes d'écriture (hauteur de ligne). 4 =
+// réglure Seyès classique ; 3 = lignes plus rapprochées (moins d'espacement
+// vertical, demandé par l'enseignant). Doit rester synchronisé avec --group
+// passé au lignage (.seyes).
+const GROUP = 3;
 
 /** kind : "hl:#hex" (surlignage) · "col:#hex" (couleur) · "u" (souligné). */
 interface Mark {
@@ -232,7 +237,7 @@ export function TableauView() {
   };
 
   const il = Math.round(size * 0.34);
-  const lineHeight = il * 4;
+  const lineHeight = il * GROUP;
   // Marge du cahier : on ouvre une bande à gauche et on y trace une grande
   // ligne rouge verticale, pour que les élèves calent leur écriture dessus.
   const marginPad = Math.round(il * 2.6);
@@ -398,7 +403,7 @@ export function TableauView() {
           <div
             aria-hidden
             className="seyes font-ecole relative min-h-[60vh] text-stone-900"
-            style={{ ...typo, ["--il" as string]: `${il}px`, ["--seyes-shift" as string]: `${shiftPx}px` }}
+            style={{ ...typo, ["--il" as string]: `${il}px`, ["--group" as string]: `${GROUP}`, ["--seyes-shift" as string]: `${shiftPx}px` }}
           >
             {/* La marge : grande ligne rouge verticale (comme dans le cahier). */}
             <div aria-hidden style={{ position: "absolute", top: 0, bottom: 0, left: margeLineLeft, width: 3, background: "#e23b3b", pointerEvents: "none", zIndex: 0 }} />
