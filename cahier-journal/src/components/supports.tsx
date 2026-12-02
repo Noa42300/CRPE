@@ -1450,6 +1450,11 @@ export function supportsForActivity(activityId: string): SupportFourni[] {
       ];
     case "l07mu":
       return [
+        { key: "repro-ce1", label: "Reproduction de figures — Fiche CE1 (reproduire à l'identique sur quadrillage)", node: <FicheReproductionCE1 /> },
+        { key: "repro-ce2", label: "Reproduction de figures — Fiche CE2 (enveloppe, escalier, losange)", node: <FicheReproductionCE2 /> },
+      ];
+    case "l14mu":
+      return [
         { key: "tri-eval-ce1", label: "ÉVALUATION — Les triangles · CE1 (reconnaître, angle droit, tracer) + grille LSU", node: <EvalTrianglesCE1 /> },
         { key: "tri-eval-ce2", label: "ÉVALUATION — Les types de triangles · CE2 (propriétés, tracer) + grille LSU", node: <EvalTrianglesCE2 /> },
         { key: "tri-lecon-rappel", label: "Les types de triangles — Leçon (rappel avant l'éval)", node: <TrianglesTypesLecon /> },
