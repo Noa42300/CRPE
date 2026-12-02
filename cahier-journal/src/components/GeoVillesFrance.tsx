@@ -11,6 +11,7 @@ import { FRANCE_MAP } from "./carteFranceData";
 import { RoseDesVents } from "./CarteFrance";
 import { FicheModele, SectionBar, Exo } from "./ficheModele";
 import { LeconCahier, MotCle } from "./LeconCahier";
+import { GrilleLSU } from "./EvalEcritureLettres";
 
 const GEO = "#0e7490";
 const CURSIVE = "'Caveat','Comic Neue',cursive";
@@ -230,6 +231,12 @@ export function EvalVillesMersFiche() {
           <div style={{ fontFamily: CONSIGNE_FONT, fontSize: "9.5px", color: "#92400e", marginTop: "1mm" }}>Écris-les dans l'eau, au bon endroit.</div>
         </div>
       </div>
+      <GrilleLSU accent={GEO} competences={[
+        "Placer les grandes villes de France sur la carte",
+        "Se repérer avec les points cardinaux (nord / sud / est / ouest)",
+        "Situer Saint-Étienne (notre ville)",
+        "Bonus : nommer et situer les mers autour de la France",
+      ]} />
     </div>
   );
 }

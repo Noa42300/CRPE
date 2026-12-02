@@ -17,6 +17,8 @@ export interface Ressource {
   description: string;
   matieres: string[]; // "français","maths","qlm","anglais","eps","emc","arts","poésie","transversal"
   type: "séances" | "vidéos" | "fiches" | "officiel" | "outil";
+  /** "parents" → ressource à proposer AUX FAMILLES (sous-rubrique dédiée). */
+  public?: "parents";
 }
 
 export const RESSOURCES: Ressource[] = [
@@ -86,6 +88,20 @@ export const RESSOURCES: Ressource[] = [
   { nom: "Les fichiers des profs", cadre: "fiches exercices à imprimer primaire", type: "fiches",
     description: "Fiches et exercices à imprimer, toutes matières (plein d'exercices). ⚠ Lien à confirmer : recherche par nom en attendant l'URL exacte.",
     matieres: ["transversal", "français", "maths", "qlm"] },
+  { nom: "Maître Lucas", domaine: "maitrelucas.fr", cadre: "CP CE1 CE2", type: "vidéos",
+    description: "Vidéos de leçons très claires + cartes mentales et fiches GRATUITES (grammaire, conjugaison, maths) pour le cycle 2. Bibliothèque vidéo complète.",
+    matieres: ["français", "maths", "transversal"] },
+
+  /* --- Sous-rubrique « Pour les parents » (travail à la maison) --- */
+  { nom: "Cartable Fantastique", domaine: "cartablefantastique.fr", cadre: "", type: "outil", public: "parents",
+    description: "Exercices EN LIGNE gratuits (français surtout), accessibles — pensés aussi pour les enfants dys. À faire à la maison, classés par niveau de couleur.",
+    matieres: ["parents", "français"] },
+  { nom: "Logiciel éducatif", domaine: "logicieleducatif.fr", cadre: "CE1 CE2", type: "outil", public: "parents",
+    description: "Jeux et exercices en ligne gratuits (maths, français, logique) — parfait pour réviser à la maison en s'amusant.",
+    matieres: ["parents", "maths", "français"] },
+  { nom: "Maître Lucas (à la maison)", domaine: "maitrelucas.fr", cadre: "bibliothèque vidéo", type: "vidéos", public: "parents",
+    description: "Les mêmes vidéos de leçons, à revoir en famille le soir pour consolider (l'adjectif, les tables, etc.).",
+    matieres: ["parents", "français", "maths"] },
 ];
 
 export const MATIERES_RESSOURCE: { id: string; label: string }[] = [

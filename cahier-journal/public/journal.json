@@ -13211,27 +13211,409 @@
   {
    "date": "2026-12-07",
    "info": {
-    "effectifPrevu": 23,
-    "presents": null,
-    "absents": null,
-    "absentsNames": "",
     "rappels": [
      {
-      "id": "rap-20261207-ess-4-entretiens-9h15-10",
-      "texte": "ESS — 4 entretiens (9h15 · 10h00 · 10h45 · 11h30)",
-      "type": "reunion"
+      "heure": "08:20",
+      "texte": "Visite de la tutrice — de 8h20 à 10h10 (elle voit le rituel + la séance de français sur l'adjectif).",
+      "type": "rdv"
      },
      {
-      "id": "rap-20261207-vente-lire-demain-10-sem",
-      "texte": "Vente Lire Demain (−10%) — semaine du 7 au 11",
+      "heure": "14:00",
+      "texte": "Sortie CINÉMA — départ 14h (durée à confirmer : ajuster l'anglais et l'EPS selon l'heure de retour).",
       "type": "autre"
      }
     ],
-    "events": []
+    "devoirs": "MATHS : apprendre les tables de 7, 8 et 9. FRANÇAIS : apprendre la leçon sur l'adjectif. MATHS : apprendre la leçon sur les triangles."
    },
-   "slots": [],
-   "createdAt": 1790700000000,
-   "updatedAt": 1790700000010
+   "slots": [
+    {
+     "id": "slot-20261207-0",
+     "disciplineId": "autre",
+     "start": "08:20",
+     "end": "08:50",
+     "activities": [
+      {
+       "id": "l07rit",
+       "niveaux": [
+        "classe"
+       ],
+       "title": "Rituel du matin — écriture (cahier d'écriture) + calcul mental (tables)",
+       "objectif": "Soigner le geste d'écriture (cahier d'écriture) et automatiser les tables de multiplication (calcul mental différencié CE1/CE2).",
+       "competence": "Écrire en cursive avec une bonne tenue ; mémoriser et restituer les tables de multiplication.",
+       "competenceRef": "Programmes du cycle 2 — écriture (geste graphique) et calcul (tables de multiplication).",
+       "progPeriode": "P2",
+       "progDomaine": "",
+       "progSequence": "Rituels",
+       "progSeance": "",
+       "progRef": "",
+       "organisation": [
+        "individuel",
+        "collectif"
+       ],
+       "roleEnseignant": [
+        "étayage",
+        "correction"
+       ],
+       "deroulement": [
+        {
+         "id": "l07r1",
+         "label": "Écriture — cahier d'écriture (15 min)",
+         "note": "« On sort le cahier d'écriture, on se tient bien : dos droit, pieds à plat, je tiens bien mon crayon. »\n« On repasse d'abord le modèle en l'air avec le doigt, puis on écrit la ligne. »\n« On écrit lentement et proprement : on reste sur la ligne, on respecte la taille des lettres. »\n« Celui qui a une page non terminée la finit d'abord. »\n« Je passe dans les rangs corriger la tenue du crayon et poser le modèle. »\n(je cible 2-3 élèves pour la tenue du crayon.)"
+        },
+        {
+         "id": "l07r2",
+         "label": "Calcul mental — tables (10 min)",
+         "note": "« Maintenant l'ardoise et le feutre. On va réviser les tables. »\n« CE1 : les tables de 2 et de 4. CE2 : les tables de 5 et de 6. »\n« Je dis un calcul, vous écrivez juste le résultat, et vous levez l'ardoise au signal. »\n« On corrige à chaque fois : qui peut me dire combien font 4 fois 6 ? »\n« On se concentre, on ne montre pas sa réponse avant le signal. »\n(je note qui hésite pour y revenir en APC.)"
+        }
+       ],
+       "materiel": "Cahier d'écriture, modèles du jour. Ardoises et feutres pour le calcul mental. ➜ Possibilité d'une pause active de 2 min (vue « Pause active ») avant d'enchaîner le français.",
+       "video": "",
+       "differenciation": "Écriture : lignage adapté / guidage de la main pour les élèves fragiles. Calcul mental : CE1 tables de 2 et 4 ; CE2 tables de 5 et 6 ; table de multiplication affichée en appui pour ceux qui en ont besoin.",
+       "depassement": "Écriture : copier une courte phrase. Calcul mental : petites questions « à l'envers » (dans 24, combien de fois 4 ?).",
+       "correction": "Calcul mental corrigé au fil de l'eau (ardoises levées). CE1 : 2,4,6,8… / 4,8,12,16… CE2 : 5,10,15… / 6,12,18…",
+       "obstacles": "Erreurs fréquentes : confondre deux tables, écrire le calcul au lieu du résultat ; tenue du crayon crispée. Remédiation : réciter la table à voix basse, s'appuyer sur la table affichée ; corriger la prise du crayon (3 doigts).",
+       "bilan": "",
+       "aReprendre": "",
+       "devoirs": "",
+       "notesProchaine": "",
+       "disciplineId": "autre",
+       "updatedAt": 1796201707979
+      }
+     ]
+    },
+    {
+     "id": "slot-20261207-1",
+     "disciplineId": "francais",
+     "start": "08:50",
+     "end": "10:10",
+     "activities": [
+      {
+       "id": "l07fr",
+       "niveaux": [
+        "classe"
+       ],
+       "title": "Français (grammaire) — L'adjectif (consolidation)",
+       "objectif": "Consolider l'adjectif : le reconnaître dans le groupe nominal et l'employer. CE1 : repérer / colorier / souligner l'adjectif, en ajouter à une phrase. CE2 : écrire des phrases avec adjectif en accordant en genre et en nombre.",
+       "competence": "Identifier l'adjectif et son rôle (qualifier le nom) ; CE2 : accorder l'adjectif en genre et en nombre dans le groupe nominal.",
+       "competenceRef": "Programme de français du cycle 2 — BO n° 41 du 31 octobre 2024 (en vigueur rentrée 2025), domaine « grammaire et orthographe » : le groupe nominal, les classes de mots, les accords dans le groupe nominal.",
+       "progPeriode": "P2",
+       "progDomaine": "",
+       "progSequence": "L'adjectif",
+       "progSeance": "Séance 2 — Consolidation",
+       "progRef": "",
+       "organisation": [
+        "collectif",
+        "individuel",
+        "autonomie"
+       ],
+       "roleEnseignant": [
+        "guidage",
+        "étayage",
+        "autonomie"
+       ],
+       "deroulement": [
+        {
+         "id": "l07f1",
+         "label": "Vérifier que la leçon est apprise — interrogation orale (5 min)",
+         "note": "« On commence par vérifier votre leçon apprise à la maison : qui peut me dire ce qu'est un adjectif ? »\n« Oui : l'adjectif dit COMMENT EST le nom, il lui donne une qualité. »\n« Quelle question je me pose pour le trouver ? “Comment est le nom ?” »\n« Chacun à son tour : fais-moi une phrase en rajoutant un adjectif à un nom. »\n« Très bien : “un chien” → “un gros chien noir”. On voit que l'adjectif décrit. »\n(je interroge surtout ceux dont je veux vérifier la leçon.)"
+        },
+        {
+         "id": "l07f2",
+         "label": "Vidéo Maître Lucas — se remettre dans le bain (5 min)",
+         "note": "« On regarde une petite vidéo de Maître Lucas sur l'adjectif pour bien se remettre dans le bain. »\n« Écoutez bien : qu'est-ce que l'adjectif apporte au nom ? »\n« Ouvrez l'œil sur les exemples. »\n« Après la vidéo, vous me redites une chose que vous avez retenue. »\n(je projette la vidéo ; je mets sur pause pour faire reformuler si besoin.)"
+        },
+        {
+         "id": "l07f3",
+         "label": "Objectif du jour (2 min)",
+         "note": "« Aujourd'hui, on va s'entraîner sur l'adjectif. »\n« Objectif : les CE1, vous allez repérer, colorier, souligner les adjectifs et en rajouter dans des phrases. »\n« Les CE2, vous irez plus loin : écrire vos propres phrases avec des adjectifs, et je serai très attentif à l'accord (masculin/féminin, singulier/pluriel). »\n« On sort le fichier et le crayon. »\n(j'écris l'objectif au tableau.)"
+        },
+        {
+         "id": "l07f4",
+         "label": "Exercices différenciés — 1, 2, 3 Étude de la langue (50 min)",
+         "note": "« Les CE2, vous êtes en autonomie totale : vous faites les exercices du fichier, vous vous relisez, vous vérifiez bien vos accords. »\n« Les CE1, on fait les premiers exercices ensemble : je lis la consigne, vous suivez avec le doigt sur votre fichier. »\n« Exercice 1 : on repère et on souligne l'adjectif ; montrez-moi du doigt l'adjectif avant d'écrire. »\n« Ensuite vous continuez seuls : colorier les adjectifs, en rajouter dans la phrase. »\n« Celui qui a terminé prend le coloriage magique des classes de mots. »\n(je lance les CE1 puis je circule ; je surveille l'accord chez les CE2.)"
+        },
+        {
+         "id": "l07f5",
+         "label": "Clôture — reverbalisation (8 min)",
+         "note": "« On s'arrête, on repose les crayons. »\n« Alors, qu'est-ce qu'on a travaillé aujourd'hui ? Oui : l'adjectif. »\n« Qui me redit ce qu'est un adjectif et comment on le trouve ? »\n« Un CE2 nous rappelle : quand le nom est au féminin ou au pluriel, qu'est-ce qui se passe pour l'adjectif ? »\n« Bravo : il s'accorde. On range le fichier. »\n(je redis les points clés et je note ce qui est à retravailler.)"
+        }
+       ],
+       "materiel": "Fichier « 1, 2, 3 Étude de la langue » (l'adjectif) — fourni par l'enseignant. Vidéo Maître Lucas (ci-dessous). Coloriage magique « les classes de mots » pour les élèves rapides. Leçon de l'adjectif (rappel). ➜ Pause active 2 min possible avant/après.",
+       "video": "https://www.youtube.com/watch?v=CoFoz-mIHrg",
+       "differenciation": "CE1 : les premiers exercices sont expliqués par le maître, l'élève suit la consigne avec le doigt ; tâches = repérer, colorier, souligner, ajouter un adjectif. CE2 : autonomie totale, écriture de phrases avec adjectifs ; vigilance accrue sur l'accord en genre et en nombre. Rapides : coloriage magique des classes de mots.",
+       "depassement": "Écrire un petit portrait (un personnage, un animal) avec plusieurs adjectifs bien choisis et, pour les CE2, bien accordés.",
+       "correction": "Adjectif = mot qui dit comment est le nom. CE1 : souligner les adjectifs, en ajouter (ex. une ... maison → une grande/jolie maison). CE2 : accord — une petite souris, des murs gris, une chienne méchante ; au féminin : une grande fille ; au pluriel : des fleurs jaunes.",
+       "obstacles": "Erreurs fréquentes : confondre l'adjectif avec le nom ; au CE2, oublier le -e du féminin ou le -s du pluriel. Remédiation : revenir à la question « comment est le nom ? » ; faire dire le groupe au féminin / pluriel à l'oral avant d'écrire.",
+       "bilan": "",
+       "aReprendre": "",
+       "devoirs": "",
+       "notesProchaine": "",
+       "disciplineId": "francais",
+       "updatedAt": 1796201707979
+      }
+     ]
+    },
+    {
+     "id": "slot-20261207-2",
+     "disciplineId": "recreation",
+     "start": "10:10",
+     "end": "10:40",
+     "activities": [
+      {
+       "id": "l07rec",
+       "niveaux": [
+        "classe"
+       ],
+       "title": "Récréation",
+       "organisation": [],
+       "roleEnseignant": [],
+       "niveaux2": [],
+       "deroulement": [],
+       "disciplineId": "recreation",
+       "updatedAt": 1796201707979
+      }
+     ]
+    },
+    {
+     "id": "slot-20261207-3",
+     "disciplineId": "maths",
+     "start": "10:40",
+     "end": "11:30",
+     "activities": [
+      {
+       "id": "l07mu",
+       "niveaux": [
+        "classe"
+       ],
+       "title": "Maths (géométrie) — Évaluation : les types de triangles",
+       "objectif": "Évaluer la reconnaissance et le tracé des triangles. CE1 : reconnaître un triangle, repérer l'angle droit, tracer. CE2 : nommer les types (rectangle, isocèle, équilatéral), connaître leurs propriétés, tracer.",
+       "competence": "Reconnaître, nommer et tracer des triangles ; connaître leurs propriétés (côtés égaux, angle droit).",
+       "competenceRef": "Programme de mathématiques du cycle 2 — BO n° 41 du 31 octobre 2024, « espace et géométrie » : reconnaître, nommer, décrire et tracer des figures planes.",
+       "progPeriode": "P2",
+       "progDomaine": "",
+       "progSequence": "Les triangles",
+       "progSeance": "Évaluation",
+       "progRef": "",
+       "organisation": [
+        "individuel"
+       ],
+       "roleEnseignant": [
+        "observation",
+        "correction"
+       ],
+       "deroulement": [
+        {
+         "id": "l07m1",
+         "label": "Présentation de l'évaluation (5 min)",
+         "note": "« Aujourd'hui, petite évaluation sur les triangles — c'est pour voir ce que vous savez déjà, pas de panique. »\n« Chacun a sa feuille : les CE1 la feuille CE1, les CE2 la feuille CE2. »\n« On lit bien chaque consigne avant de répondre ; je la relis à voix haute pour tout le monde. »\n« On a sa règle et son crayon bien taillé pour les tracés. »\n« On travaille seul et en silence, on ne regarde pas la feuille du voisin. »\n(je distribue et je lis les consignes une à une.)"
+        },
+        {
+         "id": "l07m2",
+         "label": "Passation (35 min)",
+         "note": "« C'est parti, vous pouvez commencer. »\n« Pour tracer, on pose bien la règle et on relie les points lentement. »\n« Si vous bloquez sur une question, passez à la suivante et revenez après. »\n« Celui qui a terminé se relit et vérifie ses tracés à l'équerre. »\n« Je passe sans aider sur le fond ; je m'assure juste que la consigne est comprise. »\n(j'observe qui est en réussite / en difficulté pour remplir la grille de compétences.)"
+        },
+        {
+         "id": "l07m3",
+         "label": "Ramassage & retour (10 min)",
+         "note": "« On repose les crayons, je ramasse les feuilles. »\n« On fait un petit retour à l'oral : quel est le triangle qui a un angle droit ? »\n« Les CE2 : un triangle qui a 3 côtés égaux, comment s'appelle-t-il ? »\n« On verra la correction ensemble une prochaine fois. »\n(je range les copies par niveau pour la correction et le report LSU.)"
+        }
+       ],
+       "materiel": "Feuilles d'évaluation CE1 et CE2 (ci-dessous, avec grille de compétences LSU). Règle, crayon, équerre. Leçon des triangles en rappel. ➜ Pause active 2 min possible avant de commencer.",
+       "video": "",
+       "differenciation": "CE1 : reconnaître / repérer l'angle droit / tracer un triangle. CE2 : nommer les types, propriétés, tracer un triangle rectangle et un isocèle. Élèves fragiles : lecture des consignes à voix haute, temps un peu allongé.",
+       "depassement": "CE2 rapides : tracer un triangle équilatéral et coder les 3 côtés égaux.",
+       "correction": "Triangle = 3 côtés, 3 sommets. Rectangle = un angle droit. Isocèle = 2 côtés égaux. Équilatéral = 3 côtés égaux. Les tracés sont valides si la règle est utilisée et l'angle droit / les côtés égaux sont codés.",
+       "obstacles": "Erreurs fréquentes : confondre isocèle et équilatéral ; penser qu'un triangle rectangle a 2 angles droits ; tracer à main levée. Remédiation : compter les marques (′) des côtés égaux, vérifier l'angle droit à l'équerre, toujours tracer à la règle.",
+       "bilan": "",
+       "aReprendre": "",
+       "devoirs": "",
+       "notesProchaine": "",
+       "disciplineId": "maths",
+       "updatedAt": 1796201707979
+      }
+     ]
+    },
+    {
+     "id": "slot-20261207-4",
+     "disciplineId": "cantine",
+     "start": "11:30",
+     "end": "13:30",
+     "activities": [
+      {
+       "id": "l07rep",
+       "niveaux": [
+        "classe"
+       ],
+       "title": "Pause méridienne",
+       "organisation": [],
+       "roleEnseignant": [],
+       "deroulement": [],
+       "disciplineId": "cantine",
+       "updatedAt": 1796201707979
+      }
+     ]
+    },
+    {
+     "id": "slot-20261207-5",
+     "disciplineId": "anglais",
+     "start": "13:30",
+     "end": "14:00",
+     "activities": [
+      {
+       "id": "l07ang",
+       "niveaux": [
+        "classe"
+       ],
+       "title": "English — Winter story « The Mitten » (séance courte avant le cinéma)",
+       "objectif": "Réactiver l'album « The Mitten » : comprendre l'histoire, nommer les animaux et quelques mots de l'hiver, participer à un jeu d'écoute.",
+       "competence": "Comprendre un court récit en anglais ; mémoriser et réemployer un corpus de mots (animaux, hiver).",
+       "competenceRef": "Programmes 2018/2020 — langue vivante (anglais), cycle 2 : comprendre l'oral, répéter, participer à de courts échanges.",
+       "progPeriode": "P2",
+       "progDomaine": "",
+       "progSequence": "Winter — The Mitten",
+       "progSeance": "Suite",
+       "progRef": "",
+       "organisation": [
+        "collectif"
+       ],
+       "roleEnseignant": [
+        "guidage"
+       ],
+       "deroulement": [
+        {
+         "id": "l07a1",
+         "label": "Warm up & rappel de l'histoire (10 min)",
+         "note": "« Hello everyone! How are you today? »\n« On se rappelle l'histoire de The Mitten : qui se cache dans la moufle ? »\n« On nomme les animaux en anglais avec les flashcards : the mouse, the rabbit, the fox… »\n« Repeat after me! »\n(je montre les flashcards, les élèves répètent.)"
+        },
+        {
+         "id": "l07a2",
+         "label": "Jeu d'écoute & corpus (20 min)",
+         "note": "« On joue : je dis un animal en anglais, vous le montrez / vous faites le geste. »\n« It's cold! On mime qu'on a froid. »\n« On place les animaux dans l'ordre de l'histoire. »\n« Very good! On chante / on redit les mots de l'hiver. »\n(court jeu d'écoute ; je valorise la participation orale. Séance courte car cinéma à 14h.)"
+        }
+       ],
+       "materiel": "Flashcards The Mitten (animaux, hiver), diaporama et corpus (ci-dessous, cahier violet). Séance volontairement courte (cinéma à 14h).",
+       "video": "",
+       "differenciation": "Appui sur les gestes et les images ; les CE2 peuvent produire une courte phrase (It's a …), les CE1 nomment / répètent.",
+       "depassement": "Réemployer une structure simple : « The … is in the mitten. »",
+       "correction": "Animaux : mouse, rabbit / bunny, hedgehog, owl, fox, bear. Hiver : cold, snow, mitten.",
+       "obstacles": "Erreurs fréquentes : prononciation, timidité à l'oral. Remédiation : répétition chorale puis individuelle, appui sur le geste et l'image.",
+       "bilan": "",
+       "aReprendre": "",
+       "devoirs": "",
+       "notesProchaine": "",
+       "disciplineId": "anglais",
+       "updatedAt": 1796201707979
+      }
+     ]
+    },
+    {
+     "id": "slot-20261207-6",
+     "disciplineId": "autre",
+     "start": "14:00",
+     "end": "15:40",
+     "activities": [
+      {
+       "id": "l07cine",
+       "niveaux": [
+        "classe"
+       ],
+       "title": "Sortie — Cinéma (départ 14h)",
+       "objectif": "Sortie culturelle au cinéma (horaire de retour à confirmer).",
+       "competence": "",
+       "competenceRef": "",
+       "progPeriode": "P2",
+       "progDomaine": "",
+       "progSequence": "",
+       "progSeance": "",
+       "progRef": "",
+       "organisation": [
+        "collectif"
+       ],
+       "roleEnseignant": [],
+       "deroulement": [
+        {
+         "id": "l07c1",
+         "label": "Sortie cinéma",
+         "note": "Départ 14h. Vérifier la liste des élèves, les autorisations, l'accompagnement. Trace écrite possible au retour (cahier cinéma). Durée à confirmer : ajuster l'EPS selon l'heure de retour."
+        }
+       ],
+       "materiel": "Cahier cinéma. Liste des présents, autorisations de sortie, accompagnateurs.",
+       "video": "",
+       "differenciation": "",
+       "depassement": "",
+       "correction": "",
+       "obstacles": "",
+       "bilan": "",
+       "aReprendre": "",
+       "devoirs": "",
+       "notesProchaine": "",
+       "disciplineId": "autre",
+       "updatedAt": 1796201707979
+      }
+     ]
+    },
+    {
+     "id": "slot-20261207-7",
+     "disciplineId": "eps",
+     "start": "15:40",
+     "end": "16:15",
+     "activities": [
+      {
+       "id": "l07eps",
+       "niveaux": [
+        "classe"
+       ],
+       "title": "EPS — Jeux collectifs : ballon prisonnier / épervier (avec variables)",
+       "objectif": "Poursuivre les jeux collectifs en les complexifiant par des variables (coopérer, s'opposer, respecter la règle). Si le retour du cinéma le permet.",
+       "competence": "Coopérer et s'opposer dans un jeu collectif ; respecter et faire respecter les règles.",
+       "competenceRef": "Programmes 2018/2020 — EPS cycle 2 : conduire et maîtriser un affrontement collectif.",
+       "progPeriode": "P2",
+       "progDomaine": "",
+       "progSequence": "Jeux collectifs",
+       "progSeance": "Suite + variables",
+       "progRef": "",
+       "organisation": [
+        "collectif",
+        "ateliers"
+       ],
+       "roleEnseignant": [
+        "guidage",
+        "observation"
+       ],
+       "deroulement": [
+        {
+         "id": "l07e1",
+         "label": "Échauffement & rappel des règles (8 min)",
+         "note": "« On s'échauffe : trottine, change de direction au signal. »\n« On rappelle les règles du ballon prisonnier et de l'épervier : on touche doucement, pas au visage. »\n« Le signal d'arrêt, c'est le sifflet : on teste une fois. »\n« On rappelle les équipes / les rôles. »\n(je vérifie le terrain et le matériel.)"
+        },
+        {
+         "id": "l07e2",
+         "label": "Jeux avec VARIABLES (22 min)",
+         "note": "« Aujourd'hui, on ajoute une règle pour jouer ensemble : au ballon prisonnier, il faut faire au moins UNE passe avant de tirer. »\n« On ne touche qu'en dessous de la ceinture ; un prisonnier est délivré s'il attrape une passe. »\n« Pour l'épervier, on met 2 éperviers au départ et on rétrécit le couloir. »\n« On change les variables en cours de jeu pour relancer. »\n(je régule, j'observe la coopération ; cf. fiche terrain « Variables à travailler ».)"
+        },
+        {
+         "id": "l07e3",
+         "label": "Retour au calme & bilan (5 min)",
+         "note": "« On s'arrête, on respire, on boit. »\n« Qu'est-ce qui a changé avec la règle de la passe ? Oui : on joue plus en équipe. »\n« On range le matériel ensemble. »\n(bilan court ; je félicite les comportements coopératifs.)"
+        }
+       ],
+       "materiel": "Ballons en mousse, dossards, plots. Fiches terrain « 2 ateliers 6c6 » et « l'épervier » avec le bloc VARIABLES (ci-dessous). ➜ Séance à adapter selon l'heure de retour du cinéma.",
+       "video": "",
+       "differenciation": "Rôles variés (joueur, arbitre, marqueur) ; variables pour complexifier (passes imposées, couloir rétréci) ou simplifier (plus d'espace, moins d'éperviers).",
+       "depassement": "Tenir le rôle d'arbitre et faire respecter la nouvelle règle.",
+       "correction": "",
+       "obstacles": "Erreurs fréquentes : tirer trop fort / au visage, garder le ballon. Remédiation : règle « sous la ceinture », passe obligatoire, rappel du signal d'arrêt.",
+       "bilan": "",
+       "aReprendre": "",
+       "devoirs": "",
+       "notesProchaine": "",
+       "disciplineId": "eps",
+       "updatedAt": 1796201707979
+      }
+     ]
+    }
+   ],
+   "updatedAt": 1796201707979
   },
   {
    "date": "2026-12-08",

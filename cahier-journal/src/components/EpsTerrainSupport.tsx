@@ -15,6 +15,7 @@ export interface EpsFiche {
   titre: string;
   sousTitre: string;
   dispositif: string[];
+  variables?: string[]; // variables à travailler (complexifier / simplifier le jeu)
   active: string[];
   passive: string[];
   affective: string[];
@@ -296,6 +297,15 @@ export function EpsTerrainSupport(fiche?: EpsFiche): ReactNode {
         </ul>
       </div>
 
+      {data.variables && data.variables.length > 0 && (
+        <div style={{ marginBottom: "3mm", border: `1.5px dashed ${ORANGE}`, borderRadius: 8, padding: "2mm 3mm", background: "#fff7ed" }}>
+          <div style={{ fontSize: 13, fontWeight: 800, color: ORANGE, marginBottom: "1mm" }}>Variables à travailler (complexifier / relancer)</div>
+          <ul style={{ margin: 0, paddingLeft: "5mm", fontSize: 12, lineHeight: 1.5 }}>
+            {data.variables.map((v, i) => <li key={i}>{v}</li>)}
+          </ul>
+        </div>
+      )}
+
       <div style={{ fontSize: 13, fontWeight: 800, color: ORANGE, marginBottom: "1.5mm" }}>Sécurité</div>
       <div style={{ display: "flex", gap: "3mm" }}>
         <Sec titre="Active" couleur="#16a34a" points={data.active} />
@@ -318,6 +328,13 @@ export function EpsSportCo6v6() {
       "On joue ~8 min, puis les équipes TOURNENT (celles de l'atelier 1 vont à l'atelier 2).",
       "Je suis l'arbitre d'un terrain, un élève « responsable » compte les points de l'autre.",
     ],
+    variables: [
+      "Ballon prisonnier — on doit faire au moins 1 PASSE avant de tirer (puis 2, puis 3) : ça oblige à coopérer.",
+      "Ballon prisonnier — on ne touche qu'EN DESSOUS DE LA CEINTURE (sécurité + précision) ; un prisonnier est délivré s'il attrape une passe d'un camarade.",
+      "Passe à 10 — garder le ballon 3 s maximum ; marquer au bout de 10 passes réussies (adapter : 5, puis 8).",
+      "Faire varier le TERRAIN (plus petit = plus de duels) et le nombre de BALLONS (2 ballons = plus intense).",
+      "Ajouter un DÉFENSEUR / une zone interdite pour gêner les passes.",
+    ],
     active: ["Échauffement (course, passes) avant de jouer.", "Règles dites et redites : on ne pousse pas, on ne tire pas fort au visage.", "Signal d'arrêt unique (sifflet) testé avant.", "On s'hydrate entre deux rotations."],
     passive: ["2 terrains bien séparés, dégagés, sans obstacle.", "Zones et prisons délimitées aux plots.", "Ballons en mousse pour le prisonnier.", "Pas de joueur derrière les lignes de fond."],
     affective: ["Équipes équilibrées, mixtes.", "On change les équipes à chaque rotation pour mélanger.", "On encourage, on ne se moque pas d'une maladresse.", "Chacun touche le ballon : règle « tout le monde a joué »."],
@@ -336,6 +353,14 @@ export function EpsEpervier() {
       "L'épervier crie « Épervier, épervier, sortez ! » : tous traversent vers la maison 2 sans se faire toucher.",
       "Touché = on devient épervier à son tour (variante : on devient une « statue » qui touche sans bouger).",
       "On rejoue jusqu'à ce qu'il ne reste presque plus de joueurs. Aucun ballon, aucun dossard nécessaire.",
+    ],
+    variables: [
+      "Augmenter le nombre d'ÉPERVIERS au départ (1 → 2 → 3) : la traversée devient plus difficile.",
+      "RÉTRÉCIR le couloir de traversée (plus serré = plus de duels d'évitement).",
+      "Éperviers « à deux » : ils doivent se tenir par la main pour toucher (coopérer).",
+      "Imposer un DÉPLACEMENT particulier sur une zone (cloche-pied, pas chassés, à reculons).",
+      "Varier le SIGNAL de départ (au mot, au sifflet, au geste) : travail de l'écoute et de la réactivité.",
+      "Variante « statue » : touché = je deviens une statue qui touche sans bouger les pieds.",
     ],
     active: ["Échauffement (course, changements de direction) avant de jouer.", "On touche doucement (main dans le dos), on ne pousse pas, on n'attrape pas les vêtements.", "Signal d'arrêt unique (sifflet) testé avant.", "On s'hydrate entre deux parties."],
     passive: ["Grand rectangle dégagé, sans obstacle, loin des murs.", "Maisons (refuges) bien délimitées aux plots.", "Un seul sens de traversée à la fois.", "Trousse de secours à portée."],

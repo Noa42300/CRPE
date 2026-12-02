@@ -19,7 +19,8 @@ import { ProblemeRituelLundi, ProblemeRituelMardi } from "./ProblemeRituel";
 import { ProblemeBandesLundiCE1, ProblemeBandesLundiCE2, ProblemeBandesMardiCE1, ProblemeBandesMardiCE2 } from "./ProblemeBandes";
 import { FluenceDiapo, FluenceLecon, FluenceFicheCE1, FluenceFicheCE2 } from "./FluenceLecture";
 import { PronomsDiapo, PronomsLecon, FichePronomsCE1, FichePronomsCE2 } from "./PronomsPersonnels";
-import { QuadriDiapo, QuadriLecon, FicheQuadriCE1, FicheQuadriCE2, TrianglesTypesDiapo, TrianglesTypesLecon, FicheTrianglesTypesCE1, FicheTrianglesTypesCE2, FicheTrianglesBonusCE1, FicheTrianglesBonusCE2 } from "./GeoFormes";
+import { QuadriDiapo, QuadriLecon, FicheQuadriCE1, FicheQuadriCE2, TrianglesTypesDiapo, TrianglesTypesLecon, FicheTrianglesTypesCE1, FicheTrianglesTypesCE2, FicheTrianglesBonusCE1, FicheTrianglesBonusCE2, EvalTrianglesCE1, EvalTrianglesCE2 } from "./GeoFormes";
+import { FicheColoriageClasses } from "./ColoriageMagiqueClasses";
 import { EgypteDieuxDiapo, EgypteDieuxLecon, EgypteDieuxExos } from "./EgypteDieux";
 import { EpsSportCo6v6, EpsEpervier } from "./EpsTerrainSupport";
 import { LireCarteLecon, FicheLireCarte } from "./GeoLireCarte";
@@ -1439,6 +1440,29 @@ export function supportsForActivity(activityId: string): SupportFourni[] {
         { key: "tri-lecon", label: "Les types de triangles — Leçon à coller (cahier rouge)", node: <TrianglesTypesLecon /> },
         { key: "tri-ce1", label: "Les triangles — Fiche CE1 (reconnaître, angle droit, tracer)", node: <FicheTrianglesTypesCE1 /> },
         { key: "tri-ce2", label: "Les types de triangles — Fiche CE2 (rectangle/isocèle/équilatéral, tracer)", node: <FicheTrianglesTypesCE2 /> },
+      ];
+    case "l07fr":
+      return [
+        { key: "adj-lecon-rappel", label: "L'adjectif — Leçon à coller (rappel, cahier bleu)", node: <AdjectifLecon /> },
+        { key: "adj-coloriage", label: "Coloriage magique — les classes de mots (déterminant/nom/adjectif) · pour les rapides", node: <FicheColoriageClasses /> },
+        { key: "adj-ce1", label: "L'adjectif — Fiche CE1 (si besoin, en plus du fichier 1,2,3 Étude de la langue)", node: <FicheAdjectifCE1 /> },
+        { key: "adj-ce2", label: "L'adjectif — Fiche CE2 (accord en genre et nombre · si besoin)", node: <FicheAdjectifCE2 /> },
+      ];
+    case "l07mu":
+      return [
+        { key: "tri-eval-ce1", label: "ÉVALUATION — Les triangles · CE1 (reconnaître, angle droit, tracer) + grille LSU", node: <EvalTrianglesCE1 /> },
+        { key: "tri-eval-ce2", label: "ÉVALUATION — Les types de triangles · CE2 (propriétés, tracer) + grille LSU", node: <EvalTrianglesCE2 /> },
+        { key: "tri-lecon-rappel", label: "Les types de triangles — Leçon (rappel avant l'éval)", node: <TrianglesTypesLecon /> },
+      ];
+    case "l07ang":
+      return [
+        { key: "ang-diapo", label: "English — Winter story « The Mitten » (à projeter, jeux)", node: <AnglaisHiverDiapo /> },
+        { key: "ang-corpus", label: "English — Winter words (corpus à coller, cahier violet)", node: <AnglaisHiverCorpus /> },
+      ];
+    case "l07eps":
+      return [
+        { key: "eps-6v6", label: "EPS — Jeux collectifs : 2 ateliers 6 contre 6 + VARIABLES (schémas + sécurité)", node: <EpsSportCo6v6 /> },
+        { key: "eps-epervier", label: "EPS — L'épervier + VARIABLES (schéma de terrain + sécurité)", node: <EpsEpervier /> },
       ];
     case "l23rit":
       return [
