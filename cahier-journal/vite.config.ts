@@ -28,8 +28,8 @@ export default defineConfig({
         description:
           "Cahier journal personnel d'enseignant — local, privé et hors ligne.",
         lang: "fr",
-        theme_color: "#c9481f",
-        background_color: "#faf4ec",
+        theme_color: "#1f3a63",
+        background_color: "#f5f6f8",
         display: "standalone",
         start_url: "./",
         scope: "./",
