@@ -19,7 +19,7 @@ import { ProblemeRituelLundi, ProblemeRituelMardi } from "./ProblemeRituel";
 import { ProblemeBandesLundiCE1, ProblemeBandesLundiCE2, ProblemeBandesMardiCE1, ProblemeBandesMardiCE2 } from "./ProblemeBandes";
 import { FluenceDiapo, FluenceLecon, FluenceFicheCE1, FluenceFicheCE2 } from "./FluenceLecture";
 import { PronomsDiapo, PronomsLecon, FichePronomsCE1, FichePronomsCE2 } from "./PronomsPersonnels";
-import { QuadriDiapo, QuadriLecon, FicheQuadriCE1, FicheQuadriCE2, TrianglesTypesDiapo, TrianglesTypesLecon, FicheTrianglesTypesCE1, FicheTrianglesTypesCE2, FicheTrianglesBonusCE1, FicheTrianglesBonusCE2, EvalTrianglesCE1, EvalTrianglesCE2 } from "./GeoFormes";
+import { QuadriDiapo, QuadriLecon, FicheQuadriCE1, FicheQuadriCE2, TrianglesTypesDiapo, TrianglesTypesLecon, FicheTrianglesTypesCE1, FicheTrianglesTypesCE2, FicheTrianglesBonusCE1, FicheTrianglesBonusCE2, EvalTrianglesCE1, EvalTrianglesCE2, FicheReproductionCE1, FicheReproductionCE2 } from "./GeoFormes";
 import { FicheColoriageClasses } from "./ColoriageMagiqueClasses";
 import { EgypteDieuxDiapo, EgypteDieuxLecon, EgypteDieuxExos } from "./EgypteDieux";
 import { EpsSportCo6v6, EpsEpervier } from "./EpsTerrainSupport";
