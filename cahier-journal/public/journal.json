@@ -13385,51 +13385,53 @@
        "niveaux": [
         "classe"
        ],
-       "title": "Maths (géométrie) — Évaluation : les types de triangles",
-       "objectif": "Évaluer la reconnaissance et le tracé des triangles. CE1 : reconnaître un triangle, repérer l'angle droit, tracer. CE2 : nommer les types (rectangle, isocèle, équilatéral), connaître leurs propriétés, tracer.",
-       "competence": "Reconnaître, nommer et tracer des triangles ; connaître leurs propriétés (côtés égaux, angle droit).",
-       "competenceRef": "Programme de mathématiques du cycle 2 — BO n° 41 du 31 octobre 2024, « espace et géométrie » : reconnaître, nommer, décrire et tracer des figures planes.",
+       "title": "Maths (géométrie) — Reproduire une figure sur quadrillage",
+       "objectif": "Reproduire une figure à l'identique sur un quadrillage : repérer les sommets, compter les carreaux, tracer à la règle. CE1 : figures simples (carré, triangle, maison). CE2 : figures avec diagonales et lignes obliques.",
+       "competence": "Reproduire une figure sur quadrillage en respectant les mesures (carreaux) ; utiliser la règle.",
+       "competenceRef": "Programme de mathématiques du cycle 2 — BO n° 41 du 31 octobre 2024, « espace et géométrie » : reproduire des figures sur quadrillage.",
        "progPeriode": "P2",
        "progDomaine": "",
-       "progSequence": "Les triangles",
-       "progSeance": "Évaluation",
+       "progSequence": "Géométrie — reproduction de figures",
+       "progSeance": "Séance — reproduire sur quadrillage",
        "progRef": "",
        "organisation": [
+        "collectif",
         "individuel"
        ],
        "roleEnseignant": [
-        "observation",
-        "correction"
+        "guidage",
+        "étayage",
+        "autonomie"
        ],
        "deroulement": [
         {
          "id": "l07m1",
-         "label": "Présentation de l'évaluation (5 min)",
-         "note": "« Aujourd'hui, petite évaluation sur les triangles — c'est pour voir ce que vous savez déjà, pas de panique. »\n« Chacun a sa feuille : les CE1 la feuille CE1, les CE2 la feuille CE2. »\n« On lit bien chaque consigne avant de répondre ; je la relis à voix haute pour tout le monde. »\n« On a sa règle et son crayon bien taillé pour les tracés. »\n« On travaille seul et en silence, on ne regarde pas la feuille du voisin. »\n(je distribue et je lis les consignes une à une.)"
+         "label": "Découverte collective (10 min)",
+         "note": "« Aujourd'hui on va REPRODUIRE des figures : refaire exactement la même, au bon endroit. »\n« Au tableau, je montre un modèle sur le quadrillage. Comment faire pour le refaire pareil ? »\n« On repère d'abord les sommets, puis on COMPTE les carreaux entre deux sommets. »\n« On trace toujours à la règle, trait par trait. »\n« On vérifie à la fin : ma figure est-elle exactement comme le modèle ? »\n(je fais reproduire une figure simple au tableau avec un élève.)"
         },
         {
          "id": "l07m2",
-         "label": "Passation (35 min)",
-         "note": "« C'est parti, vous pouvez commencer. »\n« Pour tracer, on pose bien la règle et on relie les points lentement. »\n« Si vous bloquez sur une question, passez à la suivante et revenez après. »\n« Celui qui a terminé se relit et vérifie ses tracés à l'équerre. »\n« Je passe sans aider sur le fond ; je m'assure juste que la consigne est comprise. »\n(j'observe qui est en réussite / en difficulté pour remplir la grille de compétences.)"
+         "label": "Entraînement différencié (30 min)",
+         "note": "« Chacun sa fiche : les CE1 d'un côté, les CE2 de l'autre. »\n« À gauche le modèle, à droite le quadrillage vide : vous reproduisez à droite. »\n« On compte bien les carreaux avant de tracer, et on utilise la règle. »\n« Celui qui a fini vérifie en superposant du regard, puis prend la figure suivante. »\n« Je passe aider ceux qui ont du mal à compter les carreaux. »\n(CE1 : carré, triangle rectangle, maison. CE2 : enveloppe, escalier, losange avec axes.)"
         },
         {
          "id": "l07m3",
-         "label": "Ramassage & retour (10 min)",
-         "note": "« On repose les crayons, je ramasse les feuilles. »\n« On fait un petit retour à l'oral : quel est le triangle qui a un angle droit ? »\n« Les CE2 : un triangle qui a 3 côtés égaux, comment s'appelle-t-il ? »\n« On verra la correction ensemble une prochaine fois. »\n(je range les copies par niveau pour la correction et le report LSU.)"
+         "label": "Bilan (5 min)",
+         "note": "« On s'arrête. Qu'est-ce qui est important pour bien reproduire ? »\n« Oui : compter les carreaux et tracer à la règle. »\n« Qu'est-ce qui était le plus difficile ? Les lignes obliques (en biais) ? »\n« On range le matériel. »\n(je repère qui aura besoin d'y revenir.)"
         }
        ],
-       "materiel": "Feuilles d'évaluation CE1 et CE2 (ci-dessous, avec grille de compétences LSU). Règle, crayon, équerre. Leçon des triangles en rappel. ➜ Pause active 2 min possible avant de commencer.",
+       "materiel": "Fiches de reproduction CE1 et CE2 (modèle + quadrillage vide, ci-dessous). Règle, crayon bien taillé. ➜ Pause active 2 min possible avant de commencer.",
        "video": "",
-       "differenciation": "CE1 : reconnaître / repérer l'angle droit / tracer un triangle. CE2 : nommer les types, propriétés, tracer un triangle rectangle et un isocèle. Élèves fragiles : lecture des consignes à voix haute, temps un peu allongé.",
-       "depassement": "CE2 rapides : tracer un triangle équilatéral et coder les 3 côtés égaux.",
-       "correction": "Triangle = 3 côtés, 3 sommets. Rectangle = un angle droit. Isocèle = 2 côtés égaux. Équilatéral = 3 côtés égaux. Les tracés sont valides si la règle est utilisée et l'angle droit / les côtés égaux sont codés.",
-       "obstacles": "Erreurs fréquentes : confondre isocèle et équilatéral ; penser qu'un triangle rectangle a 2 angles droits ; tracer à main levée. Remédiation : compter les marques (′) des côtés égaux, vérifier l'angle droit à l'équerre, toujours tracer à la règle.",
+       "differenciation": "CE1 : figures simples à angles droits (carré, triangle, maison) ; aide au comptage des carreaux. CE2 : figures avec diagonales et lignes obliques (enveloppe, escalier, losange).",
+       "depassement": "Inventer sa propre figure sur un quadrillage et la faire reproduire par un camarade.",
+       "correction": "La figure est juste si le nombre de carreaux entre chaque sommet est respecté et si les traits sont faits à la règle.",
+       "obstacles": "Erreurs fréquentes : mal compter les carreaux, tracer à main levée, oublier une ligne oblique. Remédiation : marquer d'abord les sommets au crayon (en comptant), puis relier à la règle.",
        "bilan": "",
        "aReprendre": "",
        "devoirs": "",
        "notesProchaine": "",
        "disciplineId": "maths",
-       "updatedAt": 1796201707979
+       "updatedAt": 1796202650494
       }
      ]
     },
@@ -13613,7 +13615,7 @@
      ]
     }
    ],
-   "updatedAt": 1796201707979
+   "updatedAt": 1796202650494
   },
   {
    "date": "2026-12-08",
@@ -13695,23 +13697,81 @@
   },
   {
    "date": "2026-12-14",
+   "updatedAt": 1796202650494,
    "info": {
-    "effectifPrevu": 23,
-    "presents": null,
-    "absents": null,
-    "absentsNames": "",
     "rappels": [
      {
-      "id": "rap-ppms-1412",
-      "texte": "PPMS risque majeur — exercice",
+      "heure": "10:00",
+      "texte": "EXERCICE PPMS — risque majeur (cf. calendrier école). Revoir le protocole avec les élèves.",
       "type": "securite"
+     },
+     {
+      "texte": "Maths : ÉVALUATION des types de triangles (déplacée du 7 décembre).",
+      "type": "autre"
      }
     ],
-    "events": []
+    "devoirs": ""
    },
-   "slots": [],
-   "createdAt": 1790600000000,
-   "updatedAt": 1790600000003
+   "slots": [
+    {
+     "id": "slot-20261214-0",
+     "disciplineId": "maths",
+     "start": "10:40",
+     "end": "11:30",
+     "activities": [
+      {
+       "id": "l14mu",
+       "niveaux": [
+        "classe"
+       ],
+       "title": "Maths (géométrie) — Évaluation : les types de triangles",
+       "objectif": "Évaluer la reconnaissance et le tracé des triangles (reportée du 7 déc). CE1 : reconnaître, angle droit, tracer. CE2 : types, propriétés, tracer.",
+       "competence": "Reconnaître, nommer et tracer des triangles ; connaître leurs propriétés.",
+       "competenceRef": "Programme de mathématiques du cycle 2 — BO n° 41 du 31 octobre 2024, « espace et géométrie ».",
+       "progPeriode": "P2",
+       "progDomaine": "",
+       "progSequence": "Les triangles",
+       "progSeance": "Évaluation",
+       "progRef": "",
+       "organisation": [
+        "individuel"
+       ],
+       "roleEnseignant": [
+        "observation",
+        "correction"
+       ],
+       "deroulement": [
+        {
+         "id": "l14m1",
+         "label": "Présentation (5 min)",
+         "note": "« Aujourd'hui l'évaluation sur les triangles qu'on avait préparée. Pas de panique, c'est pour voir ce que vous savez. »\n« Chacun sa feuille : CE1 et CE2. On lit bien chaque consigne. »\n« On a sa règle, son crayon et son équerre pour les tracés. »\n« On travaille seul, en silence. »\n(je distribue et relis les consignes.)"
+        },
+        {
+         "id": "l14m2",
+         "label": "Passation (35 min)",
+         "note": "« C'est parti. Pour tracer, on pose bien la règle et on relie lentement. »\n« Si on bloque, on passe et on revient après. »\n« Celui qui a fini se relit et vérifie l'angle droit à l'équerre. »\n« Je passe sans aider sur le fond. »\n(j'observe pour remplir la grille de compétences LSU.)"
+        },
+        {
+         "id": "l14m3",
+         "label": "Ramassage (5 min)",
+         "note": "« On repose les crayons, je ramasse. »\n« Petit retour oral : le triangle avec un angle droit, c'est le triangle… ? »\n« On verra la correction ensemble. »\n(je range les copies par niveau pour le report LSU.)"
+        }
+       ],
+       "materiel": "Feuilles d'évaluation CE1 et CE2 (avec grille LSU, ci-dessous). Règle, crayon, équerre.",
+       "video": "",
+       "differenciation": "CE1 : reconnaître / angle droit / tracer. CE2 : types, propriétés, tracer rectangle + isocèle. Fragiles : lecture des consignes, temps allongé.",
+       "depassement": "CE2 rapides : tracer un équilatéral et coder les côtés égaux.",
+       "correction": "Rectangle = un angle droit · isocèle = 2 côtés égaux · équilatéral = 3 côtés égaux. Tracés valides à la règle, codages présents.",
+       "obstacles": "Confondre isocèle/équilatéral ; croire que le rectangle a 2 angles droits. Remédiation : compter les marques des côtés égaux, vérifier à l'équerre.",
+       "bilan": "",
+       "aReprendre": "",
+       "devoirs": "",
+       "notesProchaine": "",
+       "disciplineId": "maths"
+      }
+     ]
+    }
+   ]
   },
   {
    "date": "2026-12-18",

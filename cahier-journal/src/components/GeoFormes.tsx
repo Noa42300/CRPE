@@ -860,3 +860,60 @@ export function EvalTrianglesCE2() {
     </EvalFrame>
   );
 }
+
+/* ======================================================================
+ * REPRODUCTION DE FIGURES sur quadrillage (CE1 / CE2).
+ * Modèle à gauche, quadrillage vide à droite (reproduire à l'identique).
+ * ==================================================================== */
+function GrilleModele({ w, h, lignes }: { w: number; h: number; lignes: [number, number][][] }) {
+  return (
+    <div style={{ ...QUADRILLAGE, width: `${w}mm`, height: `${h}mm`, position: "relative", overflow: "hidden" }}>
+      <svg viewBox={`0 0 ${w} ${h}`} width={`${w}mm`} height={`${h}mm`} style={{ position: "absolute", inset: 0 }}>
+        {lignes.map((pl, i) => (
+          <polyline key={i} points={pl.map((p) => p.join(",")).join(" ")} fill="none" stroke="#0f172a" strokeWidth="0.9" strokeLinejoin="round" strokeLinecap="round" />
+        ))}
+      </svg>
+    </div>
+  );
+}
+function Repro({ n, w, h, lignes }: { n: number; w: number; h: number; lignes: [number, number][][] }) {
+  return (
+    <div style={{ marginBottom: "3mm" }}>
+      <div style={{ fontSize: "13px", fontWeight: 800, fontFamily: CONSIGNE_FONT, marginBottom: "1mm" }}>
+        {n}. <b>Reproduis</b> la figure à l'identique sur le quadrillage de droite (compte bien les carreaux).
+      </div>
+      <div style={{ display: "flex", gap: "9mm", alignItems: "flex-start" }}>
+        <div>
+          <div style={{ fontSize: "10px", color: "#64748b", fontFamily: CONSIGNE_FONT, marginBottom: "0.5mm" }}>Modèle</div>
+          <GrilleModele w={w} h={h} lignes={lignes} />
+        </div>
+        <div>
+          <div style={{ fontSize: "10px", color: "#64748b", fontFamily: CONSIGNE_FONT, marginBottom: "0.5mm" }}>À reproduire</div>
+          <div style={{ ...QUADRILLAGE, width: `${w}mm`, height: `${h}mm` }} />
+        </div>
+      </div>
+    </div>
+  );
+}
+
+export function FicheReproductionCE1() {
+  return (
+    <FicheModele matiere="Géométrie" titre="Reproduire une figure" couleur={MA} dotActif={1} page="Reproduction de figures · CE1">
+      <SectionBar couleur={MA}>Je reproduis à l'identique (à la règle)</SectionBar>
+      <Repro n={1} w={60} h={40} lignes={[[[15, 10], [35, 10], [35, 30], [15, 30], [15, 10]]]} />
+      <Repro n={2} w={60} h={40} lignes={[[[15, 30], [15, 10], [40, 30], [15, 30]]]} />
+      <Repro n={3} w={60} h={40} lignes={[[[20, 15], [40, 15], [40, 32], [20, 32], [20, 15]], [[20, 15], [30, 7], [40, 15]]]} />
+    </FicheModele>
+  );
+}
+
+export function FicheReproductionCE2() {
+  return (
+    <FicheModele matiere="Géométrie" titre="Reproduire une figure" couleur={MA} dotActif={2} page="Reproduction de figures · CE2">
+      <SectionBar couleur={MA}>Je reproduis à l'identique (à la règle)</SectionBar>
+      <Repro n={1} w={65} h={42} lignes={[[[15, 8], [45, 8], [45, 32], [15, 32], [15, 8]], [[15, 8], [45, 32]], [[45, 8], [15, 32]]]} />
+      <Repro n={2} w={65} h={42} lignes={[[[10, 34], [10, 26], [20, 26], [20, 18], [30, 18], [30, 10], [40, 10], [40, 34], [10, 34]]]} />
+      <Repro n={3} w={65} h={42} lignes={[[[32, 6], [54, 21], [32, 36], [10, 21], [32, 6]], [[32, 6], [32, 36]], [[10, 21], [54, 21]]]} />
+    </FicheModele>
+  );
+}
