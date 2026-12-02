@@ -13748,9 +13748,23 @@
     "P2:prog": "PROGRESSION — Français (P2)\n\nGrammaire :\n- L'adjectif\n- Les pronoms personnels sujets\n\nConjugaison :\n- L'imparfait\n\nOrthographe :\n- La lettre D\n- La lettre P\n- La lettre A\n- La lettre E\n- Les accents\n- La lettre S\n\nDictées & orthographe (Graphémo — la dictée hebdomadaire se fait sur le Thème 1) :\n- S1 — La lettre d\n- S2 — La lettre p\n- S3 — La lettre a\n- S4 — La lettre e\n- S5 — Les accents\n- S6 — La lettre s\n- S7 — Notions : articles & déterminants, mots invariables, adjectifs\n\nCE1 / CE2 : mêmes notions ; les CE2 vont plus loin (accords dans le GN, justification, temps composés).",
     "P3:prog": "PROGRESSION — Français (P3)\n\nGrammaire :\n- Les mots invariables\n- Le groupe nominal : construction et accord\n\nConjugaison :\n- Le futur simple\n\nOrthographe :\n- La lettre O\n- La lettre H\n- La lettre M\n- La lettre C\n- Les consonnes doubles\n\nVocabulaire :\n- Les synonymes et antonymes, les familles de mots, les niveaux de langue\n\nDictées & orthographe (Graphémo — la dictée hebdomadaire se fait sur le Thème 1) :\n- S1 — La lettre o\n- S2 — La lettre h\n- S3 — La lettre m\n- S4 — La lettre c\n- S5 — Les consonnes doubles\n- S6 — La lettre g\n- S7 — Notions : pronoms personnels sujets, imparfait\n\nCE1 / CE2 : mêmes notions ; les CE2 vont plus loin (accords dans le GN, justification, temps composés).",
     "P4:prog": "PROGRESSION — Français (P4)\n\nGrammaire :\n- Identifier les classes grammaticales\n- Le sujet\n\nConjugaison :\n- Présent, imparfait, futur : les régularités\n\nOrthographe :\n- La lettre G\n- La lettre I\n- La lettre I (bis)\n- Les graphies proches\n- Le E final dans les noms féminins\n\nDictées & orthographe (Graphémo — la dictée hebdomadaire se fait sur le Thème 1) :\n- S1 — La lettre i\n- S2 — La lettre i (suite)\n- S3 — Les graphies proches\n- S4 — Le e final dans les noms féminins\n- S5 — Le féminin des mots en -er et -ier\n- S6 — Le féminin des adjectifs\n- S7 — Notions : genre des noms/adjectifs, groupe nominal, compléments, futur\n\nCE1 / CE2 : mêmes notions ; les CE2 vont plus loin (accords dans le GN, justification, temps composés).",
-    "P5:prog": "PROGRESSION — Français (P5)\n\nGrammaire :\n- Le verbe : nature, fonction, infinitif\n- Les compléments\n- Les types de phrases\n- Les formes de phrases\n\nConjugaison :\n- Passé, présent, futur : les temps simples et composés (CE2)\n- Le passé composé\n\nOrthographe :\n- Le féminin des mots en -ER et -IER\n- Le féminin des adjectifs\n- Le genre des noms et adjectifs\n- Le nombre des noms\n- Le nombre des adjectifs\n- La lettre X\n- Les mots dérivés\n- Les accords dans le groupe nominal\n- L'accord sujet-verbe\n\nDictées & orthographe (Graphémo — la dictée hebdomadaire se fait sur le Thème 1) :\n- S1 — Le nombre des noms\n- S2 — Le nombre des adjectifs\n- S3 — La lettre x\n- S4 — Les mots dérivés\n- S5 — Les accords dans le groupe nominal\n- S6 — L'accord sujet-verbe\n- S7 — Dictée diagnostique finale. Notions : passé composé, régularités\n\nCE1 / CE2 : mêmes notions ; les CE2 vont plus loin (accords dans le GN, justification, temps composés)."
+    "P5:prog": "PROGRESSION — Français (P5)\n\nGrammaire :\n- Le verbe : nature, fonction, infinitif\n- Les compléments\n- Les types de phrases\n- Les formes de phrases\n\nConjugaison :\n- Passé, présent, futur : les temps simples et composés (CE2)\n- Le passé composé\n\nOrthographe :\n- Le féminin des mots en -ER et -IER\n- Le féminin des adjectifs\n- Le genre des noms et adjectifs\n- Le nombre des noms\n- Le nombre des adjectifs\n- La lettre X\n- Les mots dérivés\n- Les accords dans le groupe nominal\n- L'accord sujet-verbe\n\nDictées & orthographe (Graphémo — la dictée hebdomadaire se fait sur le Thème 1) :\n- S1 — Le nombre des noms\n- S2 — Le nombre des adjectifs\n- S3 — La lettre x\n- S4 — Les mots dérivés\n- S5 — Les accords dans le groupe nominal\n- S6 — L'accord sujet-verbe\n- S7 — Dictée diagnostique finale. Notions : passé composé, régularités\n\nCE1 / CE2 : mêmes notions ; les CE2 vont plus loin (accords dans le GN, justification, temps composés).",
+    "P2:S1:CE1": "Grammaire : les types de phrases (. ? !) — consolidation (quiz + exercices).\nOrthographe : GraphéMo (selon la méthode).\nPoésie : « Le temps a laissé son manteau » (récitation).",
+    "P2:S1:CE2": "+ repérer la phrase impérative ; justifier son choix à l'écrit.",
+    "P2:S2:CE1": "Évaluation des types de phrases, puis découverte des FORMES de phrases : affirmative / négative (ne… pas).\nDictées thématiques : l'hiver, les vêtements (mots flash + dictée).\nNouvelle poésie : « L'hiver ».",
+    "P2:S2:CE2": "Formes négatives avec ne… plus / ne… jamais ; transformer affirmative ↔ négative.",
+    "P2:S3:CE1": "Types ET formes de phrases : consolidation puis ÉVALUATION (grille LSU).\nDictée : les animaux.\nAtelier d'écriture : les lettres majuscules (cursive).",
+    "P2:S3:CE2": "+ transformer le type d'une phrase ; produire une phrase d'un type demandé.",
+    "P2:S4:CE1": "Grammaire : les pronoms personnels sujets (je, tu, il, elle… ils, elles) — découverte + consolidation.\nDictée : le sport.",
+    "P2:S4:CE2": "+ accord sujet-verbe quand on remplace le groupe nominal par un pronom.",
+    "P2:S5:CE1": "Pronoms personnels (consolidation, fichiers), puis L'ADJECTIF — découverte (le mot qui dit comment est le nom).\nDictée : la maison.",
+    "P2:S5:CE2": "L'adjectif s'accorde avec le nom (genre et nombre) : un petit chat → une petite chatte → des petits chats.",
+    "P2:S6:CE1": "L'adjectif : consolidation (repérer, choisir, compléter).\nLecture / fluence : « Bien lire à voix haute ».\nDictée thématique (nouvelle liste).",
+    "P2:S6:CE2": "Accord de l'adjectif dans le groupe nominal ; fluence expressive (ponctuation, intonation).",
+    "P2:S7:CE1": "L'adjectif — évaluation (libre, à la demande).\nRévisions avant les vacances ; récitation de la poésie « L'hiver ».\nDictée bilan.",
+    "P2:S7:CE2": "+ écrire un petit portrait avec plusieurs adjectifs bien accordés."
    },
-   "updatedAt": 1789400000000
+   "updatedAt": 1796198234848
   },
   {
    "id": "progression:maths",
@@ -13780,9 +13794,23 @@
     "P2:prog": "PROGRESSION — Mathématiques (méthode Tandem, P2)\n\n— CE1 —\nNombres :\n- Centaines, dizaines et unités\n- Encadrer un nombre\n- Les centaines entières jusqu'à 1000\n- Ranger des nombres\n- Suite des nombres jusqu'à 1000\n\nFractions :\n- Construire et manipuler des fractions (1)\n\nCalcul :\n- Ajouter / soustraire un nombre < 9\n- Décomposer pour additionner (3)\n- Poser une addition (2)\n\nRésolution de problèmes :\n- Problèmes de transformation\n\nGrandeurs & Mesures :\n- Relations entre unités de longueur\n- Estimer et mesurer en cm et m\n- Le km\n\n— CE2 (va plus loin) —\nNombres :\n- Milliers, centaines, dizaines, unités\n- Encadrer un nombre\n- Centaines entières jusqu'à 10 000\n- Ranger des nombres\n- Suite jusqu'à 10 000\n\nFractions :\n- Égalités de fractions\n\nCalcul :\n- Ajouter / soustraire un nombre < 19\n- Poser une soustraction (1)\n- Ajouter 8,9,18,19,28,29…\n\nRésolution de problèmes :\n- Problèmes de transformation\n\nGrandeurs & Mesures :\n- Longueurs mm, cm, dm, m, km\n- Périmètres\n- Addition avec centimes d'euro",
     "P3:prog": "PROGRESSION — Mathématiques (méthode Tandem, P3)\n\n— CE1 —\nNombres :\n- Nombres pairs et impairs\n- Décomposer un nombre\n- Doubles et moitiés\n- Différentes écritures d'un nombre\n- Nombres ordinaux\n\nFractions :\n- Fractions (2)\n\nCalcul :\n- Le sens de la multiplication (1) et (2)\n- Poser une soustraction (1) et (2)\n\nEspace & Géométrie :\n- Reconnaître, nommer, décrire et construire un solide\n\nRésolution de problèmes :\n- Problèmes additifs à étapes\n\nGrandeurs & Mesures :\n- Une nouvelle écriture des prix\n\n— CE2 (va plus loin) —\nNombres :\n- Chiffre des / nombre de\n- Décomposer un nombre\n- Nombre de dizaines, de centaines\n- Droite graduée\n\nFractions :\n- Mesurer avec une unité partagée en fractions\n\nCalcul :\n- Multiplier par un nombre entier de dizaines\n- Décomposer pour multiplier\n- Poser une multiplication (1) et (2)\n\nEspace & Géométrie :\n- Le cercle\n- Solides : cube, pavé, pyramide, patron de cube\n\nRésolution de problèmes :\n- Problèmes additifs à étapes\n\nGrandeurs & Mesures :\n- Contenus et contenances",
     "P4:prog": "PROGRESSION — Mathématiques (méthode Tandem, P4)\n\n— CE1 —\nNombres :\n- Centaines/dizaines/unités (2)\n- Comparer, ranger, encadrer, intercaler\n- Suites répétitives et évolutives\n- Décomposer autrement\n\nFractions :\n- Comparer et calculer avec des fractions\n\nCalcul :\n- Ajouter 9,19,29 / retirer 9\n- Moitié d'un nombre pair\n- Ajouter/soustraire dizaines et centaines\n\nEspace & Géométrie :\n- Figures planes\n- L'équerre et les angles\n- La règle : alignements et milieu\n\nRésolution de problèmes :\n- Problèmes multiplicatifs\n\nGrandeurs & Mesures :\n- Masses : comparer, relations d'unités, g et kg\n- Problèmes de prix\n\n— CE2 (va plus loin) —\nNombres :\n- Milliers/centaines/dizaines/unités\n- Comparer, ranger, encadrer jusqu'à 10 000\n- Multiples de 100, 50, 25\n- Décomposer les grands nombres\n- Suites évolutives\n\nFractions :\n- Comparer et calculer avec des fractions\n\nCalcul :\n- Soustraire 9,19,29,39\n- Le sens de la division\n- Diviser avec les tables\n- Poser une addition (2)\n\nEspace & Géométrie :\n- Figures planes\n- Losange et carré\n- Coder le milieu\n\nRésolution de problèmes :\n- Problèmes multiplicatifs et produits cartésiens\n\nGrandeurs & Mesures :\n- Contenances cl, dl, L\n- Masses g, kg, tonne\n- Soustraction avec centimes d'euro",
-    "P5:prog": "PROGRESSION — Mathématiques (méthode Tandem, P5)\n\n— CE1 —\nCalcul :\n- Poser une soustraction (3)\n- Décomposer pour multiplier\n- Tables de multiplication\n- Pour diviser (1) et (2)\n\nEspace & Géométrie :\n- Tracer rectangle, carré, triangle rectangle\n- Le compas\n- Assemblage de figures\n\nRésolution de problèmes :\n- Problèmes mixtes à étapes\n\nGrandeurs & Mesures :\n- Lire l'heure\n- Unités de durée et problèmes de durée\n\n— CE2 (va plus loin) —\nCalcul :\n- Poser une soustraction (2)\n- Multiplier par 4, par 8\n- Poser une multiplication (3)\n- Diviser par essais-ajustements\n\nEspace & Géométrie :\n- Construire rectangle, carré, triangle rectangle\n- Polygones\n- Assemblage de figures\n\nRésolution de problèmes :\n- Problèmes mixtes à étapes\n\nGrandeurs & Mesures :\n- Lire l'heure\n- Problèmes de durée"
+    "P5:prog": "PROGRESSION — Mathématiques (méthode Tandem, P5)\n\n— CE1 —\nCalcul :\n- Poser une soustraction (3)\n- Décomposer pour multiplier\n- Tables de multiplication\n- Pour diviser (1) et (2)\n\nEspace & Géométrie :\n- Tracer rectangle, carré, triangle rectangle\n- Le compas\n- Assemblage de figures\n\nRésolution de problèmes :\n- Problèmes mixtes à étapes\n\nGrandeurs & Mesures :\n- Lire l'heure\n- Unités de durée et problèmes de durée\n\n— CE2 (va plus loin) —\nCalcul :\n- Poser une soustraction (2)\n- Multiplier par 4, par 8\n- Poser une multiplication (3)\n- Diviser par essais-ajustements\n\nEspace & Géométrie :\n- Construire rectangle, carré, triangle rectangle\n- Polygones\n- Assemblage de figures\n\nRésolution de problèmes :\n- Problèmes mixtes à étapes\n\nGrandeurs & Mesures :\n- Lire l'heure\n- Problèmes de durée",
+    "P2:S1:CE1": "Le sens de la multiplication (groupes égaux) au service des problèmes.\nTables : ×2 puis ×3 (2 tables/semaine, récitation).\nProblèmes (+, −, ×).",
+    "P2:S1:CE2": "Problèmes à deux étapes ; nombres plus grands.",
+    "P2:S2:CE1": "Numération : dénombrer et représenter une collection (base 10) — CE1 jusqu'à 999 (c/d/u).\nTables : ×3, ×4.",
+    "P2:S2:CE2": "Jusqu'à 1 000 (milliers / centaines / dizaines / unités).",
+    "P2:S3:CE1": "La suite des nombres (CE1 → 200) ; ÉVALUATION « dénombrer une collection ».\nTables : ×5.",
+    "P2:S3:CE2": "Suite des nombres → 2 000 ; encadrer, intercaler.",
+    "P2:S4:CE1": "Géométrie : les quadrilatères (carré, rectangle, losange) — reconnaître, tracer sur quadrillage ; puis les types de triangles.\nTables (révision).",
+    "P2:S4:CE2": "Propriétés (côtés, angles droits) ; tracer à la règle avec soin.",
+    "P2:S5:CE1": "Géométrie : les triangles (rectangle, isocèle, équilatéral) — suite + fiches bonus (tracé).\nTables.",
+    "P2:S5:CE2": "Construire un triangle rectangle / isocèle ; coder les côtés égaux et l'angle droit.",
+    "P2:S6:CE1": "(à faire) Géométrie : reproduire et tracer des figures sur quadrillage ; révision des nombres.\nTables.",
+    "P2:S6:CE2": "Suivre et écrire un petit programme de construction.",
+    "P2:S7:CE1": "(à faire) Bilan avant vacances : consolidation géométrie + nombres ; évaluation libre de géométrie.\nTables (révision générale).",
+    "P2:S7:CE2": "Défis de tracés ; problèmes de synthèse."
    },
-   "updatedAt": 1789400000000
+   "updatedAt": 1796198234848
   },
   {
    "id": "progression:anglais",
@@ -13812,9 +13840,23 @@
     "P2:prog": "PROGRESSION — Anglais (P2)\n\n• Colours : Red, blue, green, yellow · The colour… · This is… · What colour is this ? · White, grey, black · (idem) · (idem) · What colour is this ? · Brown, orange, purple, pink · (idem) · (idem) · What colour is this ? · Consolidation + civilisation · Révision du module\n• Christmas : Christmas in the UK & USA · Christmas : lexique · What do you see ? · Consolidation · A Christmas card\n\nCE1 : compréhension et production d'un mot isolé. CE2 : production en phrase complète.",
     "P3:prog": "PROGRESSION — Anglais (P3)\n\n• Feelings : Happy, angry, sleepy, hungry · I am happy… · How are you today ? · Consolidation · Sad, scared\n• Clothes : Clothes · Put on · Consolidation · Take off · Consolidation · Civilisation : vêtements · I'm wearing a white hat\n• Weather : Cold and rainy, hot and sunny · It's cold and rainy · It's warm but cloudy · How's the weather ? · Revision · It's windy, it's snowy\n\nCE1 : compréhension et production d'un mot isolé. CE2 : production en phrase complète.",
     "P4:prog": "PROGRESSION — Anglais (P4)\n\n• School supplies : A pencil, a book, a bag · Touch your pencil, time's up · An eraser, a ruler, paper, glue · Revision\n• What's your name ? : La nouvelle chanson rituelle · What's your name ? · Consolidation\n• Days of the week : Civilisation : St Patrick's day · Monday, Tuesday, Wednesday · Consolidation · Thursday, Friday, Saturday · Consolidation · What day is it today ? Sunday · Révision\n\nCE1 : compréhension et production d'un mot isolé. CE2 : production en phrase complète.",
-    "P5:prog": "PROGRESSION — Anglais (P5)\n\n• Family : Daddy, mummy, brother, sister · This is my mummy · Mother's day, father's day\n• Can / Action verbs / animals : A bird, a fish, a gorilla, a buffalo · Others animals · Consolidation · (+ séances 4-7)\n• Have / Pets : Pets · I have a pet · A brown dog, a black cat + civilisation\n• Seasons : Spring, summer, autumn, winter · Consolidation + civilisation · Can you tell me what season it is ?\n• Like / Food (Central Park) : Bread, ham, butter · Lettuce, tomato, cheese · Let's make a sandwich ! · Revision + civilisation · Lasagna, milkshakes, avocados · Do you like ? · Lollipops, asparagus, cake · Revision + civilisation\n• Alphabet (facultative) : ABCDEFG · HIJKLMNOP · QRSTUV · WXYZ\n\nCE1 : compréhension et production d'un mot isolé. CE2 : production en phrase complète."
+    "P5:prog": "PROGRESSION — Anglais (P5)\n\n• Family : Daddy, mummy, brother, sister · This is my mummy · Mother's day, father's day\n• Can / Action verbs / animals : A bird, a fish, a gorilla, a buffalo · Others animals · Consolidation · (+ séances 4-7)\n• Have / Pets : Pets · I have a pet · A brown dog, a black cat + civilisation\n• Seasons : Spring, summer, autumn, winter · Consolidation + civilisation · Can you tell me what season it is ?\n• Like / Food (Central Park) : Bread, ham, butter · Lettuce, tomato, cheese · Let's make a sandwich ! · Revision + civilisation · Lasagna, milkshakes, avocados · Do you like ? · Lollipops, asparagus, cake · Revision + civilisation\n• Alphabet (facultative) : ABCDEFG · HIJKLMNOP · QRSTUV · WXYZ\n\nCE1 : compréhension et production d'un mot isolé. CE2 : production en phrase complète.",
+    "P2:S1:CE1": "My scary Halloween poster (fin du projet d'affiche).",
+    "P2:S1:CE2": "idem.",
+    "P2:S2:CE1": "Winter : « The Mitten » — découverte de l'album (écoute, compréhension globale).",
+    "P2:S2:CE2": "+ structures simples (It's cold / Can I come in?).",
+    "P2:S3:CE1": "The Mitten (suite) : corpus de mots (hiver, animaux), flashcards.",
+    "P2:S3:CE2": "Mémorisation et réemploi du corpus.",
+    "P2:S4:CE1": "The Mitten (suite) : jeux d'écoute, petits jeux de rôle.",
+    "P2:S4:CE2": "Production orale courte (nommer, décrire).",
+    "P2:S5:CE1": "The Mitten (suite).",
+    "P2:S5:CE2": "Début des expérimentations du mémoire (appropriation du français par l'anglais) — activité CE1 distincte prévue.",
+    "P2:S6:CE1": "(à faire) Winter / Christmas : chant, flashcards de Noël.",
+    "P2:S6:CE2": "Mémoire : comparaison français / anglais (mots, sons).",
+    "P2:S7:CE1": "(à faire) Christmas songs & jeux — bilan avant les vacances.",
+    "P2:S7:CE2": "Mémoire : bilan des expérimentations."
    },
-   "updatedAt": 1789400000000
+   "updatedAt": 1796198234848
   },
   {
    "id": "progression:eps",
@@ -13830,9 +13872,23 @@
     "P1:S5:CE1": "• A — Courir longtemps : gérer son allure, courir 6 min sans s'arrêter.\n• B — Les balles brûlantes.",
     "P1:S6:CE1": "• A — Lancer loin : différents engins, différentes techniques.\n• B — Ateliers cibles, se fixer un défi personnel.",
     "P1:S7:CE1": "• A — Rencontre-bilan : parcours athlétique par équipes.\n• B — Bilan oral : ce que j'ai appris, ce que je dois encore progresser.",
-    "P1:prog": "PROGRESSION — EPS (P1) · Athlétisme (champ « produire une performance mesurable »)\n\n⚠ Cour en BÉTON : pas de saut avec réception (dangereux). On travaille COURIR et LANCER ; le saut sera vu plus tard (tapis / herbe / salle).\n\nSéquence — découverte → consolidation → évaluation (lun. & mar., après la récré, 15h15-16h00) :\n- S1 · lun 7/09 — DÉCOUVERTE : courir longtemps (jeu du contrat).\n- S2 · mar 8/09 — CONSOLIDATION : courir longtemps (allure régulière).\n- S3 · lun 14/09 — DÉCOUVERTE : courir vite (réagir & sprinter).\n- S4 · mar 15/09 — CONSOLIDATION : relais (vitesse & coopération).\n- S5 · lun 21/09 — DÉCOUVERTE : lancer loin (engins variés, zones).\n- S6 · mar 22/09 — CONSOLIDATION : lancer loin (geste bras cassé).\n- S7 · lun 28/09 — ÉVALUATION : rencontre athlétique (vitesse + endurance + lancer, on mesure les progrès).\n\nOn travaille courir (endurance ET vitesse) puis lancer, chaque famille en découverte + consolidation, avant l'évaluation. BO cycle 2 : s'engager dans l'effort, mesurer et comparer ses performances ; respecter les règles de sécurité. Chaque séance : fiche de mise en place (schéma terrain, plots, distances) + sécurité active/passive/affective — voir la séquence en Bibliothèque."
+    "P1:prog": "PROGRESSION — EPS (P1) · Athlétisme (champ « produire une performance mesurable »)\n\n⚠ Cour en BÉTON : pas de saut avec réception (dangereux). On travaille COURIR et LANCER ; le saut sera vu plus tard (tapis / herbe / salle).\n\nSéquence — découverte → consolidation → évaluation (lun. & mar., après la récré, 15h15-16h00) :\n- S1 · lun 7/09 — DÉCOUVERTE : courir longtemps (jeu du contrat).\n- S2 · mar 8/09 — CONSOLIDATION : courir longtemps (allure régulière).\n- S3 · lun 14/09 — DÉCOUVERTE : courir vite (réagir & sprinter).\n- S4 · mar 15/09 — CONSOLIDATION : relais (vitesse & coopération).\n- S5 · lun 21/09 — DÉCOUVERTE : lancer loin (engins variés, zones).\n- S6 · mar 22/09 — CONSOLIDATION : lancer loin (geste bras cassé).\n- S7 · lun 28/09 — ÉVALUATION : rencontre athlétique (vitesse + endurance + lancer, on mesure les progrès).\n\nOn travaille courir (endurance ET vitesse) puis lancer, chaque famille en découverte + consolidation, avant l'évaluation. BO cycle 2 : s'engager dans l'effort, mesurer et comparer ses performances ; respecter les règles de sécurité. Chaque séance : fiche de mise en place (schéma terrain, plots, distances) + sécurité active/passive/affective — voir la séquence en Bibliothèque.",
+    "P2:S1:CE1": "Reprise progressive (blessure du maître) : jeux calmes de coopération, sans contact.",
+    "P2:S1:CE2": "idem.",
+    "P2:S2:CE1": "Jeux de coopération et de déplacement (échauffement, règles de sécurité).",
+    "P2:S2:CE2": "idem.",
+    "P2:S3:CE1": "Jeux collectifs : initiation (se déplacer, se repérer, respecter la règle).",
+    "P2:S3:CE2": "idem + rôle d'arbitre.",
+    "P2:S4:CE1": "Jeux collectifs : 2 ateliers 6 contre 6 (ballon) ; jeu sans ballon : l'épervier.\nFiche terrain (schéma, sécurité).",
+    "P2:S4:CE2": "idem + stratégies simples (se démarquer).",
+    "P2:S5:CE1": "Jeux collectifs : ballon prisonnier / l'épervier.\nFiche terrain + sécurité active / passive.",
+    "P2:S5:CE2": "idem + tenir un rôle (arbitre, marqueur).",
+    "P2:S6:CE1": "(à faire) Jeux collectifs : passes, poursuite, coopération en équipe.",
+    "P2:S6:CE2": "idem + faire respecter la règle.",
+    "P2:S7:CE1": "(à faire) Tournoi / bilan des jeux collectifs avant les vacances.",
+    "P2:S7:CE2": "idem + bilan (ce que j'ai appris)."
    },
-   "updatedAt": 1789700000000
+   "updatedAt": 1796198234848
   },
   {
    "id": "progression:qlm",
@@ -13850,9 +13906,23 @@
     "P1:S5:CE2": "Frise chronologique de l'année scolaire, y placer des événements.",
     "P1:S6:CE1": "Espace — Le plan de la classe et de l'école : se repérer, reconnaître les lieux, vocabulaire spatial.",
     "P1:S6:CE2": "Lire et produire un plan simple, avec légende.",
-    "P1:S7:CE1": "Bilan — Trace écrite et bilan de période : affiche collective + bilan oral (commun)."
+    "P1:S7:CE1": "Bilan — Trace écrite et bilan de période : affiche collective + bilan oral (commun).",
+    "P2:S1:CE1": "Géographie : « Où sommes-nous ? » — se repérer (école → Saint-Priest-en-Jarez → Loire → France).\nAutour du monde (lundi) : le pays du jour.",
+    "P2:S1:CE2": "+ vocabulaire de l'espace (se situer, se repérer).",
+    "P2:S2:CE1": "Histoire : l'Égypte des pharaons — « Au bord du Nil » (séance 1).\nGéographie : les villes de France (+ Saint-Étienne) ; nord / sud / est / ouest.",
+    "P2:S2:CE2": "+ situer précisément sur la carte ; lire une légende.",
+    "P2:S3:CE1": "Histoire : le pharaon et les pyramides.\nGéographie : les mers autour de la France (Manche, mer du Nord, Atlantique, Méditerranée).",
+    "P2:S3:CE2": "+ points cardinaux composés (nord-est…).",
+    "P2:S4:CE1": "Histoire : l'Antiquité, au bord du Nil (reprise / consolidation).\nGéographie : lire une carte (vraie carte) + révision villes & mers.",
+    "P2:S4:CE2": "+ lire les éléments d'une carte (titre, légende, orientation).",
+    "P2:S5:CE1": "Géographie : ÉVALUATION « placer les villes de France » (+ bonus : les mers).\nHistoire : les dieux de l'Égypte & la légende d'Osiris.",
+    "P2:S5:CE2": "+ production : légender une carte / raconter la légende.",
+    "P2:S6:CE1": "(à faire) Histoire : tâche finale de la séquence Égypte — production d'écrit.\nGéographie : bilan de la France (villes, mers, cartes).",
+    "P2:S6:CE2": "Rédaction enrichie (connecteurs, vocabulaire spécifique).",
+    "P2:S7:CE1": "(à faire) Bilan QLM avant vacances : trace écrite / affiche de la séquence.\nAutour du monde : Noël dans le monde.",
+    "P2:S7:CE2": "Petit exposé / présentation orale courte."
    },
-   "updatedAt": 1787522417388
+   "updatedAt": 1796198234848
   },
   {
    "id": "programmation:francais",
@@ -13918,9 +13988,13 @@
     "P2:prog": "PROGRESSION — EMC (P2)\n\n- Le harcèlement (journée « Non au harcèlement », 6 nov.)\n- Vivre ensemble malgré nos différences",
     "P3:prog": "PROGRESSION — EMC (P3)\n\n- Respecter les différences (sociales, physiques…)\n- Lutter contre les discriminations (racisme, handicap, harcèlement)\n- L'égalité",
     "P4:prog": "PROGRESSION — EMC (P4)\n\n- Les symboles de la République\n- La devise « Liberté, égalité, fraternité »\n- La laïcité (charte de la laïcité)",
-    "P5:prog": "PROGRESSION — EMC (P5)\n\n- Mes droits, mes devoirs\n- Les droits de l'enfant\n- Le sens des règles (règle, règlement, loi)\n- Conseils d'élèves et vote"
+    "P5:prog": "PROGRESSION — EMC (P5)\n\n- Mes droits, mes devoirs\n- Les droits de l'enfant\n- Le sens des règles (règle, règlement, loi)\n- Conseils d'élèves et vote",
+    "P2:S1:CE1": "Le maire et la mairie : découvrir la commune, le rôle des élus.",
+    "P2:S1:CE2": "+ comment se prennent les décisions dans la commune.",
+    "P2:S5:CE1": "Les règles de la classe (en lien avec « la fusée » du comportement) : pourquoi des règles ?",
+    "P2:S5:CE2": "+ réparer / s'engager (responsabilités)."
    },
-   "updatedAt": 1789400000000
+   "updatedAt": 1796198234848
   }
  ],
  "sequences": [
