@@ -15,26 +15,26 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        // Accent principal — terracotta chaud (crème & terracotta).
+        // Accent principal — bleu marine (plus de terracotta/orange).
         ink: {
-          50: "#fdf4ef",
-          100: "#fbe6da",
-          200: "#f6c9b3",
-          300: "#efa484",
-          400: "#e67d55",
-          500: "#dd5c32",
-          600: "#c9481f",
-          700: "#a5391a",
-          800: "#84301b",
-          900: "#6c2b1a",
-          950: "#3a140b",
+          50: "#eef2f8",
+          100: "#d9e2f0",
+          200: "#b6c7e1",
+          300: "#8aa5cc",
+          400: "#5a7db0",
+          500: "#3a5e93",
+          600: "#284a7c",
+          700: "#1f3a63",
+          800: "#1a3054",
+          900: "#172842",
+          950: "#0d1726",
         },
-        // Fonds crème / ivoire chauds.
+        // Fonds neutres frais (off-white légèrement froid, cartes blanches).
         paper: {
-          light: "#faf4ec",
-          card: "#fffdf8",
-          dark: "#181410",
-          "dark-card": "#221d16",
+          light: "#f5f6f8",
+          card: "#ffffff",
+          dark: "#12151b",
+          "dark-card": "#1b1f27",
         },
       },
       fontFamily: {

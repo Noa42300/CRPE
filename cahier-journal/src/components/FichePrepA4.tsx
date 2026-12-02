@@ -22,11 +22,21 @@ function dureeMin(start?: string, end?: string): string {
   return d > 0 ? `${d} min` : "";
 }
 
+// Chrome de la fiche en BLEU MARINE (plus d'orange).
+const NAVY = "#1f3a63";
 const cellHead: React.CSSProperties = {
-  border: "1px solid #999", padding: "2mm 3mm", background: "#f3efe7",
-  fontSize: "11px", textTransform: "uppercase", letterSpacing: "0.04em", color: "#555", textAlign: "left",
+  border: "1px solid #c7cfda", padding: "2mm 3mm", background: "#eef2f7",
+  fontSize: "11px", textTransform: "uppercase", letterSpacing: "0.04em", color: "#475569", textAlign: "left",
 };
-const cell: React.CSSProperties = { border: "1px solid #999", padding: "2mm 3mm", fontSize: "13px", verticalAlign: "top" };
+const cell: React.CSSProperties = { border: "1px solid #c7cfda", padding: "2mm 3mm", fontSize: "13px", verticalAlign: "top" };
+// Titre de section : marine, en capitales, souligné d'un filet marine (mise en page nette).
+const secTitle: React.CSSProperties = {
+  color: NAVY, fontWeight: 800, fontSize: "11px", textTransform: "uppercase", letterSpacing: "0.06em",
+  borderBottom: `1.5px solid ${NAVY}`, paddingBottom: "1mm", marginBottom: "2mm",
+};
+const labelSmall: React.CSSProperties = {
+  fontSize: "10px", textTransform: "uppercase", letterSpacing: "0.04em", color: NAVY, fontWeight: 700, marginBottom: "1mm",
+};
 
 export function FichePrepA4({
   activity,
@@ -62,7 +72,7 @@ export function FichePrepA4({
     <div className="fiche-a4" style={{ background: "#fff", color: "#111", boxSizing: "border-box", fontFamily: "'Lexend','Nunito',system-ui,sans-serif" }}>
       {/* Bandeau titre */}
       <div style={{ textAlign: "center", marginBottom: "4mm" }}>
-        <div style={{ fontSize: "12px", letterSpacing: "0.18em", textTransform: "uppercase", color: "#c9481f", fontWeight: 700 }}>Fiche de préparation</div>
+        <div style={{ fontSize: "12px", letterSpacing: "0.18em", textTransform: "uppercase", color: NAVY, fontWeight: 700 }}>Fiche de préparation</div>
         <h1 style={{ fontSize: "22px", margin: "1mm 0 0", fontWeight: 800 }}>{a.title || "Séance"}</h1>
       </div>
 
@@ -97,25 +107,25 @@ export function FichePrepA4({
       {/* Objectif / compétences */}
       {a.objectif && (
         <section style={{ marginBottom: "4mm" }}>
-          <h2 style={{ ...cellHead, background: "none", border: "none", padding: 0, color: "#c9481f", marginBottom: "1mm" }}>Objectif de la séance</h2>
+          <h2 style={secTitle}>Objectif de la séance</h2>
           <div style={{ fontSize: "13px", lineHeight: 1.5 }}>{a.objectif}</div>
         </section>
       )}
       {(a.competence || a.competenceRef) && (
         <section style={{ marginBottom: "4mm" }}>
-          <h2 style={{ ...cellHead, background: "none", border: "none", padding: 0, color: "#c9481f", marginBottom: "1mm" }}>Compétences visées (programmes)</h2>
+          <h2 style={secTitle}>Compétences visées (programmes)</h2>
           <div style={{ fontSize: "13px", lineHeight: 1.5 }}>{a.competence}{a.competenceRef && <div style={{ color: "#666", fontSize: "11px" }}>{a.competenceRef}</div>}</div>
         </section>
       )}
       {a.materiel && (
         <section style={{ marginBottom: "4mm" }}>
-          <h2 style={{ ...cellHead, background: "none", border: "none", padding: 0, color: "#c9481f", marginBottom: "1mm" }}>Matériel</h2>
+          <h2 style={secTitle}>Matériel</h2>
           <div style={{ fontSize: "13px", lineHeight: 1.5 }}>{a.materiel}</div>
         </section>
       )}
       {a.video && (
         <section style={{ marginBottom: "4mm" }}>
-          <h2 style={{ ...cellHead, background: "none", border: "none", padding: 0, color: "#c9481f", marginBottom: "1mm" }}>Vidéo</h2>
+          <h2 style={secTitle}>Vidéo</h2>
           <div style={{ fontSize: "12px", lineHeight: 1.5, wordBreak: "break-all" }}>🎬 {a.video}</div>
         </section>
       )}
@@ -123,7 +133,7 @@ export function FichePrepA4({
       {/* Déroulement en tableau */}
       {a.deroulement.length > 0 && (
         <section style={{ marginBottom: "4mm" }}>
-          <h2 style={{ ...cellHead, background: "none", border: "none", padding: 0, color: "#c9481f", marginBottom: "1.5mm" }}>Déroulement</h2>
+          <h2 style={secTitle}>Déroulement</h2>
           <table style={{ width: "100%", borderCollapse: "collapse" }}>
             <thead>
               <tr>
@@ -152,13 +162,13 @@ export function FichePrepA4({
             <tr>
               {a.differenciation && (
                 <td style={cell}>
-                  <div style={{ fontSize: "10px", textTransform: "uppercase", color: "#c9481f", fontWeight: 700, marginBottom: "1mm" }}>Différenciation</div>
+                  <div style={labelSmall}>Différenciation</div>
                   <div style={{ fontSize: "12px", lineHeight: 1.45 }}>{a.differenciation}</div>
                 </td>
               )}
               {a.depassement && (
                 <td style={cell}>
-                  <div style={{ fontSize: "10px", textTransform: "uppercase", color: "#c9481f", fontWeight: 700, marginBottom: "1mm" }}>Prolongement / autonomie</div>
+                  <div style={labelSmall}>Prolongement / autonomie</div>
                   <div style={{ fontSize: "12px", lineHeight: 1.45 }}>{a.depassement}</div>
                 </td>
               )}
@@ -169,21 +179,21 @@ export function FichePrepA4({
 
       {a.correction && (
         <section style={{ marginBottom: "4mm" }}>
-          <h2 style={{ ...cellHead, background: "none", border: "none", padding: 0, color: "#c9481f", marginBottom: "1mm" }}>Correction / attendus</h2>
+          <h2 style={secTitle}>Correction / attendus</h2>
           <div style={{ fontSize: "13px", lineHeight: 1.5, whiteSpace: "pre-line", background: "#f6f8f4", border: "1px solid #dfe6d8", borderRadius: "4px", padding: "3mm" }}>{a.correction}</div>
         </section>
       )}
 
       {a.obstacles && (
         <section style={{ marginBottom: "4mm" }}>
-          <h2 style={{ ...cellHead, background: "none", border: "none", padding: 0, color: "#c9481f", marginBottom: "1mm" }}>Erreurs fréquentes &amp; remédiation</h2>
-          <div style={{ fontSize: "13px", lineHeight: 1.5, whiteSpace: "pre-line", background: "#fff7ed", border: "1px solid #fed7aa", borderRadius: "4px", padding: "3mm" }}>{a.obstacles}</div>
+          <h2 style={secTitle}>Erreurs fréquentes &amp; remédiation</h2>
+          <div style={{ fontSize: "13px", lineHeight: 1.5, whiteSpace: "pre-line", background: "#f1f5f9", border: "1px solid #cbd5e1", borderRadius: "4px", padding: "3mm" }}>{a.obstacles}</div>
         </section>
       )}
 
       {/* Bilan à remplir */}
       <section>
-        <h2 style={{ ...cellHead, background: "none", border: "none", padding: 0, color: "#c9481f", marginBottom: "1mm" }}>Bilan / observations (après la séance)</h2>
+        <h2 style={secTitle}>Bilan / observations (après la séance)</h2>
         <div style={{ borderBottom: "1px dotted #aaa", height: "7mm" }} />
         <div style={{ borderBottom: "1px dotted #aaa", height: "7mm" }} />
         <div style={{ borderBottom: "1px dotted #aaa", height: "7mm" }} />
@@ -208,7 +218,7 @@ function LignesVierges({ n }: { n: number }) {
     </div>
   );
 }
-const titreV: React.CSSProperties = { color: "#c9481f", fontWeight: 800, fontSize: "12px", textTransform: "uppercase", letterSpacing: "0.04em", margin: "0 0 1mm" };
+const titreV: React.CSSProperties = { color: NAVY, fontWeight: 800, fontSize: "12px", textTransform: "uppercase", letterSpacing: "0.04em", margin: "0 0 1mm" };
 
 export function FichePrepVierge({ settings }: { settings: Settings }) {
   const p = settings.profile;
@@ -229,7 +239,7 @@ export function FichePrepVierge({ settings }: { settings: Settings }) {
   return (
     <div className="fiche-a4" style={{ background: "#fff", color: "#111", boxSizing: "border-box", fontFamily: "'Lexend','Nunito',system-ui,sans-serif" }}>
       <div style={{ textAlign: "center", marginBottom: "4mm" }}>
-        <div style={{ fontSize: "12px", letterSpacing: "0.18em", textTransform: "uppercase", color: "#c9481f", fontWeight: 700 }}>Fiche de préparation</div>
+        <div style={{ fontSize: "12px", letterSpacing: "0.18em", textTransform: "uppercase", color: NAVY, fontWeight: 700 }}>Fiche de préparation</div>
         <div style={{ marginTop: "2mm", borderBottom: "1px dotted #aaa", height: "9mm", maxWidth: "70%", marginLeft: "auto", marginRight: "auto" }} />
         <div style={{ fontSize: "9px", color: "#aaa", marginTop: "1mm" }}>Titre de la séance</div>
       </div>
@@ -278,8 +288,8 @@ export function FichePrepVierge({ settings }: { settings: Settings }) {
       <table style={{ width: "100%", borderCollapse: "collapse", marginBottom: "3mm" }}>
         <tbody>
           <tr>
-            <td style={cell}><div style={{ fontSize: "10px", textTransform: "uppercase", color: "#c9481f", fontWeight: 700, marginBottom: "1mm" }}>Différenciation</div><LignesVierges n={2} /></td>
-            <td style={cell}><div style={{ fontSize: "10px", textTransform: "uppercase", color: "#c9481f", fontWeight: 700, marginBottom: "1mm" }}>Prolongement / autonomie</div><LignesVierges n={2} /></td>
+            <td style={cell}><div style={labelSmall}>Différenciation</div><LignesVierges n={2} /></td>
+            <td style={cell}><div style={labelSmall}>Prolongement / autonomie</div><LignesVierges n={2} /></td>
           </tr>
         </tbody>
       </table>
