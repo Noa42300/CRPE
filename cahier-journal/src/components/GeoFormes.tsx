@@ -10,6 +10,7 @@
 import { useRef, useState } from "react";
 import { requestFullscreen } from "../lib/board";
 import { FicheModele, SectionBar, Exo, LignesModele } from "./ficheModele";
+import { EvalFrame, GrilleLSU } from "./EvalEcritureLettres";
 
 const MA = "#0e7490";
 const CONSIGNE_FONT = "'Aptos','Inter','Segoe UI',system-ui,sans-serif";
@@ -769,5 +770,93 @@ export function FicheTrianglesBonusCE2() {
         <LignesModele n={1} />
       </Exo>
     </FicheModele>
+  );
+}
+
+/* ======================================================================
+ * ÉVALUATION — Les types de triangles (CE1 / CE2, grille LSU).
+ * ==================================================================== */
+function ExoEvalTri({ n, consigne, children }: { n: number; consigne: React.ReactNode; children?: React.ReactNode }) {
+  return (
+    <div style={{ marginBottom: "2mm" }}>
+      <div style={{ fontSize: "13px", fontWeight: 700, fontFamily: CONSIGNE_FONT }}>
+        <span style={{ fontWeight: 800 }}>{n}.</span> <span style={{ textDecoration: "underline", textUnderlineOffset: "2px" }}>{consigne}</span>
+      </div>
+      {children && <div style={{ marginTop: "1.5mm", paddingLeft: "3mm" }}>{children}</div>}
+    </div>
+  );
+}
+const triRow: React.CSSProperties = { display: "flex", gap: "8mm", alignItems: "flex-end", flexWrap: "wrap" };
+
+export function EvalTrianglesCE1() {
+  return (
+    <EvalFrame titre="Les triangles" niveau="CE1" duree="~20 min" accent={MA}>
+      <ExoEvalTri n={1} consigne={<><b>Entoure</b> seulement les triangles.</>}>
+        <div style={triRow}>
+          <Forme type="triangle" s={46} /><Forme type="carre" s={46} /><Forme type="triangle" s={46} />
+          <Forme type="cercle" s={46} /><Forme type="rectangle" s={46} /><Forme type="triangle" s={46} />
+        </div>
+      </ExoEvalTri>
+      <ExoEvalTri n={2} consigne={<><b>Écris</b> combien un triangle a de <b>côtés</b> et de <b>sommets</b>.</>}>
+        <div style={{ fontFamily: CURSIVE, fontSize: "16px", lineHeight: 2 }}>côtés : ……&nbsp;&nbsp;&nbsp; sommets : ……</div>
+      </ExoEvalTri>
+      <ExoEvalTri n={3} consigne={<><b>Colorie</b> le triangle qui a un <b>angle droit</b> (le triangle rectangle).</>}>
+        <div style={triRow}>
+          <TriangleType kind="isocele" s={60} fill="#fff" /><TriangleType kind="rectangle" s={60} fill="#fff" /><TriangleType kind="equilateral" s={60} fill="#fff" />
+        </div>
+      </ExoEvalTri>
+      <ExoEvalTri n={4} consigne={<><b>Trace</b> un triangle à la règle (relie les 3 points).</>}>
+        <TraceZone h="34mm" pts={[[12, 25], [33, 6], [56, 25]]} />
+      </ExoEvalTri>
+      <GrilleLSU accent={MA} competences={[
+        "Reconnaître un triangle parmi d'autres formes",
+        "Savoir qu'un triangle a 3 côtés et 3 sommets",
+        "Repérer le triangle rectangle (l'angle droit)",
+        "Tracer un triangle à la règle sur le quadrillage",
+      ]} />
+    </EvalFrame>
+  );
+}
+
+export function EvalTrianglesCE2() {
+  return (
+    <EvalFrame titre="Les types de triangles" niveau="CE2" duree="~20 min" accent={MA}>
+      <ExoEvalTri n={1} consigne={<><b>Écris</b> sous chaque triangle son nom : <i>rectangle · isocèle · équilatéral · quelconque</i>.</>}>
+        <div style={triRow}>
+          {["rectangle", "isocele", "equilateral", "quelconque"].map((k) => (
+            <div key={k} style={{ textAlign: "center" }}>
+              <TriangleType kind={k} s={58} fill="#fff" />
+              <div style={{ borderBottom: "1.4px solid #9aa4b2", width: "28mm", height: "6mm" }} />
+            </div>
+          ))}
+        </div>
+      </ExoEvalTri>
+      <ExoEvalTri n={2} consigne={<><b>Relie</b> chaque triangle à sa propriété.</>}>
+        <div style={{ display: "flex", justifyContent: "space-between", fontFamily: CURSIVE, fontSize: "15px", padding: "0 6mm", lineHeight: 2.1 }}>
+          <div><div>rectangle •</div><div>isocèle •</div><div>équilatéral •</div></div>
+          <div style={{ textAlign: "right" }}><div>• 3 côtés égaux</div><div>• un angle droit</div><div>• 2 côtés égaux</div></div>
+        </div>
+      </ExoEvalTri>
+      <ExoEvalTri n={3} consigne={<><b>Vrai ou faux ?</b> Écris V ou F.</>}>
+        <div style={{ fontFamily: CURSIVE, fontSize: "15px", lineHeight: 1.9 }}>
+          …… Un triangle équilatéral a 3 côtés égaux.<br />
+          …… Un triangle rectangle a 2 angles droits.<br />
+          …… Un triangle isocèle a 2 côtés égaux.
+        </div>
+      </ExoEvalTri>
+      <ExoEvalTri n={4} consigne={<><b>Trace</b> un triangle <b>rectangle</b> (code l'angle droit).</>}>
+        <TraceZone h="30mm" pts={[[12, 7], [12, 25], [40, 25]]} />
+      </ExoEvalTri>
+      <ExoEvalTri n={5} consigne={<><b>Trace</b> un triangle <b>isocèle</b> (code les 2 côtés égaux).</>}>
+        <TraceZone h="30mm" pts={[[28, 5], [12, 26], [44, 26]]} />
+      </ExoEvalTri>
+      <GrilleLSU accent={MA} competences={[
+        "Nommer les types de triangles (rectangle, isocèle, équilatéral)",
+        "Connaître leurs propriétés (côtés égaux, angle droit)",
+        "Reconnaître l'angle droit (équerre)",
+        "Tracer un triangle rectangle sur le quadrillage",
+        "Tracer un triangle isocèle sur le quadrillage",
+      ]} />
+    </EvalFrame>
   );
 }

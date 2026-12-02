@@ -15,9 +15,10 @@ export function RessourcesView() {
   const [matiere, setMatiere] = useState("transversal");
 
   const liste = useMemo(
-    () => RESSOURCES.filter((r) => matiere === "transversal" || r.matieres.includes(matiere)),
+    () => RESSOURCES.filter((r) => r.public !== "parents" && (matiere === "transversal" || r.matieres.includes(matiere))),
     [matiere],
   );
+  const parents = useMemo(() => RESSOURCES.filter((r) => r.public === "parents"), []);
 
   const open = (url: string) => window.open(url, "_blank", "noopener,noreferrer");
   const rechercheGlobale = () => {
@@ -79,6 +80,34 @@ export function RessourcesView() {
             </span>
           </button>
         ))}
+      </div>
+
+      {/* Sous-rubrique : ressources pour les parents (travail à la maison) */}
+      <div className="mt-8">
+        <h2 className="text-lg font-bold text-slate-900 dark:text-white">👨‍👩‍👧 Pour les parents — travailler à la maison</h2>
+        <p className="mb-3 text-sm text-slate-500 dark:text-slate-400">
+          Des sites gratuits à donner aux familles pour réviser / s'entraîner en ligne à la maison.
+        </p>
+        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          {parents.map((r) => (
+            <button
+              key={r.nom}
+              onClick={() => open(ressourceUrl(r, mot))}
+              className="card group flex flex-col items-start p-4 text-left transition hover:border-ink-400 hover:shadow-md"
+            >
+              <div className="mb-1 flex w-full items-center gap-2">
+                <span className="text-sm font-bold text-slate-900 dark:text-white">{r.nom}</span>
+                <span className="ml-auto rounded-full bg-emerald-100 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-emerald-700 dark:bg-emerald-500/20 dark:text-emerald-300">
+                  Parents
+                </span>
+              </div>
+              <p className="text-[13px] leading-snug text-slate-600 dark:text-slate-300">{r.description}</p>
+              <span className="mt-2 text-[12px] font-semibold text-ink-600 group-hover:underline dark:text-ink-300">
+                {mot.trim() ? `Chercher « ${mot.trim()} » →` : "Ouvrir →"}
+              </span>
+            </button>
+          ))}
+        </div>
       </div>
 
       <p className="mt-4 text-[12px] text-slate-400 dark:text-slate-500">
