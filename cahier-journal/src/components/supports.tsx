@@ -22,6 +22,10 @@ import { PronomsDiapo, PronomsLecon, FichePronomsCE1, FichePronomsCE2 } from "./
 import { QuadriDiapo, QuadriLecon, FicheQuadriCE1, FicheQuadriCE2, TrianglesTypesDiapo, TrianglesTypesLecon, FicheTrianglesTypesCE1, FicheTrianglesTypesCE2, FicheTrianglesBonusCE1, FicheTrianglesBonusCE2, EvalTrianglesCE1, EvalTrianglesCE2, FicheReproductionCE1, FicheReproductionCE2 } from "./GeoFormes";
 import { FicheColoriageClasses } from "./ColoriageMagiqueClasses";
 import { EgypteDieuxDiapo, EgypteDieuxLecon, EgypteDieuxExos } from "./EgypteDieux";
+import { CleopatreDiapo, CleopatreLecon, CleopatreExos } from "./EgypteCleopatre";
+import { HieroglyphesDiapo, HieroglyphesLecon, FicheHieroPrenom } from "./Hieroglyphes";
+import { ProductionEcritEgypte } from "./ProductionEcritEgypte";
+import { PaysagesDiapo, PaysagesLecon, PaysagesExos } from "./PaysagesFrance";
 import { EpsSportCo6v6, EpsEpervier } from "./EpsTerrainSupport";
 import { LireCarteLecon, FicheLireCarte } from "./GeoLireCarte";
 import { MotsFlashSportDiapo, DicteeSportFiche } from "./DicteeFlash";
@@ -1440,6 +1444,28 @@ export function supportsForActivity(activityId: string): SupportFourni[] {
         { key: "tri-lecon", label: "Les types de triangles — Leçon à coller (cahier rouge)", node: <TrianglesTypesLecon /> },
         { key: "tri-ce1", label: "Les triangles — Fiche CE1 (reconnaître, angle droit, tracer)", node: <FicheTrianglesTypesCE1 /> },
         { key: "tri-ce2", label: "Les types de triangles — Fiche CE2 (rectangle/isocèle/équilatéral, tracer)", node: <FicheTrianglesTypesCE2 /> },
+      ];
+    case "m08hist":
+      return [
+        { key: "cleo-diapo", label: "Cléopâtre — Diaporama (vraies images : buste, Jules César…)", node: <CleopatreDiapo /> },
+        { key: "cleo-lecon", label: "Cléopâtre — Leçon à coller (cahier d'histoire)", node: <CleopatreLecon /> },
+        { key: "cleo-exos", label: "Cléopâtre — Fiche d'exercices (vrai/faux, relier, dessine)", node: <CleopatreExos /> },
+      ];
+    case "m08geo":
+      return [
+        { key: "pays-diapo", label: "Les paysages de France — Diaporama (vraies photos : montagne, mer, campagne, ville)", node: <PaysagesDiapo /> },
+        { key: "pays-lecon", label: "Les paysages de France — Leçon à coller", node: <PaysagesLecon /> },
+        { key: "pays-exos", label: "Les paysages de France — Fiche d'exercices (relier, trier, compléter)", node: <PaysagesExos /> },
+      ];
+    case "m15hist":
+      return [
+        { key: "hiero-diapo", label: "Les hiéroglyphes — Diaporama (vraies photos + pierre de Rosette)", node: <HieroglyphesDiapo /> },
+        { key: "hiero-lecon", label: "Les hiéroglyphes — Leçon à coller (cahier d'histoire)", node: <HieroglyphesLecon /> },
+        { key: "hiero-prenom", label: "Mon prénom en hiéroglyphes — Fiche (alphabet imagé + décodage)", node: <FicheHieroPrenom /> },
+      ];
+    case "m15prod":
+      return [
+        { key: "prod-egypte", label: "Production d'écrit — Je raconte l'Égypte ancienne (tâche finale, banque de mots + amorces)", node: <ProductionEcritEgypte /> },
       ];
     case "l07fr":
       return [

@@ -13619,81 +13619,407 @@
   },
   {
    "date": "2026-12-08",
+   "updatedAt": 1796302115049,
    "info": {
-    "effectifPrevu": 23,
-    "presents": null,
-    "absents": null,
-    "absentsNames": "",
     "rappels": [
      {
-      "id": "rap-20261208-cm-ebep-c1",
-      "texte": "CM EBEP C1",
-      "type": "reunion"
-     },
-     {
-      "id": "rap-20261208-fluence",
-      "texte": "Séance fluence (lecture à voix haute) prête — à faire une fois les livres de lecture en cours terminés",
+      "texte": "Évaluation des pronoms personnels : LIBRE / à la demande cette semaine (au fond de la classe, quand l'élève se sent prêt).",
       "type": "autre"
      }
     ],
-    "events": []
+    "devoirs": "FRANÇAIS : relire la leçon sur l'adjectif. HISTOIRE : apprendre la leçon sur Cléopâtre. GÉOGRAPHIE : revoir les paysages de France."
    },
    "slots": [
     {
-     "start": "13:30",
-     "end": "14:30",
+     "id": "slot-20261208-0",
+     "disciplineId": "autre",
+     "start": "08:30",
+     "end": "08:50",
      "activities": [
       {
-       "id": "fluLecture",
+       "id": "m08rit",
+       "niveaux": [
+        "classe"
+       ],
+       "title": "Rituel du matin — phrase du jour (adjectif) + problème",
+       "objectif": "Réactiver l'adjectif (phrase du jour) et résoudre un problème différencié.",
+       "competence": "Manipuler l'adjectif ; résoudre un problème.",
+       "competenceRef": "Programmes du cycle 2 — étude de la langue et résolution de problèmes.",
+       "progPeriode": "P2",
+       "progDomaine": "",
+       "progSequence": "Rituels",
+       "progSeance": "",
+       "progRef": "",
+       "organisation": [
+        "collectif",
+        "individuel"
+       ],
+       "roleEnseignant": [
+        "étayage"
+       ],
+       "deroulement": [
+        {
+         "id": "m08r1",
+         "label": "Phrase du jour + problème (20 min)",
+         "note": "« On écrit la phrase du jour : on cherche l'adjectif et on dit comment est le nom. »\n« CE2 : on accorde l'adjectif si on change le nom. »\n« Puis le problème du jour sur l'ardoise : on recopie l'énoncé, on cherche. »\n« On corrige ensemble au tableau. »\n(je passe vérifier.)"
+        }
+       ],
+       "materiel": "Ardoises, cahier du jour.",
+       "video": "",
+       "differenciation": "",
+       "depassement": "",
+       "correction": "",
+       "obstacles": "",
+       "bilan": "",
+       "aReprendre": "",
+       "devoirs": "",
+       "notesProchaine": "",
+       "disciplineId": "autre",
+       "updatedAt": 1796302115049
+      }
+     ]
+    },
+    {
+     "id": "slot-20261208-1",
+     "disciplineId": "francais",
+     "start": "08:50",
+     "end": "10:10",
+     "activities": [
+      {
+       "id": "m08fr",
        "niveaux": [
         "classe"
        ],
        "title": "Français (lecture) — Bien lire à voix haute : la fluence",
-       "objectif": "Lire un texte à voix haute avec fluidité : sans erreur, à un débit adapté, en respectant la ponctuation (le ton), à partir d'une fable de La Fontaine.",
-       "competence": "Lire avec fluidité et de manière expressive : respecter la ponctuation, lire par groupes de mots, mettre le ton.",
-       "competenceRef": "Programme de français du cycle 2 — BO n° 41 du 31 octobre 2024 (rentrée 2025), « Lecture et compréhension de l'écrit » (lecture à voix haute). D'après le livret d'accompagnement Éduscol 2025, séquence « Lecture : enseigner la fluence à visée expressive ».",
+       "objectif": "Lire à voix haute de façon fluide et expressive (vitesse, ponctuation, intonation).",
+       "competence": "Lire avec fluidité un texte court ; respecter la ponctuation.",
+       "competenceRef": "Programme de français du cycle 2 — BO n° 41 du 31/10/2024 : lecture à voix haute, fluence.",
        "progPeriode": "P2",
-       "progDomaine": "Lecture et compréhension de l'écrit",
-       "progSequence": "Lecture — la fluence (à visée expressive)",
-       "progSeance": "Séance 1 — Lire à voix haute (Le Corbeau et le Renard)",
+       "progDomaine": "",
+       "progSequence": "Lecture — fluence",
+       "progSeance": "Séance",
        "progRef": "",
        "organisation": [
         "collectif",
-        "atelier",
+        "binôme",
         "individuel"
        ],
        "roleEnseignant": [
-        "Je modélise la lecture fluide, j'anime les groupes de besoin, j'écoute et je guide l'entraînement."
+        "guidage",
+        "étayage"
        ],
        "deroulement": [
         {
-         "id": "flu1",
-         "label": "Découverte + modèle (projeté, 15 min)",
-         "note": "« Aujourd'hui, on apprend à bien lire à voix haute : c'est ce qu'on appelle la fluence. »\n« Bien lire, c'est trois choses : lire tous les mots sans erreur, ni trop vite ni trop lentement, et mettre le ton. »\n« La ponctuation me donne le ton : au point je m'arrête, à la virgule petite pause, le ? fait monter ma voix, le ! je lis plus fort. »\n« Écoutez-moi lire la fable, repérez où je m'arrête et où je respire. » (je lis Le Corbeau et le Renard de façon expressive.)\n« On lit par groupes de mots, pas mot à mot : les barres / montrent où respirer. »\n(je fais relire une ou deux lignes par quelques élèves, je corrige le phrasé.)"
+         "id": "m08f1",
+         "label": "Modèle & repères (15 min)",
+         "note": "« Bien lire à voix haute, c'est lire sans se tromper, à la bonne vitesse, et avec le ton. »\n« J'écoute : je lis le texte, vous repérez où je m'arrête (les points) et où je mets le ton. »\n« On repère la ponctuation : le point = je m'arrête, la virgule = petite pause, le ? = je monte la voix. »\n(je lis le texte modèle.)"
         },
         {
-         "id": "flu2",
-         "label": "Leçon + entraînement en ateliers (35 min)",
-         "note": "« On colle la leçon “Bien lire à voix haute”. »\n« Chacun prend sa fiche : les CE1 ont le début de la fable, les CE2 la fable entière. »\n« Vous lisez d'abord à voix basse, puis 3 fois à voix haute : à chaque fois vous lisez mieux. »\n« Par deux : l'un lit, l'autre écoute et coche la grille (sans erreur ? pauses ? le ton ? groupes de mots ?), puis on échange. »\n« Je passe dans les groupes ; je prends les lecteurs les plus fragiles en lecture guidée (décodage puis phrasé). »\n« Pour finir, deux ou trois volontaires lisent devant la classe et on dit ce qui est réussi. »"
+         "id": "m08f2",
+         "label": "Entraînement en binômes (35 min)",
+         "note": "« À deux : l'un lit, l'autre suit avec le doigt et aide. Puis on échange. »\n« On lit la même phrase plusieurs fois pour aller plus vite et mettre le ton. »\n« Je passe écouter chaque binôme. »\n(différenciation : texte adapté CE1/CE2.)"
+        },
+        {
+         "id": "m08f3",
+         "label": "Lecture devant les autres & bilan (10 min)",
+         "note": "« Qui veut lire une phrase à voix haute devant la classe ? »\n« On écoute et on dit ce qui était bien (la vitesse, le ton). »\n« On range. »\n(je valorise les progrès.)"
         }
        ],
-       "materiel": "Diaporama « Bien lire à voix haute (fluence) » + leçon à coller + fiches d'entraînement CE1/CE2 (fable Le Corbeau et le Renard) — voir Documents à imprimer. Cahier bleu (leçon de français).",
+       "materiel": "Textes de fluence différenciés (banque Éduscol français 2025). Chronomètre possible.",
        "video": "",
-       "differenciation": "CE1 : texte raccourci (début de la fable), gros caractères, barres de groupes données ; objectif lire sans erreur puis à la bonne vitesse. CE2 : fable entière, objectif lecture expressive (ton, voix des personnages). Lecteurs fragiles : lecture guidée (décodage syllabique puis phrasé), ligne à ligne.",
-       "depassement": "Lire la fable en « jouant » les deux personnages (voix du Renard / du Corbeau) ; mémoriser les premiers vers.",
-       "correction": "Réussite : lecture sans erreur, pauses à la ponctuation, intonation des ? ! et des paroles « … », lecture par groupes de mots ; progrès sur les 3 lectures successives.",
-       "obstacles": "Erreurs fréquentes : lecture mot à mot (hachée), ponctuation non marquée, lecture trop rapide sans comprendre. Remédiation : relire par groupes (barres /), suivre du doigt, relire 3 fois, modèle de l'adulte puis lecture en écho.",
+       "differenciation": "CE1 : texte court, prosodie. CE2 : texte plus long, lecture expressive (ponctuation, intonation).",
+       "depassement": "",
+       "correction": "",
+       "obstacles": "Erreurs fréquentes : lire trop vite sans le ton, buter sur les mots longs. Remédiation : relecture, segmenter les mots, lire par groupes de souffle.",
        "bilan": "",
        "aReprendre": "",
-       "devoirs": "Relire la fable à la maison, à voix haute, 2 fois (bien mettre le ton).",
+       "devoirs": "",
        "notesProchaine": "",
-       "disciplineId": "francais"
+       "disciplineId": "francais",
+       "updatedAt": 1796302115049
+      }
+     ]
+    },
+    {
+     "id": "slot-20261208-2",
+     "disciplineId": "recreation",
+     "start": "10:10",
+     "end": "10:40",
+     "activities": [
+      {
+       "id": "m08rec",
+       "niveaux": [
+        "classe"
+       ],
+       "title": "Récréation",
+       "organisation": [],
+       "roleEnseignant": [],
+       "deroulement": [],
+       "disciplineId": "recreation",
+       "updatedAt": 1796302115049
+      }
+     ]
+    },
+    {
+     "id": "slot-20261208-3",
+     "disciplineId": "maths",
+     "start": "10:40",
+     "end": "11:30",
+     "activities": [
+      {
+       "id": "m08mu",
+       "niveaux": [
+        "classe"
+       ],
+       "title": "Maths (géométrie) — Reproduction de figures (entraînement) & révision des triangles",
+       "objectif": "S'entraîner à reproduire des figures sur quadrillage et réviser les types de triangles (avant l'évaluation du lundi 14).",
+       "competence": "Reproduire une figure sur quadrillage ; reconnaître les types de triangles.",
+       "competenceRef": "Programme de maths du cycle 2 — BO n° 41 : espace et géométrie.",
+       "progPeriode": "P2",
+       "progDomaine": "",
+       "progSequence": "Géométrie — reproduction / triangles",
+       "progSeance": "Entraînement",
+       "progRef": "",
+       "organisation": [
+        "individuel",
+        "collectif"
+       ],
+       "roleEnseignant": [
+        "étayage",
+        "autonomie"
+       ],
+       "deroulement": [
+        {
+         "id": "m08m1",
+         "label": "Reproduction & révision (45 min)",
+         "note": "« On s'entraîne à reproduire des figures sur quadrillage : on compte les carreaux, on trace à la règle. »\n« On révise aussi les triangles : rectangle (angle droit), isocèle (2 côtés égaux), équilatéral (3 côtés égaux). »\n« Lundi prochain, il y aura l'évaluation : on révise bien la leçon des triangles. »\n« Celui qui a fini prend une figure bonus. »\n(je cible les élèves fragiles en géométrie.)"
+        }
+       ],
+       "materiel": "Fiches de reproduction (CE1/CE2), leçon des triangles. Règle, équerre.",
+       "video": "",
+       "differenciation": "",
+       "depassement": "",
+       "correction": "",
+       "obstacles": "",
+       "bilan": "",
+       "aReprendre": "",
+       "devoirs": "",
+       "notesProchaine": "",
+       "disciplineId": "maths",
+       "updatedAt": 1796302115049
+      }
+     ]
+    },
+    {
+     "id": "slot-20261208-4",
+     "disciplineId": "cantine",
+     "start": "11:30",
+     "end": "13:30",
+     "activities": [
+      {
+       "id": "m08rep",
+       "niveaux": [
+        "classe"
+       ],
+       "title": "Pause méridienne",
+       "organisation": [],
+       "roleEnseignant": [],
+       "deroulement": [],
+       "disciplineId": "cantine",
+       "updatedAt": 1796302115049
+      }
+     ]
+    },
+    {
+     "id": "slot-20261208-5",
+     "disciplineId": "francais",
+     "start": "13:30",
+     "end": "14:00",
+     "activities": [
+      {
+       "id": "m08dic",
+       "niveaux": [
+        "classe"
+       ],
+       "title": "Français (orthographe) — Révision des mots + dictée",
+       "objectif": "Réviser les mots de la semaine et écrire une courte dictée.",
+       "competence": "Mémoriser l'orthographe de mots ; écrire sous la dictée.",
+       "competenceRef": "Programme de français du cycle 2 — BO n° 41 : orthographe lexicale.",
+       "progPeriode": "P2",
+       "progDomaine": "",
+       "progSequence": "Dictées maison",
+       "progSeance": "",
+       "progRef": "",
+       "organisation": [
+        "collectif",
+        "individuel"
+       ],
+       "roleEnseignant": [
+        "correction"
+       ],
+       "deroulement": [
+        {
+         "id": "m08d1",
+         "label": "Révision + dictée (30 min)",
+         "note": "« On révise les mots appris, on les épelle. »\n« Puis dictée : j'énonce, vous écrivez, on se relit. »\n« On corrige, chacun compte ses réussites. »\n(cahier vert.)"
+        }
+       ],
+       "materiel": "Cahier de dictée (vert). Liste de mots de la semaine.",
+       "video": "",
+       "differenciation": "",
+       "depassement": "",
+       "correction": "",
+       "obstacles": "",
+       "bilan": "",
+       "aReprendre": "",
+       "devoirs": "",
+       "notesProchaine": "",
+       "disciplineId": "francais",
+       "updatedAt": 1796302115049
+      }
+     ]
+    },
+    {
+     "id": "slot-20261208-6",
+     "disciplineId": "qlm",
+     "start": "14:00",
+     "end": "15:10",
+     "activities": [
+      {
+       "id": "m08geo",
+       "niveaux": [
+        "classe"
+       ],
+       "title": "Géographie — Les paysages de France",
+       "objectif": "Découvrir les grands types de paysages de France : la montagne, le bord de mer, la campagne, la ville.",
+       "competence": "Reconnaître et nommer différents paysages ; décrire ce qu'on y voit.",
+       "competenceRef": "Programmes 2018/2020 — Questionner le monde (l'espace) : se repérer dans l'espace, du proche au lointain (les paysages).",
+       "progPeriode": "P2",
+       "progDomaine": "",
+       "progSequence": "Géographie — les paysages",
+       "progSeance": "Découverte",
+       "progRef": "",
+       "organisation": [
+        "collectif",
+        "individuel"
+       ],
+       "roleEnseignant": [
+        "découverte",
+        "guidage"
+       ],
+       "deroulement": [
+        {
+         "id": "m08g1",
+         "label": "Découverte — vraies photos (15 min)",
+         "note": "« Aujourd'hui, on regarde les paysages de France : tout ce qu'on voit autour de nous change selon les endroits. »\n« Je projette de vraies photos : qu'est-ce que vous voyez ici ? des montagnes… ici ? la mer… »\n« On nomme : la montagne, le bord de mer, la campagne, la ville. »\n« On dit ce qu'on y trouve (des sommets, des plages, des champs, des immeubles). »\n(je projette le diaporama.)"
+        },
+        {
+         "id": "m08g2",
+         "label": "Leçon à coller (15 min)",
+         "note": "« On colle la leçon. »\n« On lit ensemble : un paysage, c'est ce qu'on voit ; il y en a plusieurs sortes. »\n« On repère nos paysages près de chez nous : la montagne (le Pilat), la campagne. »\n(cahier de géographie.)"
+        },
+        {
+         "id": "m08g3",
+         "label": "Exercices (30 min)",
+         "note": "« On fait la fiche : relier chaque paysage à ce qu'on y voit, classer les mots, compléter. »\n« À la fin, on dessine son paysage préféré et on écrit une phrase. »\n« Je passe aider. »\n(différenciation : CE1 relier/classer, CE2 + la phrase descriptive.)"
+        }
+       ],
+       "materiel": "Diaporama (vraies photos), leçon à coller, fiche d'exercices (ci-dessous).",
+       "video": "",
+       "differenciation": "CE1 : reconnaître / relier / classer. CE2 : + décrire par écrit un paysage.",
+       "depassement": "Décrire le paysage autour de l'école (ville ? campagne ?).",
+       "correction": "Montagne = sommets, neige · bord de mer = mer, plages · campagne = champs, fermes · ville = immeubles, rues.",
+       "obstacles": "Erreurs fréquentes : confondre campagne et montagne. Remédiation : s'appuyer sur un élément clé (sommet = montagne, plage = bord de mer).",
+       "bilan": "",
+       "aReprendre": "",
+       "devoirs": "",
+       "notesProchaine": "",
+       "disciplineId": "qlm",
+       "updatedAt": 1796302115049
+      }
+     ]
+    },
+    {
+     "id": "slot-20261208-7",
+     "disciplineId": "recreation",
+     "start": "15:10",
+     "end": "15:40",
+     "activities": [
+      {
+       "id": "m08rec2",
+       "niveaux": [
+        "classe"
+       ],
+       "title": "Récréation",
+       "organisation": [],
+       "roleEnseignant": [],
+       "deroulement": [],
+       "disciplineId": "recreation",
+       "updatedAt": 1796302115049
+      }
+     ]
+    },
+    {
+     "id": "slot-20261208-8",
+     "disciplineId": "qlm",
+     "start": "15:40",
+     "end": "16:30",
+     "activities": [
+      {
+       "id": "m08hist",
+       "niveaux": [
+        "classe"
+       ],
+       "title": "Histoire — Cléopâtre, la dernière reine d'Égypte",
+       "objectif": "Découvrir Cléopâtre, la dernière reine (pharaonne) de l'Égypte ancienne : une reine intelligente ; après elle, l'Égypte devient romaine.",
+       "competence": "Situer et caractériser un personnage de l'Antiquité (Cléopâtre).",
+       "competenceRef": "Programmes 2018/2020 — Questionner le monde (le temps) : l'Antiquité, l'Égypte ancienne.",
+       "progPeriode": "P2",
+       "progDomaine": "",
+       "progSequence": "Histoire — l'Égypte",
+       "progSeance": "Cléopâtre",
+       "progRef": "",
+       "organisation": [
+        "collectif",
+        "individuel"
+       ],
+       "roleEnseignant": [
+        "découverte",
+        "guidage"
+       ],
+       "deroulement": [
+        {
+         "id": "m08h1",
+         "label": "Découverte — qui est Cléopâtre ? (15 min)",
+         "note": "« Aujourd'hui, on rencontre un personnage célèbre de l'Égypte : Cléopâtre. »\n« Je projette de vraies images. Qui était-elle ? La dernière reine d'Égypte, il y a plus de 2000 ans. »\n« C'était une reine très intelligente, qui parlait plusieurs langues. »\n« Elle s'est alliée aux Romains pour protéger l'Égypte. »\n(je projette le diaporama, je fais reformuler.)"
+        },
+        {
+         "id": "m08h2",
+         "label": "Leçon à coller (15 min)",
+         "note": "« On colle la leçon et on la lit ensemble. »\n« Cléopâtre = la dernière reine ; après elle, l'Égypte devient romaine, c'est la fin des pharaons. »\n« On retient le mot : reine / pharaonne. »\n(cahier d'histoire.)"
+        },
+        {
+         "id": "m08h3",
+         "label": "Exercices (20 min)",
+         "note": "« On fait la fiche : vrai/faux, compléter, relier. »\n« À la fin, on dessine Cléopâtre en reine d'Égypte et on écrit une phrase. »\n« Je passe aider. »\n(différenciation : CE1 vrai/faux + relier, CE2 + la phrase.)"
+        }
+       ],
+       "materiel": "Diaporama (vraies images), leçon à coller, fiche d'exercices (ci-dessous).",
+       "video": "",
+       "differenciation": "CE1 : vrai/faux, relier. CE2 : + rédiger une phrase sur Cléopâtre.",
+       "depassement": "Chercher une autre information sur Cléopâtre (Alexandrie, sa bibliothèque).",
+       "correction": "Cléopâtre = dernière reine d'Égypte · intelligente, parlait plusieurs langues · alliée aux Romains · après elle, l'Égypte devient romaine.",
+       "obstacles": "Erreurs fréquentes : situer Cléopâtre à notre époque. Remédiation : repère sur la frise — c'est l'Antiquité, il y a très longtemps.",
+       "bilan": "",
+       "aReprendre": "",
+       "devoirs": "",
+       "notesProchaine": "",
+       "disciplineId": "qlm",
+       "updatedAt": 1796302115049
       }
      ]
     }
-   ],
-   "createdAt": 1790700000000,
-   "updatedAt": 1795161768905
+   ]
   },
   {
    "date": "2026-12-14",
@@ -13768,6 +14094,397 @@
        "devoirs": "",
        "notesProchaine": "",
        "disciplineId": "maths"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "updatedAt": 1796302115049,
+   "info": {
+    "rappels": [
+     {
+      "texte": "Dernier mardi avant les vacances : finir les cahiers, tâche finale Égypte (production d'écrit).",
+      "type": "autre"
+     }
+    ],
+    "devoirs": "Vacances : rien d'écrit. Relire les leçons d'histoire sur l'Égypte. Réviser les tables de multiplication."
+   },
+   "slots": [
+    {
+     "id": "slot-20261215-0",
+     "disciplineId": "autre",
+     "start": "08:30",
+     "end": "08:50",
+     "activities": [
+      {
+       "id": "m15rit",
+       "niveaux": [
+        "classe"
+       ],
+       "title": "Rituel du matin — phrase du jour (adjectif) + problème",
+       "objectif": "Réactiver l'adjectif et résoudre un problème différencié.",
+       "competence": "Manipuler l'adjectif ; résoudre un problème.",
+       "competenceRef": "Programmes du cycle 2 — étude de la langue et résolution de problèmes.",
+       "progPeriode": "P2",
+       "progDomaine": "",
+       "progSequence": "Rituels",
+       "progSeance": "",
+       "progRef": "",
+       "organisation": [
+        "collectif",
+        "individuel"
+       ],
+       "roleEnseignant": [
+        "étayage"
+       ],
+       "deroulement": [
+        {
+         "id": "m15r1",
+         "label": "Phrase du jour + problème (20 min)",
+         "note": "« Phrase du jour : on cherche l'adjectif. CE2 : on accorde. »\n« Problème du jour sur l'ardoise : on recopie, on cherche, on corrige. »\n(je passe vérifier.)"
+        }
+       ],
+       "materiel": "Ardoises, cahier du jour.",
+       "video": "",
+       "differenciation": "",
+       "depassement": "",
+       "correction": "",
+       "obstacles": "",
+       "bilan": "",
+       "aReprendre": "",
+       "devoirs": "",
+       "notesProchaine": "",
+       "disciplineId": "autre",
+       "updatedAt": 1796302115049
+      }
+     ]
+    },
+    {
+     "id": "slot-20261215-1",
+     "disciplineId": "francais",
+     "start": "08:50",
+     "end": "10:10",
+     "activities": [
+      {
+       "id": "m15fr",
+       "niveaux": [
+        "classe"
+       ],
+       "title": "Français (grammaire) — L'adjectif : révision avant les vacances",
+       "objectif": "Consolider l'adjectif par des jeux et exercices (repérer, accorder) avant les vacances.",
+       "competence": "Identifier et accorder l'adjectif.",
+       "competenceRef": "Programme de français du cycle 2 — BO n° 41 : grammaire et orthographe.",
+       "progPeriode": "P2",
+       "progDomaine": "",
+       "progSequence": "L'adjectif",
+       "progSeance": "Révision",
+       "progRef": "",
+       "organisation": [
+        "collectif",
+        "individuel"
+       ],
+       "roleEnseignant": [
+        "guidage",
+        "autonomie"
+       ],
+       "deroulement": [
+        {
+         "id": "m15f1",
+         "label": "Jeux & exercices (70 min)",
+         "note": "« On révise l'adjectif : jeu « comment est le nom ? » à l'oral. »\n« Puis exercices : repérer, souligner, accorder (CE2). »\n« Celui qui a fini prend le coloriage magique des classes de mots. »\n« On rappelle : l'adjectif dit comment est le nom et s'accorde avec lui. »\n(je circule, je vérifie l'accord chez les CE2.)"
+        }
+       ],
+       "materiel": "Exercices d'appoint, coloriage magique des classes de mots (pour les rapides).",
+       "video": "",
+       "differenciation": "",
+       "depassement": "",
+       "correction": "",
+       "obstacles": "",
+       "bilan": "",
+       "aReprendre": "",
+       "devoirs": "",
+       "notesProchaine": "",
+       "disciplineId": "francais",
+       "updatedAt": 1796302115049
+      }
+     ]
+    },
+    {
+     "id": "slot-20261215-2",
+     "disciplineId": "recreation",
+     "start": "10:10",
+     "end": "10:40",
+     "activities": [
+      {
+       "id": "m15rec",
+       "niveaux": [
+        "classe"
+       ],
+       "title": "Récréation",
+       "organisation": [],
+       "roleEnseignant": [],
+       "deroulement": [],
+       "disciplineId": "recreation",
+       "updatedAt": 1796302115049
+      }
+     ]
+    },
+    {
+     "id": "slot-20261215-3",
+     "disciplineId": "maths",
+     "start": "10:40",
+     "end": "11:30",
+     "activities": [
+      {
+       "id": "m15mu",
+       "niveaux": [
+        "classe"
+       ],
+       "title": "Maths — Révision (nombres & géométrie) avant les vacances",
+       "objectif": "Réviser la numération et la géométrie vues en P2 (jeux, défis).",
+       "competence": "Réactiver les notions de la période.",
+       "competenceRef": "Programme de maths du cycle 2 — BO n° 41.",
+       "progPeriode": "P2",
+       "progDomaine": "",
+       "progSequence": "Révision P2",
+       "progSeance": "",
+       "progRef": "",
+       "organisation": [
+        "collectif",
+        "individuel"
+       ],
+       "roleEnseignant": [
+        "étayage"
+       ],
+       "deroulement": [
+        {
+         "id": "m15m1",
+         "label": "Révisions & défis (45 min)",
+         "note": "« On révise en jouant : la suite des nombres, les triangles, reproduire une figure. »\n« Défis par deux : qui reproduit la figure le plus juste ? »\n« On récite les tables. »\n(bilan de la période en douceur.)"
+        }
+       ],
+       "materiel": "Jeux de révision, fiches de reproduction, bande numérique.",
+       "video": "",
+       "differenciation": "",
+       "depassement": "",
+       "correction": "",
+       "obstacles": "",
+       "bilan": "",
+       "aReprendre": "",
+       "devoirs": "",
+       "notesProchaine": "",
+       "disciplineId": "maths",
+       "updatedAt": 1796302115049
+      }
+     ]
+    },
+    {
+     "id": "slot-20261215-4",
+     "disciplineId": "cantine",
+     "start": "11:30",
+     "end": "13:30",
+     "activities": [
+      {
+       "id": "m15rep",
+       "niveaux": [
+        "classe"
+       ],
+       "title": "Pause méridienne",
+       "organisation": [],
+       "roleEnseignant": [],
+       "deroulement": [],
+       "disciplineId": "cantine",
+       "updatedAt": 1796302115049
+      }
+     ]
+    },
+    {
+     "id": "slot-20261215-5",
+     "disciplineId": "francais",
+     "start": "13:30",
+     "end": "14:00",
+     "activities": [
+      {
+       "id": "m15dic",
+       "niveaux": [
+        "classe"
+       ],
+       "title": "Français (orthographe) — Dictée bilan",
+       "objectif": "Écrire une courte dictée bilan des mots travaillés en P2.",
+       "competence": "Écrire sous la dictée des mots connus.",
+       "competenceRef": "Programme de français du cycle 2 — BO n° 41 : orthographe lexicale.",
+       "progPeriode": "P2",
+       "progDomaine": "",
+       "progSequence": "Dictées maison",
+       "progSeance": "",
+       "progRef": "",
+       "organisation": [
+        "collectif",
+        "individuel"
+       ],
+       "roleEnseignant": [
+        "correction"
+       ],
+       "deroulement": [
+        {
+         "id": "m15d1",
+         "label": "Dictée bilan (30 min)",
+         "note": "« Dictée bilan : des mots qu'on a appris cette période. »\n« On se relit, on corrige, on compte ses réussites. »\n(cahier vert ; valoriser les progrès.)"
+        }
+       ],
+       "materiel": "Cahier de dictée (vert).",
+       "video": "",
+       "differenciation": "",
+       "depassement": "",
+       "correction": "",
+       "obstacles": "",
+       "bilan": "",
+       "aReprendre": "",
+       "devoirs": "",
+       "notesProchaine": "",
+       "disciplineId": "francais",
+       "updatedAt": 1796302115049
+      }
+     ]
+    },
+    {
+     "id": "slot-20261215-6",
+     "disciplineId": "qlm",
+     "start": "14:00",
+     "end": "15:10",
+     "activities": [
+      {
+       "id": "m15hist",
+       "niveaux": [
+        "classe"
+       ],
+       "title": "Histoire — Les hiéroglyphes (l'écriture égyptienne)",
+       "objectif": "Découvrir les hiéroglyphes : l'écriture des Égyptiens, faite de dessins ; Champollion les a déchiffrés. Écrire son prénom en hiéroglyphes.",
+       "competence": "Comprendre ce qu'est une écriture ancienne (les hiéroglyphes) et son rôle.",
+       "competenceRef": "Programmes 2018/2020 — Questionner le monde (le temps) : l'Antiquité, l'Égypte ancienne.",
+       "progPeriode": "P2",
+       "progDomaine": "",
+       "progSequence": "Histoire — l'Égypte",
+       "progSeance": "Les hiéroglyphes",
+       "progRef": "",
+       "organisation": [
+        "collectif",
+        "individuel"
+       ],
+       "roleEnseignant": [
+        "découverte",
+        "guidage"
+       ],
+       "deroulement": [
+        {
+         "id": "m15h1",
+         "label": "Découverte — vraies photos (15 min)",
+         "note": "« Aujourd'hui, on découvre l'écriture des Égyptiens : les hiéroglyphes. »\n« Je projette de vraies photos : ce sont des petits dessins qui représentent des sons ou des mots. »\n« On les trouve sur les temples, les tombeaux, le papyrus ; les scribes savaient écrire. »\n« Grâce à la pierre de Rosette, Champollion a réussi à les lire. »\n(je projette le diaporama.)"
+        },
+        {
+         "id": "m15h2",
+         "label": "Leçon (10 min)",
+         "note": "« On colle la leçon et on la lit. »\n« Hiéroglyphes = écriture en dessins ; Champollion les a déchiffrés. »\n(cahier d'histoire.)"
+        },
+        {
+         "id": "m15h3",
+         "label": "Mon prénom en hiéroglyphes (35 min)",
+         "note": "« Maintenant le jeu préféré : on écrit son prénom en hiéroglyphes avec l'alphabet imagé ! »\n« Une case = un dessin. On repère chaque lettre dans la clé, on dessine. »\n« On écrit aussi NIL et ROI, et on décode le mot mystère. »\n« On peut inventer un mot secret pour son voisin. »\n(activité motivante ; je passe aider à repérer les symboles.)"
+        }
+       ],
+       "materiel": "Diaporama (vraies photos + pierre de Rosette), leçon à coller, fiche « Mon prénom en hiéroglyphes » (ci-dessous).",
+       "video": "",
+       "differenciation": "CE1 : écrire son prénom + un mot court. CE2 : + décoder et inventer un mot secret.",
+       "depassement": "Écrire une courte phrase en hiéroglyphes.",
+       "correction": "Hiéroglyphes = écriture en dessins ; Champollion les a déchiffrés grâce à la pierre de Rosette. Mot mystère 🐈🏠🦅🍞 = CHAT.",
+       "obstacles": "Erreurs fréquentes : se tromper de symbole. Remédiation : bien suivre la clé de l'alphabet, lettre par lettre.",
+       "bilan": "",
+       "aReprendre": "",
+       "devoirs": "",
+       "notesProchaine": "",
+       "disciplineId": "qlm",
+       "updatedAt": 1796302115049
+      }
+     ]
+    },
+    {
+     "id": "slot-20261215-7",
+     "disciplineId": "recreation",
+     "start": "15:10",
+     "end": "15:40",
+     "activities": [
+      {
+       "id": "m15rec2",
+       "niveaux": [
+        "classe"
+       ],
+       "title": "Récréation",
+       "organisation": [],
+       "roleEnseignant": [],
+       "deroulement": [],
+       "disciplineId": "recreation",
+       "updatedAt": 1796302115049
+      }
+     ]
+    },
+    {
+     "id": "slot-20261215-8",
+     "disciplineId": "qlm",
+     "start": "15:40",
+     "end": "16:30",
+     "activities": [
+      {
+       "id": "m15prod",
+       "niveaux": [
+        "classe"
+       ],
+       "title": "Histoire — Production d'écrit : je raconte l'Égypte (tâche finale)",
+       "objectif": "Tâche finale de la séquence Égypte : écrire ce qu'on a appris (le Nil, les pharaons, les dieux, les hiéroglyphes, Cléopâtre).",
+       "competence": "Produire un court écrit documentaire à partir des connaissances de la séquence.",
+       "competenceRef": "Programmes 2018/2020 — Questionner le monde (le temps) : l'Antiquité, l'Égypte ancienne.",
+       "progPeriode": "P2",
+       "progDomaine": "",
+       "progSequence": "Histoire — l'Égypte",
+       "progSeance": "Production d'écrit (tâche finale)",
+       "progRef": "",
+       "organisation": [
+        "individuel"
+       ],
+       "roleEnseignant": [
+        "guidage",
+        "correction"
+       ],
+       "deroulement": [
+        {
+         "id": "m15p1",
+         "label": "Rappel & amorce (10 min)",
+         "note": "« Pour finir l'Égypte, on va écrire ce qu'on a appris. »\n« On se rappelle : le Nil, les pharaons, les pyramides, les dieux, les hiéroglyphes, Cléopâtre. »\n« Je donne une banque de mots et des amorces : L'Égypte ancienne, c'est… »\n(je note les idées au tableau.)"
+        },
+        {
+         "id": "m15p2",
+         "label": "Écriture (30 min)",
+         "note": "« Chacun écrit sur sa feuille, avec des phrases (majuscule, point). »\n« CE1 : 2 ou 3 phrases avec les amorces. CE2 : 4 à 5 phrases, attention aux accords. »\n« On s'aide de la banque de mots. »\n« Je passe aider et relancer. »\n(différenciation par la quantité et l'autonomie.)"
+        },
+        {
+         "id": "m15p3",
+         "label": "Partage & dessin (10 min)",
+         "note": "« Qui veut lire sa production ? »\n« On ajoute un petit dessin de l'Égypte. »\n« Bravo, on a fini la séquence sur l'Égypte ! »\n(je ramasse pour valoriser / afficher.)"
+        }
+       ],
+       "materiel": "Fiche « Je raconte l'Égypte ancienne » (banque de mots + amorces + lignes + cadre dessin, ci-dessous).",
+       "video": "",
+       "differenciation": "CE1 : 2-3 phrases guidées par les amorces. CE2 : 4-5 phrases, soin des accords.",
+       "depassement": "",
+       "correction": "Production attendue : quelques phrases correctes réemployant le vocabulaire de la séquence (Nil, pharaon, pyramide, dieux, hiéroglyphes, Cléopâtre).",
+       "obstacles": "Erreurs fréquentes : juste une liste de mots. Remédiation : aider à faire des phrases avec les amorces, un mot de la banque par phrase.",
+       "bilan": "",
+       "aReprendre": "",
+       "devoirs": "",
+       "notesProchaine": "",
+       "disciplineId": "qlm",
+       "updatedAt": 1796302115049
       }
      ]
     }
