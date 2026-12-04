@@ -16,27 +16,60 @@ const MOTS_CE2 = [...MOTS_CE1, "la montagne", "glisser", "la température"];
 const TEXTE_CE1 = "C'est l'hiver. La neige tombe sur le jardin. Je mets mon bonnet, mon écharpe et mes gants. Dehors, les flocons dansent dans le ciel froid.";
 const TEXTE_CE2_EN_PLUS = "À la montagne, les enfants glissent sur la neige. La température descend, mais nous aimons jouer dehors.";
 
-export function MotsFlashDiapo() {
+/**
+ * Base commune des diaporamas de mots flash : on fait défiler les mots, et la
+ * DERNIÈRE diapo affiche LA DICTÉE (côté maître) — le texte à lire.
+ */
+interface DictTexte { label?: string; ce1: string; plus: string }
+function MotsFlashDiapoBase({ titre, couleur, mots, textes, consigne }: {
+  titre: string; couleur: string; mots: string[]; textes: DictTexte[]; consigne: string;
+}) {
   const [i, setI] = useState(0);
   const ref = useRef<HTMLDivElement>(null);
-  const mots = MOTS_CE2;
+  const total = mots.length + 1;         // +1 = la diapo « dictée (maître) »
+  const last = total - 1;
+  const surDictee = i === mots.length;
   return (
     <div ref={ref} className="flex w-[92vw] max-w-[900px] flex-col overflow-hidden rounded-2xl bg-white shadow-2xl" style={{ fontFamily: "'Lexend','Nunito',sans-serif" }}>
-      <div className="flex items-center gap-3 px-4 py-2" style={{ background: BLEU }}>
-        <span className="text-sm font-extrabold uppercase tracking-wide text-white">Mots flash · dictée de l'hiver</span>
-        <span className="ml-2 text-xs font-bold text-white/80">{i + 1}/{mots.length}</span>
+      <div className="flex items-center gap-3 px-4 py-2" style={{ background: couleur }}>
+        <span className="text-sm font-extrabold uppercase tracking-wide text-white">Mots flash · {titre}</span>
+        <span className="ml-2 text-xs font-bold text-white/80">{i + 1}/{total}</span>
         <button onClick={() => requestFullscreen(ref.current)} className="ml-auto rounded-full bg-white/20 px-3 py-1 text-xs font-bold text-white hover:bg-white/30">Plein écran</button>
       </div>
       <div className="grid min-h-[48vh] place-items-center p-6">
-        <div className="text-6xl font-extrabold sm:text-7xl" style={{ color: BLEU, fontFamily: CURSIVE }}>{mots[i]}</div>
+        {surDictee ? (
+          <div className="w-full max-w-2xl">
+            <div className="mb-2 flex items-center gap-2">
+              <span className="text-2xl">✍️</span>
+              <span className="text-lg font-extrabold" style={{ color: couleur }}>La dictée — pour le maître</span>
+            </div>
+            <div className="mb-3 rounded-lg bg-amber-50 px-3 py-1.5 text-xs font-semibold text-amber-800">👀 À lire par le maître — ne pas laisser projeté aux élèves.</div>
+            <div className="space-y-3">
+              {textes.map((t, k) => (
+                <div key={k} className="rounded-xl border p-3" style={{ borderColor: `${couleur}55` }}>
+                  {t.label && <div className="mb-1 text-xs font-bold uppercase tracking-wide" style={{ color: couleur }}>{t.label}</div>}
+                  <div className="text-base leading-snug text-stone-800"><b>CE1 :</b> {t.ce1}</div>
+                  <div className="mt-1 text-base leading-snug text-stone-800"><b>CE2 :</b> {t.ce1} <span className="font-semibold">{t.plus}</span></div>
+                </div>
+              ))}
+            </div>
+          </div>
+        ) : (
+          <div className="text-6xl font-extrabold sm:text-7xl" style={{ color: couleur, fontFamily: CURSIVE }}>{mots[i]}</div>
+        )}
       </div>
       <div className="flex items-center justify-between px-5 py-3">
-        <button onClick={() => setI((n) => Math.max(0, n - 1))} disabled={i === 0} className="rounded-full border-2 px-5 py-2 text-lg font-bold disabled:opacity-30" style={{ borderColor: BLEU, color: BLEU }}>◀</button>
-        <span className="text-xs font-bold uppercase tracking-wide text-stone-400">Je lis, je mémorise, je cache.</span>
-        <button onClick={() => setI((n) => Math.min(mots.length - 1, n + 1))} disabled={i === mots.length - 1} className="rounded-full px-6 py-2 text-lg font-bold text-white disabled:opacity-30" style={{ background: BLEU }}>▶</button>
+        <button onClick={() => setI((n) => Math.max(0, n - 1))} disabled={i === 0} className="rounded-full border-2 px-5 py-2 text-lg font-bold disabled:opacity-30" style={{ borderColor: couleur, color: couleur }}>◀</button>
+        <span className="text-xs font-bold uppercase tracking-wide text-stone-400">{surDictee ? "Dictée (maître)" : consigne}</span>
+        <button onClick={() => setI((n) => Math.min(last, n + 1))} disabled={i === last} className="rounded-full px-6 py-2 text-lg font-bold text-white disabled:opacity-30" style={{ background: couleur }}>▶</button>
       </div>
     </div>
   );
+}
+
+export function MotsFlashDiapo() {
+  return <MotsFlashDiapoBase titre="dictée de l'hiver" couleur={BLEU} mots={MOTS_CE2}
+    textes={[{ ce1: TEXTE_CE1, plus: TEXTE_CE2_EN_PLUS }]} consigne="Je lis, je mémorise, je cache." />;
 }
 
 function Lignes({ n }: { n: number }) { return <>{Array.from({ length: n }).map((_, i) => <div key={i} style={{ borderBottom: "1.8px solid #9aa4b2", height: "8mm" }} />)}</>; }
@@ -52,26 +85,8 @@ const TEXTE_VET_CE1 = "C'est l'hiver, il fait froid. Je mets mon manteau, mon bo
 const TEXTE_VET_CE2_EN_PLUS = "Dans la cour, les enfants mettent leur pull et leur blouson. Comme c'est bien d'être au chaud !";
 
 export function MotsFlashVetementsDiapo() {
-  const [i, setI] = useState(0);
-  const ref = useRef<HTMLDivElement>(null);
-  const mots = MOTS_VET_CE2;
-  return (
-    <div ref={ref} className="flex w-[92vw] max-w-[900px] flex-col overflow-hidden rounded-2xl bg-white shadow-2xl" style={{ fontFamily: "'Lexend','Nunito',sans-serif" }}>
-      <div className="flex items-center gap-3 px-4 py-2" style={{ background: VERT }}>
-        <span className="text-sm font-extrabold uppercase tracking-wide text-white">Mots flash · les vêtements</span>
-        <span className="ml-2 text-xs font-bold text-white/80">{i + 1}/{mots.length}</span>
-        <button onClick={() => requestFullscreen(ref.current)} className="ml-auto rounded-full bg-white/20 px-3 py-1 text-xs font-bold text-white hover:bg-white/30">Plein écran</button>
-      </div>
-      <div className="grid min-h-[48vh] place-items-center p-6">
-        <div className="text-6xl font-extrabold sm:text-7xl" style={{ color: VERT, fontFamily: CURSIVE }}>{mots[i]}</div>
-      </div>
-      <div className="flex items-center justify-between px-5 py-3">
-        <button onClick={() => setI((n) => Math.max(0, n - 1))} disabled={i === 0} className="rounded-full border-2 px-5 py-2 text-lg font-bold disabled:opacity-30" style={{ borderColor: VERT, color: VERT }}>◀</button>
-        <span className="text-xs font-bold uppercase tracking-wide text-stone-400">J'écris sur mon ardoise, puis j'efface.</span>
-        <button onClick={() => setI((n) => Math.min(mots.length - 1, n + 1))} disabled={i === mots.length - 1} className="rounded-full px-6 py-2 text-lg font-bold text-white disabled:opacity-30" style={{ background: VERT }}>▶</button>
-      </div>
-    </div>
-  );
+  return <MotsFlashDiapoBase titre="les vêtements" couleur={VERT} mots={MOTS_VET_CE2}
+    textes={[{ ce1: TEXTE_VET_CE1, plus: TEXTE_VET_CE2_EN_PLUS }]} consigne="J'écris sur mon ardoise, puis j'efface." />;
 }
 
 export function DicteeVetementsFiche() {
@@ -140,26 +155,9 @@ const TEXTE_ANI = {
 } as const;
 
 export function MotsFlashAnimauxDiapo() {
-  const [i, setI] = useState(0);
-  const ref = useRef<HTMLDivElement>(null);
-  const mots = MOTS_ANI_CE2;
-  return (
-    <div ref={ref} className="flex w-[92vw] max-w-[900px] flex-col overflow-hidden rounded-2xl bg-white shadow-2xl" style={{ fontFamily: "'Lexend','Nunito',sans-serif" }}>
-      <div className="flex items-center gap-3 px-4 py-2" style={{ background: VERT }}>
-        <span className="text-sm font-extrabold uppercase tracking-wide text-white">Mots flash · les animaux</span>
-        <span className="ml-2 text-xs font-bold text-white/80">{i + 1}/{mots.length}</span>
-        <button onClick={() => requestFullscreen(ref.current)} className="ml-auto rounded-full bg-white/20 px-3 py-1 text-xs font-bold text-white hover:bg-white/30">Plein écran</button>
-      </div>
-      <div className="grid min-h-[48vh] place-items-center p-6">
-        <div className="text-6xl font-extrabold sm:text-7xl" style={{ color: VERT, fontFamily: CURSIVE }}>{mots[i]}</div>
-      </div>
-      <div className="flex items-center justify-between px-5 py-3">
-        <button onClick={() => setI((n) => Math.max(0, n - 1))} disabled={i === 0} className="rounded-full border-2 px-5 py-2 text-lg font-bold disabled:opacity-30" style={{ borderColor: VERT, color: VERT }}>◀</button>
-        <span className="text-xs font-bold uppercase tracking-wide text-stone-400">J'écris sur mon ardoise, puis j'efface.</span>
-        <button onClick={() => setI((n) => Math.min(mots.length - 1, n + 1))} disabled={i === mots.length - 1} className="rounded-full px-6 py-2 text-lg font-bold text-white disabled:opacity-30" style={{ background: VERT }}>▶</button>
-      </div>
-    </div>
-  );
+  return <MotsFlashDiapoBase titre="les animaux" couleur={VERT} mots={MOTS_ANI_CE2}
+    textes={[{ label: "Jour 1", ...TEXTE_ANI[1] }, { label: "Jour 2", ...TEXTE_ANI[2] }]}
+    consigne="J'écris sur mon ardoise, puis j'efface." />;
 }
 
 export function DicteeAnimauxFiche({ jour = 1 }: { jour?: 1 | 2 }) {
@@ -205,26 +203,9 @@ const TEXTE_SPO = {
 } as const;
 
 export function MotsFlashSportDiapo() {
-  const [i, setI] = useState(0);
-  const ref = useRef<HTMLDivElement>(null);
-  const mots = MOTS_SPO_CE2;
-  return (
-    <div ref={ref} className="flex w-[92vw] max-w-[900px] flex-col overflow-hidden rounded-2xl bg-white shadow-2xl" style={{ fontFamily: "'Lexend','Nunito',sans-serif" }}>
-      <div className="flex items-center gap-3 px-4 py-2" style={{ background: VERT }}>
-        <span className="text-sm font-extrabold uppercase tracking-wide text-white">Mots flash · le sport</span>
-        <span className="ml-2 text-xs font-bold text-white/80">{i + 1}/{mots.length}</span>
-        <button onClick={() => requestFullscreen(ref.current)} className="ml-auto rounded-full bg-white/20 px-3 py-1 text-xs font-bold text-white hover:bg-white/30">Plein écran</button>
-      </div>
-      <div className="grid min-h-[48vh] place-items-center p-6">
-        <div className="text-6xl font-extrabold sm:text-7xl" style={{ color: VERT, fontFamily: CURSIVE }}>{mots[i]}</div>
-      </div>
-      <div className="flex items-center justify-between px-5 py-3">
-        <button onClick={() => setI((n) => Math.max(0, n - 1))} disabled={i === 0} className="rounded-full border-2 px-5 py-2 text-lg font-bold disabled:opacity-30" style={{ borderColor: VERT, color: VERT }}>◀</button>
-        <span className="text-xs font-bold uppercase tracking-wide text-stone-400">J'écris sur mon ardoise, puis j'efface.</span>
-        <button onClick={() => setI((n) => Math.min(mots.length - 1, n + 1))} disabled={i === mots.length - 1} className="rounded-full px-6 py-2 text-lg font-bold text-white disabled:opacity-30" style={{ background: VERT }}>▶</button>
-      </div>
-    </div>
-  );
+  return <MotsFlashDiapoBase titre="le sport" couleur={VERT} mots={MOTS_SPO_CE2}
+    textes={[{ label: "Jour 1", ...TEXTE_SPO[1] }, { label: "Jour 2", ...TEXTE_SPO[2] }]}
+    consigne="J'écris sur mon ardoise, puis j'efface." />;
 }
 
 export function DicteeSportFiche({ jour = 1 }: { jour?: 1 | 2 }) {
@@ -267,26 +248,9 @@ const TEXTE_MAI = {
 } as const;
 
 export function MotsFlashMaisonDiapo() {
-  const [i, setI] = useState(0);
-  const ref = useRef<HTMLDivElement>(null);
-  const mots = MOTS_MAI_CE2;
-  return (
-    <div ref={ref} className="flex w-[92vw] max-w-[900px] flex-col overflow-hidden rounded-2xl bg-white shadow-2xl" style={{ fontFamily: "'Lexend','Nunito',sans-serif" }}>
-      <div className="flex items-center gap-3 px-4 py-2" style={{ background: VERT }}>
-        <span className="text-sm font-extrabold uppercase tracking-wide text-white">Mots flash · la maison</span>
-        <span className="ml-2 text-xs font-bold text-white/80">{i + 1}/{mots.length}</span>
-        <button onClick={() => requestFullscreen(ref.current)} className="ml-auto rounded-full bg-white/20 px-3 py-1 text-xs font-bold text-white hover:bg-white/30">Plein écran</button>
-      </div>
-      <div className="grid min-h-[48vh] place-items-center p-6">
-        <div className="text-6xl font-extrabold sm:text-7xl" style={{ color: VERT, fontFamily: CURSIVE }}>{mots[i]}</div>
-      </div>
-      <div className="flex items-center justify-between px-5 py-3">
-        <button onClick={() => setI((n) => Math.max(0, n - 1))} disabled={i === 0} className="rounded-full border-2 px-5 py-2 text-lg font-bold disabled:opacity-30" style={{ borderColor: VERT, color: VERT }}>◀</button>
-        <span className="text-xs font-bold uppercase tracking-wide text-stone-400">J'écris sur mon ardoise, puis j'efface.</span>
-        <button onClick={() => setI((n) => Math.min(mots.length - 1, n + 1))} disabled={i === mots.length - 1} className="rounded-full px-6 py-2 text-lg font-bold text-white disabled:opacity-30" style={{ background: VERT }}>▶</button>
-      </div>
-    </div>
-  );
+  return <MotsFlashDiapoBase titre="la maison" couleur={VERT} mots={MOTS_MAI_CE2}
+    textes={[{ label: "Jour 1", ...TEXTE_MAI[1] }, { label: "Jour 2", ...TEXTE_MAI[2] }]}
+    consigne="J'écris sur mon ardoise, puis j'efface." />;
 }
 
 export function DicteeMaisonFiche({ jour = 1 }: { jour?: 1 | 2 }) {

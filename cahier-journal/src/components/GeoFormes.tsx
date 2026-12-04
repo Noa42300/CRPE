@@ -902,18 +902,29 @@ export function FicheReproductionCE1() {
       <SectionBar couleur={MA}>Je reproduis à l'identique (à la règle)</SectionBar>
       <Repro n={1} w={60} h={40} lignes={[[[15, 10], [35, 10], [35, 30], [15, 30], [15, 10]]]} />
       <Repro n={2} w={60} h={40} lignes={[[[15, 30], [15, 10], [40, 30], [15, 30]]]} />
-      <Repro n={3} w={60} h={40} lignes={[[[20, 15], [40, 15], [40, 32], [20, 32], [20, 15]], [[20, 15], [30, 7], [40, 15]]]} />
+      <Repro n={3} w={60} h={40} lignes={[[[20, 15], [40, 15], [40, 30], [20, 30], [20, 15]], [[20, 15], [30, 5], [40, 15]]]} />
     </FicheModele>
   );
+}
+
+/** Zone blanche (sans quadrillage) pour tracer à la règle graduée (en cm). */
+function BlancZone({ h = "28mm" }: { h?: string }) {
+  return <div style={{ border: "1.3px solid #94a3b8", borderRadius: "2mm", height: h, marginTop: "1mm", background: "#fff" }} />;
 }
 
 export function FicheReproductionCE2() {
   return (
     <FicheModele matiere="Géométrie" titre="Reproduire une figure" couleur={MA} dotActif={2} page="Reproduction de figures · CE2">
       <SectionBar couleur={MA}>Je reproduis à l'identique (à la règle)</SectionBar>
-      <Repro n={1} w={65} h={42} lignes={[[[15, 8], [45, 8], [45, 32], [15, 32], [15, 8]], [[15, 8], [45, 32]], [[45, 8], [15, 32]]]} />
-      <Repro n={2} w={65} h={42} lignes={[[[10, 34], [10, 26], [20, 26], [20, 18], [30, 18], [30, 10], [40, 10], [40, 34], [10, 34]]]} />
-      <Repro n={3} w={65} h={42} lignes={[[[32, 6], [54, 21], [32, 36], [10, 21], [32, 6]], [[32, 6], [32, 36]], [[10, 21], [54, 21]]]} />
+      <Repro n={1} w={65} h={40} lignes={[[[15, 10], [45, 10], [45, 30], [15, 30], [15, 10]], [[15, 10], [45, 30]], [[45, 10], [15, 30]]]} />
+      <Repro n={2} w={65} h={40} lignes={[[[30, 5], [50, 20], [30, 35], [10, 20], [30, 5]], [[30, 5], [30, 35]], [[10, 20], [50, 20]]]} />
+      <SectionBar couleur={MA}>Je trace à la règle graduée (en cm) — sur la feuille blanche</SectionBar>
+      <Exo n={3} couleur={MA} consigne={<><b>Trace</b> un <b>carré</b> de <b>4 cm</b> de côté.</>}>
+        <BlancZone h="30mm" />
+      </Exo>
+      <Exo n={4} couleur={MA} consigne={<><b>Trace</b> un <b>rectangle</b> de <b>6 cm</b> de long et <b>3 cm</b> de large.</>}>
+        <BlancZone h="30mm" />
+      </Exo>
     </FicheModele>
   );
 }
