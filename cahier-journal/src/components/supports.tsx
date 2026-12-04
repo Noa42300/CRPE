@@ -1445,6 +1445,13 @@ export function supportsForActivity(activityId: string): SupportFourni[] {
         { key: "tri-ce1", label: "Les triangles — Fiche CE1 (reconnaître, angle droit, tracer)", node: <FicheTrianglesTypesCE1 /> },
         { key: "tri-ce2", label: "Les types de triangles — Fiche CE2 (rectangle/isocèle/équilatéral, tracer)", node: <FicheTrianglesTypesCE2 /> },
       ];
+    case "m08mu":
+      return [
+        { key: "repro-ce1-8", label: "Reproduction de figures — Fiche CE1 (sur les carreaux, à la règle)", node: <FicheReproductionCE1 /> },
+        { key: "repro-ce2-8", label: "Reproduction de figures — Fiche CE2 (+ tracés en cm à la règle graduée)", node: <FicheReproductionCE2 /> },
+        { key: "tri-trace-ce1", label: "Tracer des triangles — Fiche CE1 (reconnaître + tracer)", node: <FicheTrianglesTypesCE1 /> },
+        { key: "tri-trace-ce2", label: "Tracer des triangles — Fiche CE2 (rectangle/isocèle/équilatéral, tracer)", node: <FicheTrianglesTypesCE2 /> },
+      ];
     case "m08hist":
       return [
         { key: "cleo-diapo", label: "Cléopâtre — Diaporama (vraies images : buste, Jules César…)", node: <CleopatreDiapo /> },

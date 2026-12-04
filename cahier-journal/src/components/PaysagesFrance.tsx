@@ -14,10 +14,10 @@ const CURSIVE = "'Caveat','Comic Neue',cursive";
 const CONSIGNE_FONT = "'Aptos','Inter','Segoe UI',system-ui,sans-serif";
 
 const PAYS = [
-  { t: "Alpes", alt: "la montagne", nom: "la montagne", desc: "des sommets hauts, parfois de la neige" },
-  { t: "Plage", alt: "le bord de mer", nom: "le bord de mer", desc: "la mer, les plages, les ports" },
-  { t: "Prairie", alt: "la campagne", nom: "la campagne", desc: "des champs, des prés, des fermes, des villages" },
-  { t: "Lyon", alt: "la ville", nom: "la ville", desc: "des immeubles, des rues, beaucoup de monde" },
+  { t: "Mont Pilat", alt: "la montagne (le Pilat)", nom: "la montagne", desc: "des sommets, des forêts, parfois de la neige", lieu: "le Pilat, tout près de chez nous" },
+  { t: "Marseille", alt: "le bord de mer (Marseille)", nom: "le bord de mer", desc: "la mer, les plages, les ports", lieu: "Marseille, au bord de la mer Méditerranée" },
+  { t: "Prairie", alt: "la campagne", nom: "la campagne", desc: "des champs, des prés, des fermes, des villages", lieu: "la campagne du Forez" },
+  { t: "Saint-Étienne", alt: "la ville (Saint-Étienne)", nom: "la ville", desc: "des immeubles, des rues, beaucoup de monde", lieu: "Saint-Étienne, notre ville" },
 ];
 
 const ET = ["Les paysages", "La montagne", "Le bord de mer", "La campagne", "La ville", "Je retiens"];
@@ -32,6 +32,7 @@ export function PaysagesDiapo() {
         <h2 className="text-4xl font-extrabold capitalize" style={{ color: GEO }}>{p.nom}</h2>
         <div className="mt-3 flex justify-center"><WikiImage title={p.t} alt={p.alt} accent={GEO} height="clamp(160px, 32vh, 290px)" /></div>
         <p className="mt-3 text-2xl text-stone-600">On y voit : <b>{p.desc}</b>.</p>
+        <p className="mt-1 text-xl font-semibold" style={{ color: GEO }}>📍 Exemple : {p.lieu}</p>
       </div>
     );
   };
@@ -73,11 +74,11 @@ export function PaysagesLecon() {
     <LeconCahier
       titre="Les paysages de France" emojiL="🏔️" emojiR="🏙️" accent={GEO} variant="cote"
       sousTitre="GÉOGRAPHIE · SE REPÉRER EN FRANCE"
-      visuel={<WikiImage title="Alpes" alt="paysage de montagne" accent={GEO} height="140mm" />} visuelMaxH="150mm"
-      legende="La montagne : un paysage de France."
+      visuel={<WikiImage title="Mont Pilat" alt="le Pilat, paysage de montagne près de chez nous" accent={GEO} height="140mm" />} visuelMaxH="150mm"
+      legende="La montagne : le Pilat, tout près de chez nous."
       points={[
         { t: <>Un <MotCle accent={GEO}>paysage</MotCle>, c'est tout ce qu'on voit autour de nous. En France, il y a plusieurs sortes de paysages.</> },
-        { t: <>La <MotCle accent={GEO}>montagne</MotCle> (des sommets, de la neige) · le <MotCle accent={GEO}>bord de mer</MotCle> (la mer, les plages) · la <MotCle accent={GEO}>campagne</MotCle> (des champs, des fermes).</> },
+        { t: <>La <MotCle accent={GEO}>montagne</MotCle> (ex. le <b>Pilat</b>) · le <MotCle accent={GEO}>bord de mer</MotCle> (ex. <b>Marseille</b>, les plages) · la <MotCle accent={GEO}>campagne</MotCle> (des champs, des fermes).</> },
         { t: <>La <MotCle accent={GEO}>ville</MotCle> : beaucoup d'immeubles, de rues et de monde. <b>Saint-Étienne</b> et <b>Lyon</b> sont des villes.</> },
       ]}
       savaisTu={<>💡 <b style={{ color: GEO }}>Le savais-tu ?</b> Près de chez nous, il y a des <b>montagnes</b> (le Pilat, le Forez) et de la <b>campagne</b> : on peut voir plusieurs paysages tout près !</>}
