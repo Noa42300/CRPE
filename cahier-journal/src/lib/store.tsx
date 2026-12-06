@@ -462,6 +462,33 @@ export function StoreProvider({ children }: { children: ReactNode }) {
       });
   }, [ready, reloadAll]);
 
+  // Re-synchronisation à chaque RETOUR sur l'appli (onglet ré-affiché, appli
+  // ré-ouverte depuis l'arrière-plan) : c'est le cas le plus fréquent d'une
+  // PWA installée. Ainsi les mises à jour publiées arrivent sans avoir à
+  // fermer/rouvrir l'appli. Anti-rebond de 15 s pour ne pas spammer.
+  const lastFocusSyncRef = useRef(0);
+  useEffect(() => {
+    if (!ready) return;
+    const onVisible = () => {
+      if (document.visibilityState !== "visible") return;
+      const now = Date.now();
+      if (now - lastFocusSyncRef.current < 15000) return;
+      lastFocusSyncRef.current = now;
+      void syncFromCloud(false)
+        .then((r) => {
+          setLastCloudSync(Date.now());
+          if (r.added > 0 || r.updated > 0) void reloadAll();
+        })
+        .catch(() => {});
+    };
+    document.addEventListener("visibilitychange", onVisible);
+    window.addEventListener("focus", onVisible);
+    return () => {
+      document.removeEventListener("visibilitychange", onVisible);
+      window.removeEventListener("focus", onVisible);
+    };
+  }, [ready, reloadAll]);
+
   const value = useMemo<StoreValue>(
     () => ({
       ready,
