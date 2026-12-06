@@ -28,6 +28,7 @@ import { ProjetsView } from "./components/ProjetsView";
 import { EDTView } from "./components/EDTView";
 import { TableauView } from "./components/TableauView";
 import { PauseActive } from "./components/PauseActive";
+import { SyncStatus } from "./components/SyncStatus";
 import { AdminView } from "./components/AdminView";
 import { LockScreen } from "./components/LockScreen";
 import { hasPin } from "./lib/lock";
@@ -108,6 +109,7 @@ export function App() {
 
         <div className="flex-1 overflow-y-auto">
           <div className="mx-auto w-full max-w-5xl px-4 py-6 sm:px-6 lg:px-8">
+            <SyncStatus />
             {view === "today" && (
               <DayView date={date} onChangeDate={setDate} />
             )}
