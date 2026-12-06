@@ -13262,22 +13262,22 @@
         },
         {
          "id": "l07r2",
-         "label": "Calcul mental — tables (10 min)",
-         "note": "« Maintenant l'ardoise et le feutre. On va réviser les tables. »\n« CE1 : les tables de 2 et de 4. CE2 : les tables de 5 et de 6. »\n« Je dis un calcul, vous écrivez juste le résultat, et vous levez l'ardoise au signal. »\n« On corrige à chaque fois : qui peut me dire combien font 4 fois 6 ? »\n« On se concentre, on ne montre pas sa réponse avant le signal. »\n(je note qui hésite pour y revenir en APC.)"
+         "label": "Calcul mental — ardoise (10 min)",
+         "note": "« Maintenant l'ardoise et le feutre : calcul mental. »\n« CE1 : d'abord des additions et des soustractions un peu costaudes — avec des retenues — puis des tables de 2. »\n« CE2 : une addition ou une soustraction, puis surtout la table de 5. »\n« Je dis le calcul, vous écrivez juste le résultat, et vous levez l'ardoise au signal. »\n« On corrige à chaque fois : qui me dit combien font 5 fois 7 ? »\n(je note qui hésite pour y revenir en APC.)"
         }
        ],
        "materiel": "Cahier d'écriture, modèles du jour. Ardoises et feutres pour le calcul mental. ➜ Possibilité d'une pause active de 2 min (vue « Pause active ») avant d'enchaîner le français.",
        "video": "",
-       "differenciation": "Écriture : lignage adapté / guidage de la main pour les élèves fragiles. Calcul mental : CE1 tables de 2 et 4 ; CE2 tables de 5 et 6 ; table de multiplication affichée en appui pour ceux qui en ont besoin.",
+       "differenciation": "Calcul mental différencié. CE1 (5 calculs) : 34 + 17 · 27 − 18 · 52 − 15 · 2 × 7 · 2 × 9 (3 additions/soustractions AVEC RETENUE, puis 2 fois la table de 2). CE2 (5 calculs) : 63 − 27 · 5 × 4 · 5 × 6 · 5 × 7 · 5 × 9 (une addition/soustraction, puis SURTOUT la table de 5). Écriture : lignage adapté / guidage de la main pour les élèves fragiles ; table de multiplication affichée en appui si besoin.",
        "depassement": "Écriture : copier une courte phrase. Calcul mental : petites questions « à l'envers » (dans 24, combien de fois 4 ?).",
-       "correction": "Calcul mental corrigé au fil de l'eau (ardoises levées). CE1 : 2,4,6,8… / 4,8,12,16… CE2 : 5,10,15… / 6,12,18…",
-       "obstacles": "Erreurs fréquentes : confondre deux tables, écrire le calcul au lieu du résultat ; tenue du crayon crispée. Remédiation : réciter la table à voix basse, s'appuyer sur la table affichée ; corriger la prise du crayon (3 doigts).",
+       "correction": "Calcul mental — CE1 : 51 · 9 · 37 · 14 · 18. CE2 : 36 · 20 · 30 · 35 · 45. (corrigé au fil de l'eau, ardoises levées.)",
+       "obstacles": "Erreurs fréquentes : oublier la retenue (addition) ou l'emprunt (soustraction) au CE1 ; confondre la table de 5 avec une autre au CE2 ; tenue du crayon crispée. Remédiation : poser le calcul difficile au brouillon, réciter la table à voix basse / s'appuyer sur la table affichée ; corriger la prise du crayon (3 doigts).",
        "bilan": "",
        "aReprendre": "",
        "devoirs": "",
        "notesProchaine": "",
        "disciplineId": "autre",
-       "updatedAt": 1796201707979
+       "updatedAt": 1796586091957
       }
      ]
     },
@@ -13615,7 +13615,7 @@
      ]
     }
    ],
-   "updatedAt": 1796202650494
+   "updatedAt": 1796586091957
   },
   {
    "date": "2026-12-08",
