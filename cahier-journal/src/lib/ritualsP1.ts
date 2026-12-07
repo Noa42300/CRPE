@@ -17,7 +17,7 @@ export interface DtModule { ce1: QA[]; ce2: QA[]; note?: string; }
 /** Nombre du jour : un nombre « au hasard » par niveau (plus le numéro du
  *  jour d'école). CE1 : nombres à deux chiffres. CE2 (P1) : jusqu'à 100. */
 export interface NbModule { nce1: number; nce2: number; ce1: QA[]; ce2: QA[]; note?: string; }
-export interface CmModule { t: string; but: string; ce1: QA[]; ce2: QA[]; }
+export interface CmModule { t: string; but: string; ce1: QA[]; ce2: QA[]; tech?: string; }
 export interface PhModule { t: string; f: string; ce1: QA[]; ce2: QA[]; }
 export interface PbModule { t: string; aide: string; rep: string; ce1: QA[]; ce2: QA[]; }
 export interface BoModule { t: string; ico?: string; txt: string; ce1: QA[]; ce2: QA[]; }

@@ -9,7 +9,7 @@
  */
 import { useRef, useState } from "react";
 import { requestFullscreen } from "../lib/board";
-import { FicheModele, SectionBar, Exo, LignesModele } from "./ficheModele";
+import { FicheModele, SectionBar, Exo, LignesModele, MODELE_FONT } from "./ficheModele";
 import { EvalFrame, GrilleLSU } from "./EvalEcritureLettres";
 
 const MA = "#0e7490";
@@ -952,5 +952,78 @@ export function FicheReproductionCE2() {
         <BlancZone h="30mm" />
       </Exo>
     </FicheModele>
+  );
+}
+
+/* ====================================================================
+ * REPRODUCTION DE FIGURES — FICHES 2 PAGES (mardi 8/12), figures de plus en
+ * plus difficiles. Format « fichier du commerce » répété sur 2 pages A4.
+ * ==================================================================== */
+function EnteteRepro({ sous, dotActif }: { sous: string; dotActif: number }) {
+  return (
+    <div style={{ display: "flex", alignItems: "stretch", gap: "3mm", marginBottom: "2mm" }}>
+      <div style={{ background: MA, color: "#fff", borderRadius: "3mm", padding: "1.5mm 4mm", display: "flex", flexDirection: "column", justifyContent: "center", fontWeight: 800 }}>
+        <div style={{ fontSize: "10px", opacity: 0.85, letterSpacing: "0.06em" }}>JE M'ENTRAÎNE</div>
+        <div style={{ fontSize: "13px" }}>Géométrie</div>
+      </div>
+      <div style={{ flex: 1, borderBottom: `3px solid ${MA}`, display: "flex", flexDirection: "column", justifyContent: "flex-end", paddingBottom: "1mm" }}>
+        <div style={{ display: "flex", alignItems: "baseline", justifyContent: "space-between" }}>
+          <span style={{ fontSize: "22px", fontWeight: 800, color: MA, textTransform: "uppercase" }}>Reproduire une figure</span>
+          <span style={{ fontSize: "11px", fontWeight: 700, color: "#555" }}>Prénom : .............. &nbsp; Date : ........</span>
+        </div>
+        <div style={{ fontSize: "11px", fontWeight: 700, color: "#555", marginTop: "1mm" }}>{sous} &nbsp;·&nbsp; page {dotActif}/2</div>
+      </div>
+    </div>
+  );
+}
+const ROOT2: React.CSSProperties = { background: "#fff", color: "#1a1a1a", boxSizing: "border-box", fontFamily: MODELE_FONT };
+const PAGE1: React.CSSProperties = { minHeight: "260mm", display: "flex", flexDirection: "column" };
+
+export function FicheReproductionCE1J2() {
+  return (
+    <div className="fiche-a4" style={ROOT2}>
+      <div style={PAGE1}>
+        <EnteteRepro sous="CE1 — je compte les carreaux et je relie à la règle" dotActif={1} />
+        <SectionBar couleur={MA}>Je reproduis à l'identique (sur les carreaux)</SectionBar>
+        <Repro n={1} w={62} h={42} lignes={[[[10, 10], [35, 10], [35, 30], [10, 30], [10, 10]]]} />
+        <Repro n={2} w={62} h={42} lignes={[[[10, 30], [10, 10], [35, 30], [10, 30]]]} />
+        <Repro n={3} w={62} h={42} lignes={[[[15, 20], [35, 20], [35, 40], [15, 40], [15, 20]], [[15, 20], [25, 10], [35, 20]]]} />
+      </div>
+      <div className="fiche-pagebreak" style={{ breakBefore: "page", height: 0 }} />
+      <div>
+        <EnteteRepro sous="CE1 — des figures un peu plus difficiles" dotActif={2} />
+        <SectionBar couleur={MA}>Je continue — je compte bien les carreaux</SectionBar>
+        <Repro n={4} w={62} h={42} lignes={[[[10, 10], [45, 10], [45, 30], [10, 30], [10, 10]], [[10, 30], [45, 10]]]} />
+        <Repro n={5} w={62} h={45} lignes={[[[10, 40], [10, 30], [20, 30], [20, 20], [30, 20], [30, 10], [40, 10], [40, 40], [10, 40]]]} />
+        <Repro n={6} w={62} h={45} lignes={[[[10, 30], [45, 30], [40, 40], [15, 40], [10, 30]], [[25, 30], [25, 10]], [[25, 10], [25, 25], [40, 25]]]} />
+      </div>
+    </div>
+  );
+}
+
+export function FicheReproductionCE2J2() {
+  return (
+    <div className="fiche-a4" style={ROOT2}>
+      <div style={PAGE1}>
+        <EnteteRepro sous="CE2 — je compte les carreaux et je trace à la règle" dotActif={1} />
+        <SectionBar couleur={MA}>Je reproduis à l'identique (sur les carreaux)</SectionBar>
+        <Repro n={1} w={66} h={42} lignes={[[[10, 10], [50, 10], [50, 35], [10, 35], [10, 10]], [[10, 10], [50, 35]], [[50, 10], [10, 35]]]} />
+        <Repro n={2} w={66} h={48} lignes={[[[30, 5], [50, 25], [30, 45], [10, 25], [30, 5]], [[30, 5], [30, 45]], [[10, 25], [50, 25]]]} />
+        <Repro n={3} w={66} h={48} lignes={[[[10, 20], [30, 20], [30, 10], [50, 25], [30, 40], [30, 30], [10, 30], [10, 20]]]} />
+      </div>
+      <div className="fiche-pagebreak" style={{ breakBefore: "page", height: 0 }} />
+      <div>
+        <EnteteRepro sous="CE2 — une figure complète, puis je trace en cm" dotActif={2} />
+        <SectionBar couleur={MA}>Je reproduis la maison (compte bien les carreaux)</SectionBar>
+        <Repro n={4} w={66} h={52} lignes={[[[15, 25], [45, 25], [45, 45], [15, 45], [15, 25]], [[15, 25], [30, 10], [45, 25]], [[25, 30], [35, 30], [35, 40], [25, 40], [25, 30]]]} />
+        <SectionBar couleur={MA}>Je trace à la règle graduée (en cm), sur la feuille blanche</SectionBar>
+        <Exo n={5} couleur={MA} consigne={<><b>Trace</b> un <b>rectangle</b> de <b>6 cm</b> de long et <b>4 cm</b> de large.</>}>
+          <BlancZone h="62mm" />
+        </Exo>
+        <Exo n={6} couleur={MA} consigne={<><b>Trace</b> un <b>carré</b> de <b>5 cm</b> de côté.</>}>
+          <BlancZone h="62mm" />
+        </Exo>
+      </div>
+    </div>
   );
 }

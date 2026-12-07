@@ -381,6 +381,12 @@ function VueCalcul({ J, prof, index, rep, setIndex, setRep }: {
         <p className="eleve my-1 text-5xl sm:text-6xl">{cb ? cb[0] : "—"}</p>
         <p className="text-3xl font-semibold text-[#F2A900]" style={{ minHeight: "1.2em" }}>{rep && cb ? cb[1] : ""}</p>
       </div>
+      {J.cm.tech && (
+        <div className="mt-3 rounded-xl border-2 border-[#F2A900]/60 bg-[#FFF7E6] p-3 text-left dark:bg-[#3a3320]">
+          <p className="text-sm font-extrabold uppercase tracking-wide text-[#9a6a00] dark:text-[#F2A900]">💡 Ma technique</p>
+          <p className="mt-1 text-[15px] leading-snug text-stone-700 dark:text-stone-200">{J.cm.tech}</p>
+        </div>
+      )}
       <div className="mt-4 flex flex-wrap justify-center gap-2">
         <button className="btn-primary" onClick={() => setRep(!rep)}>{rep ? "Masquer la réponse" : "Montrez !"}</button>
         <button className="btn-outline" onClick={() => { setIndex(Math.max(0, i - 1)); setRep(false); }}>◀ Précédent</button>

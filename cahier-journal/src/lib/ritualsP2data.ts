@@ -49,13 +49,21 @@ const QUIZ_POOL: QuizItem[] = [
 
 /* ---- exceptions de calcul mental par date (priorité sur les thèmes) ----
  * Le maître fixe lui-même le calcul mental de certains jours. */
-const CM_OVERRIDE: Record<string, { t: string; but: string; ce1: QA[]; ce2: QA[] }> = {
+const CM_OVERRIDE: Record<string, { t: string; but: string; ce1: QA[]; ce2: QA[]; tech?: string }> = {
   "2026-12-07": {
     t: "Les calculs du jour",
     but: "CE1 : additions et soustractions à retenue, puis la table de 2. CE2 : une soustraction, puis surtout la table de 5.",
     ce1: [["34 + 17", "51"], ["27 − 18", "9"], ["52 − 15", "37"], ["2 × 7", "14"], ["2 × 9", "18"]],
     ce2: [["63 − 27", "36"], ["5 × 4", "20"], ["5 × 6", "30"], ["5 × 7", "35"], ["5 × 9", "45"]],
+    tech: "Pour soustraire, j'enlève d'abord les DIZAINES, puis les UNITÉS. Ex. : 63 − 27 → j'enlève 20 (63 − 20 = 43), puis j'enlève 7 (43 − 7 = 36). Autre façon : je compte en AVANÇANT de 27 à 63 → de 27 à 30 (+3), de 30 à 63 (+33) ; 3 + 33 = 36.",
   },
+};
+
+/* ---- technique « coup de pouce » affichée SOUS le calcul mental, par date
+ * (verbalisation d'une méthode pour aider les élèves). Un override peut porter
+ * sa propre `tech` ; sinon on prend celle-ci. */
+const CM_TECH: Record<string, string> = {
+  "2026-12-08": "Pour compléter à 10, je cherche « combien il manque » en comptant sur mes doigts : 7 + ? = 10 → 8, 9, 10, il manque 3. Pour compléter à 100, je raisonne avec les dizaines : 70 + ? = 100 → il manque 30.",
 };
 
 function build(i: number): RitualDay {
@@ -64,7 +72,8 @@ function build(i: number): RitualDay {
     ? [src.label.split(" ")[0], src.label.slice(src.label.indexOf(" ") + 1)]
     : [src.label, ""];
   const n1 = NB1[i], n2 = NB2[i];
-  const cm = CM_OVERRIDE[src.date] ?? CM_THEMES[i % CM_THEMES.length];
+  const cmBase = CM_OVERRIDE[src.date] ?? CM_THEMES[i % CM_THEMES.length];
+  const cm = { ...cmBase, tech: cmBase.tech ?? CM_TECH[src.date] };
 
   // La phrase du jour = 4 phrases (une de chaque type) → on travaille le TYPE.
   const p1 = DECL[i % DECL.length], p2 = INTER[i % INTER.length], p3 = EXCL[i % EXCL.length], p4 = IMPER[i % IMPER.length];
@@ -81,7 +90,7 @@ function build(i: number): RitualDay {
       ce1: [["Combien de dizaines et d'unités ?", decomp(n1)], ["Quel est le nombre juste après ?", String(n1 + 1)], ["Écris-le en lettres (sur l'ardoise).", ""]],
       ce2: [["Décompose en c, d, u.", decomp(n2)], ["Quel est le nombre juste avant ?", String(n2 - 1)], ["Range : plus grand ou plus petit que 500 ?", n2 > 500 ? "plus grand" : "plus petit"]],
     },
-    cm: { t: cm.t, but: cm.but, ce1: cm.ce1, ce2: cm.ce2 },
+    cm: { t: cm.t, but: cm.but, ce1: cm.ce1, ce2: cm.ce2, tech: cm.tech },
     ph: {
       t: texte,
       f: "Reconnaître les types de phrases (déclarative, interrogative, exclamative, impérative) et le bon point.",
