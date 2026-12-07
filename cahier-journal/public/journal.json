@@ -13277,7 +13277,7 @@
        "devoirs": "",
        "notesProchaine": "",
        "disciplineId": "autre",
-       "updatedAt": 1796586091957
+       "updatedAt": 1796625522835
       }
      ]
     },
@@ -13349,7 +13349,7 @@
        "devoirs": "",
        "notesProchaine": "",
        "disciplineId": "francais",
-       "updatedAt": 1796201707979
+       "updatedAt": 1796625522835
       }
      ]
     },
@@ -13370,7 +13370,7 @@
        "niveaux2": [],
        "deroulement": [],
        "disciplineId": "recreation",
-       "updatedAt": 1796201707979
+       "updatedAt": 1796625522835
       }
      ]
     },
@@ -13431,7 +13431,7 @@
        "devoirs": "",
        "notesProchaine": "",
        "disciplineId": "maths",
-       "updatedAt": 1796202650494
+       "updatedAt": 1796625522835
       }
      ]
     },
@@ -13451,7 +13451,7 @@
        "roleEnseignant": [],
        "deroulement": [],
        "disciplineId": "cantine",
-       "updatedAt": 1796201707979
+       "updatedAt": 1796625522835
       }
      ]
     },
@@ -13504,7 +13504,7 @@
        "devoirs": "",
        "notesProchaine": "",
        "disciplineId": "anglais",
-       "updatedAt": 1796201707979
+       "updatedAt": 1796625522835
       }
      ]
     },
@@ -13550,7 +13550,7 @@
        "devoirs": "",
        "notesProchaine": "",
        "disciplineId": "autre",
-       "updatedAt": 1796201707979
+       "updatedAt": 1796625522835
       }
      ]
     },
@@ -13610,12 +13610,12 @@
        "devoirs": "",
        "notesProchaine": "",
        "disciplineId": "eps",
-       "updatedAt": 1796201707979
+       "updatedAt": 1796625522835
       }
      ]
     }
    ],
-   "updatedAt": 1796586091957
+   "updatedAt": 1796625522835
   },
   {
    "date": "2026-12-08",
