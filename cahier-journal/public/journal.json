@@ -13619,7 +13619,7 @@
   },
   {
    "date": "2026-12-08",
-   "updatedAt": 1796646273499,
+   "updatedAt": 1796646434015,
    "info": {
     "rappels": [
      {
@@ -13675,7 +13675,7 @@
        "devoirs": "",
        "notesProchaine": "",
        "disciplineId": "autre",
-       "updatedAt": 1796646273499
+       "updatedAt": 1796646434015
       }
      ]
     },
@@ -13683,7 +13683,7 @@
      "id": "slot-20261208-1",
      "disciplineId": "francais",
      "start": "08:50",
-     "end": "09:20",
+     "end": "09:15",
      "activities": [
       {
        "id": "m08fr",
@@ -13736,15 +13736,15 @@
        "devoirs": "",
        "notesProchaine": "",
        "disciplineId": "francais",
-       "updatedAt": 1796646273499
+       "updatedAt": 1796646434015
       }
      ]
     },
     {
      "id": "slot-20261208-2",
      "disciplineId": "francais",
-     "start": "09:20",
-     "end": "10:10",
+     "start": "09:15",
+     "end": "09:45",
      "activities": [
       {
        "id": "m08ecrit",
@@ -13801,12 +13801,76 @@
        "devoirs": "",
        "notesProchaine": "",
        "disciplineId": "francais",
-       "updatedAt": 1796646273499
+       "updatedAt": 1796646434015
       }
      ]
     },
     {
      "id": "slot-20261208-3",
+     "disciplineId": "eps",
+     "start": "09:45",
+     "end": "10:10",
+     "activities": [
+      {
+       "id": "m08eps",
+       "niveaux": [
+        "classe"
+       ],
+       "title": "EPS — Jeux collectifs : l'épervier (courir, esquiver)",
+       "objectif": "Courir vite, esquiver, respecter les règles d'un jeu collectif (séance courte de 25 min, juste avant la récréation).",
+       "competence": "Adapter ses déplacements (courir, s'arrêter, esquiver) ; coopérer et s'opposer dans un jeu collectif.",
+       "competenceRef": "Programme d'EPS du cycle 2 (2018/2020) — champ « coopérer et s'opposer », adapter ses déplacements.",
+       "progPeriode": "P2",
+       "progDomaine": "Coopérer et s'opposer",
+       "progSequence": "Jeux collectifs",
+       "progSeance": "L'épervier",
+       "progRef": "",
+       "organisation": [
+        "collectif"
+       ],
+       "roleEnseignant": [
+        "meneur de jeu",
+        "sécurité"
+       ],
+       "deroulement": [
+        {
+         "id": "m08p1",
+         "label": "Mise en train — 5 min",
+         "note": "« On va dehors (ou en salle) ; on commence par se réveiller le corps. »\n« On trotte doucement autour du terrain, sans se toucher. »\n« Au signal, on change de sens ; au double signal, on s'arrête net. »\n« On réveille les chevilles, on lève les genoux, on fait quelques accélérations. »\n« Attention : on regarde devant soi pour ne pas se bousculer. »\n(je délimite clairement le terrain avec des plots.)"
+        },
+        {
+         "id": "m08p2",
+         "label": "J'explique le jeu — 3 min",
+         "note": "« Voici l'épervier : un élève est l'épervier, au milieu ; les autres sont les oiseaux, d'un côté. »\n« Au signal, les oiseaux traversent jusqu'à l'autre bord sans se faire toucher. »\n« Si l'épervier te touche, tu deviens épervier à ton tour et tu l'aides. »\n« On touche doucement, on ne pousse pas, on ne tire pas le maillot. »\n« On reste TOUJOURS dans le terrain, entre les plots. »\n(je fais reformuler la règle par un élève.)"
+        },
+        {
+         "id": "m08p3",
+         "label": "On joue — 14 min",
+         "note": "« On commence : oiseaux, prêts ? Traversez ! »\n« Les éperviers touchés restent au milieu et aident à attraper. »\n« On continue jusqu'à ce qu'il reste 2 ou 3 oiseaux : ce sont les gagnants. »\n« On rejoue une partie, on change le premier épervier. »\n« Bravo, on court vite mais on fait attention aux autres. »\n(j'arbitre, je rappelle les limites, je fais souffler ceux qui sont fatigués.)"
+        },
+        {
+         "id": "m08p4",
+         "label": "Variables + retour au calme — 3 min",
+         "note": "« Cette fois, le couloir est plus étroit : c'est plus difficile de passer ! »\n« On peut aussi mettre DEUX éperviers au départ pour aller plus vite. »\n« Dernière partie, puis on s'arrête. »\n« On marche doucement pour faire redescendre le cœur, on respire. »\n« On range les plots et les dossards, on va boire et se laver les mains. »\n(retour au calme obligatoire avant de rentrer en classe.)"
+        }
+       ],
+       "materiel": "Plots pour délimiter le terrain et le couloir, quelques dossards pour repérer les éperviers. Schéma de terrain + consignes de sécurité : voir la fiche EPS (document à imprimer).",
+       "video": "",
+       "differenciation": "Variables pour ajuster la difficulté : couloir plus large/étroit, 1 ou plusieurs éperviers au départ, zones refuges. Élève fatigué/à besoins : rôle d'aide-arbitre ou de « compteur » de passages ; on n'enlève jamais l'élève du jeu, on lui donne un rôle.",
+       "depassement": "Rôle d'épervier « chef » qui organise les autres ; proposer une nouvelle variable à la classe.",
+       "correction": "",
+       "obstacles": "Erreurs fréquentes : se bousculer/pousser, sortir du terrain, toucher trop fort. Remédiation rapide : rappeler « on touche du bout des doigts, sans pousser », re-matérialiser les limites avec des plots, arrêter le jeu 10 s si besoin pour recadrer.",
+       "bilan": "",
+       "aReprendre": "",
+       "devoirs": "",
+       "notesProchaine": "",
+       "disciplineId": "eps",
+       "updatedAt": 1796646434015
+      }
+     ]
+    },
+    {
+     "id": "slot-20261208-4",
      "disciplineId": "recreation",
      "start": "10:10",
      "end": "10:40",
@@ -13821,12 +13885,12 @@
        "roleEnseignant": [],
        "deroulement": [],
        "disciplineId": "recreation",
-       "updatedAt": 1796646273499
+       "updatedAt": 1796646434015
       }
      ]
     },
     {
-     "id": "slot-20261208-4",
+     "id": "slot-20261208-5",
      "disciplineId": "maths",
      "start": "10:40",
      "end": "11:30",
@@ -13871,12 +13935,12 @@
        "devoirs": "",
        "notesProchaine": "",
        "disciplineId": "maths",
-       "updatedAt": 1796646273499
+       "updatedAt": 1796646434015
       }
      ]
     },
     {
-     "id": "slot-20261208-5",
+     "id": "slot-20261208-6",
      "disciplineId": "cantine",
      "start": "11:30",
      "end": "13:30",
@@ -13891,79 +13955,15 @@
        "roleEnseignant": [],
        "deroulement": [],
        "disciplineId": "cantine",
-       "updatedAt": 1796646273499
-      }
-     ]
-    },
-    {
-     "id": "slot-20261208-6",
-     "disciplineId": "eps",
-     "start": "13:30",
-     "end": "14:10",
-     "activities": [
-      {
-       "id": "m08eps",
-       "niveaux": [
-        "classe"
-       ],
-       "title": "EPS — Jeux collectifs : l'épervier (courir, esquiver)",
-       "objectif": "Courir vite d'un bord à l'autre, esquiver les éperviers, respecter les règles et les limites du terrain.",
-       "competence": "Adapter ses déplacements (courir, s'arrêter, esquiver) ; coopérer et s'opposer dans un jeu collectif.",
-       "competenceRef": "Programme d'EPS du cycle 2 (2018/2020) — champ « coopérer et s'opposer », adapter ses déplacements.",
-       "progPeriode": "P2",
-       "progDomaine": "Coopérer et s'opposer",
-       "progSequence": "Jeux collectifs",
-       "progSeance": "L'épervier",
-       "progRef": "",
-       "organisation": [
-        "collectif"
-       ],
-       "roleEnseignant": [
-        "meneur de jeu",
-        "sécurité"
-       ],
-       "deroulement": [
-        {
-         "id": "m08p1",
-         "label": "Mise en train — 8 min",
-         "note": "« On va dehors (ou en salle) ; on commence par se réveiller le corps. »\n« On trotte doucement autour du terrain, sans se toucher. »\n« Au signal, on change de sens ; au double signal, on s'arrête net. »\n« On réveille les chevilles, on lève les genoux, on fait quelques accélérations. »\n« Attention : on regarde devant soi pour ne pas se bousculer. »\n(je délimite clairement le terrain avec des plots.)"
-        },
-        {
-         "id": "m08p2",
-         "label": "J'explique le jeu — 5 min",
-         "note": "« Voici l'épervier : un élève est l'épervier, au milieu ; les autres sont les oiseaux, d'un côté. »\n« Au signal, les oiseaux traversent jusqu'à l'autre bord sans se faire toucher. »\n« Si l'épervier te touche, tu deviens épervier à ton tour et tu l'aides. »\n« On touche doucement, on ne pousse pas, on ne tire pas le maillot. »\n« On reste TOUJOURS dans le terrain, entre les plots. »\n(je fais reformuler la règle par un élève.)"
-        },
-        {
-         "id": "m08p3",
-         "label": "On joue — 20 min",
-         "note": "« On commence : oiseaux, prêts ? Traversez ! »\n« Les éperviers touchés restent au milieu et aident à attraper. »\n« On continue jusqu'à ce qu'il reste 2 ou 3 oiseaux : ce sont les gagnants. »\n« On rejoue une partie, on change le premier épervier. »\n« Bravo, on court vite mais on fait attention aux autres. »\n(j'arbitre, je rappelle les limites, je fais souffler ceux qui sont fatigués.)"
-        },
-        {
-         "id": "m08p4",
-         "label": "Variables + retour au calme — 7 min",
-         "note": "« Cette fois, le couloir est plus étroit : c'est plus difficile de passer ! »\n« On peut aussi mettre DEUX éperviers au départ pour aller plus vite. »\n« Dernière partie, puis on s'arrête. »\n« On marche doucement pour faire redescendre le cœur, on respire. »\n« On range les plots et les dossards, on va boire et se laver les mains. »\n(retour au calme obligatoire avant de rentrer en classe.)"
-        }
-       ],
-       "materiel": "Plots pour délimiter le terrain et le couloir, quelques dossards pour repérer les éperviers. Schéma de terrain + consignes de sécurité : voir la fiche EPS (document à imprimer).",
-       "video": "",
-       "differenciation": "Variables pour ajuster la difficulté : couloir plus large/étroit, 1 ou plusieurs éperviers au départ, zones refuges. Élève fatigué/à besoins : rôle d'aide-arbitre ou de « compteur » de passages ; on n'enlève jamais l'élève du jeu, on lui donne un rôle.",
-       "depassement": "Rôle d'épervier « chef » qui organise les autres ; proposer une nouvelle variable à la classe.",
-       "correction": "",
-       "obstacles": "Erreurs fréquentes : se bousculer/pousser, sortir du terrain, toucher trop fort. Remédiation rapide : rappeler « on touche du bout des doigts, sans pousser », re-matérialiser les limites avec des plots, arrêter le jeu 10 s si besoin pour recadrer.",
-       "bilan": "",
-       "aReprendre": "",
-       "devoirs": "",
-       "notesProchaine": "",
-       "disciplineId": "eps",
-       "updatedAt": 1796646273499
+       "updatedAt": 1796646434015
       }
      ]
     },
     {
      "id": "slot-20261208-7",
      "disciplineId": "francais",
-     "start": "14:10",
-     "end": "14:40",
+     "start": "13:30",
+     "end": "14:00",
      "activities": [
       {
        "id": "m08dic",
@@ -14004,14 +14004,14 @@
        "devoirs": "",
        "notesProchaine": "",
        "disciplineId": "francais",
-       "updatedAt": 1796646273499
+       "updatedAt": 1796646434015
       }
      ]
     },
     {
      "id": "slot-20261208-8",
      "disciplineId": "qlm",
-     "start": "14:40",
+     "start": "14:00",
      "end": "15:10",
      "activities": [
       {
@@ -14064,7 +14064,7 @@
        "devoirs": "",
        "notesProchaine": "",
        "disciplineId": "qlm",
-       "updatedAt": 1796646273499
+       "updatedAt": 1796646434015
       }
      ]
     },
@@ -14084,7 +14084,7 @@
        "roleEnseignant": [],
        "deroulement": [],
        "disciplineId": "recreation",
-       "updatedAt": 1796646273499
+       "updatedAt": 1796646434015
       }
      ]
     },
@@ -14144,7 +14144,7 @@
        "devoirs": "",
        "notesProchaine": "",
        "disciplineId": "qlm",
-       "updatedAt": 1796646273499
+       "updatedAt": 1796646434015
       }
      ]
     }
