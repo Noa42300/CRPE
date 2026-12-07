@@ -13619,7 +13619,7 @@
   },
   {
    "date": "2026-12-08",
-   "updatedAt": 1796302115049,
+   "updatedAt": 1796646273499,
    "info": {
     "rappels": [
      {
@@ -13627,7 +13627,7 @@
       "type": "autre"
      }
     ],
-    "devoirs": "FRANÇAIS : relire la leçon sur l'adjectif. HISTOIRE : apprendre la leçon sur Cléopâtre. GÉOGRAPHIE : revoir les paysages de France."
+    "devoirs": "Pour lundi 14/12 : apprendre la leçon sur les pronoms personnels ; revoir les tables de 2 et de 5 ; finir la description du personnage si elle n'est pas terminée (cahier gris)."
    },
    "slots": [
     {
@@ -13675,7 +13675,7 @@
        "devoirs": "",
        "notesProchaine": "",
        "disciplineId": "autre",
-       "updatedAt": 1796302115049
+       "updatedAt": 1796646273499
       }
      ]
     },
@@ -13683,7 +13683,7 @@
      "id": "slot-20261208-1",
      "disciplineId": "francais",
      "start": "08:50",
-     "end": "10:10",
+     "end": "09:20",
      "activities": [
       {
        "id": "m08fr",
@@ -13736,12 +13736,77 @@
        "devoirs": "",
        "notesProchaine": "",
        "disciplineId": "francais",
-       "updatedAt": 1796302115049
+       "updatedAt": 1796646273499
       }
      ]
     },
     {
      "id": "slot-20261208-2",
+     "disciplineId": "francais",
+     "start": "09:20",
+     "end": "10:10",
+     "activities": [
+      {
+       "id": "m08ecrit",
+       "niveaux": [
+        "classe"
+       ],
+       "title": "Français (écriture) — Décrire mon personnage avec des adjectifs",
+       "objectif": "Réinvestir les adjectifs pour décrire un personnage en 4 à 5 lignes (cahier gris). En parallèle, l'évaluation des pronoms personnels est proposée en libre, au fond de la classe.",
+       "competence": "Écrire un court texte descriptif en utilisant des adjectifs ; enrichir une phrase.",
+       "competenceRef": "Programme de français du cycle 2 — BO n° 41 du 31 octobre 2024 (en vigueur rentrée 2025), domaines « écriture » et « lexique ».",
+       "progPeriode": "P2",
+       "progDomaine": "Écriture / Lexique",
+       "progSequence": "L'adjectif",
+       "progSeance": "Réinvestissement — portrait",
+       "progRef": "",
+       "organisation": [
+        "collectif",
+        "individuel"
+       ],
+       "roleEnseignant": [
+        "étayage",
+        "correction"
+       ],
+       "deroulement": [
+        {
+         "id": "m08e1",
+         "label": "Je lance l'atelier (lecture de l'exemple) — 10 min",
+         "note": "« Aujourd'hui, chacun va recevoir un personnage différent, et vous allez écrire pour le décrire. »\n« Regardez l'exemple projeté : on va le lire ensemble à voix haute. »\n« Qu'est-ce qu'on apprend sur lui ? la forme de sa tête, ses couleurs, ses vêtements, ce qu'il tient. »\n« Tous ces petits mots qui décrivent — carré, jaune, rigolo — ce sont des adjectifs. »\n« Votre texte, ce sera 4 à 5 lignes, sur le cahier gris. »\n(je montre la boîte à adjectifs affichée.)"
+        },
+        {
+         "id": "m08e2",
+         "label": "On cherche ensemble à l'oral — 8 min",
+         "note": "« Je décris un personnage, et vous me donnez des adjectifs : sa tête est comment ? »\n« Oui : grande, ronde, pointue… on a le droit d'en mettre plusieurs. »\n« Pour ne pas toujours dire « il a », on peut dire : Il porte… Il tient… Il a l'air… »\n« On fait une phrase complète, avec une majuscule et un point. »\n« Qui me fait une belle phrase pour commencer ? »\n(je note au tableau 3-4 adjectifs proposés.)"
+        },
+        {
+         "id": "m08e3",
+         "label": "J'écris mon personnage — 25 min",
+         "note": "« Maintenant, chacun observe SON personnage et écrit 4 à 5 lignes. »\n« Je pense à : sa tête, ses couleurs, ses vêtements, ce qu'il tient, son caractère. »\n« J'utilise la boîte à adjectifs si je cherche un mot. »\n« J'écris proprement, je relis : est-ce que j'ai bien mis des adjectifs ? »\n« Si vous vous sentez prêts pour l'évaluation des pronoms, vous pouvez aller la faire au fond, au calme. »\n(je circule, j'aide à formuler, je relance les plus rapides avec « ajoute un détail ».)"
+        },
+        {
+         "id": "m08e4",
+         "label": "On partage et on clôt — 5 min",
+         "note": "« Deux ou trois volontaires lisent la description de leur personnage. »\n« On écoute : est-ce qu'on arrive à l'imaginer ? quels adjectifs étaient bien choisis ? »\n« Bravo, vous avez utilisé beaucoup d'adjectifs ! »\n« On range le cahier gris ; ceux qui n'ont pas fini finiront plus tard. »\n(je ramasse les évaluations des pronoms rendues.)"
+        }
+       ],
+       "materiel": "Le PDF « 24 personnages » (1 par élève, collé/rangé avec le cahier gris). Consigne projetée (exemple + boîte à adjectifs). Feuilles d'évaluation des pronoms (CE1/CE2) disponibles au fond pour l'éval libre.",
+       "video": "",
+       "differenciation": "CE1 : structure donnée au tableau (Mon personnage a… Il porte… Il a l'air…), 3-4 lignes suffisent, boîte à adjectifs sous les yeux. CE2 : 5 lignes, varier les adjectifs (couleur, forme, taille, caractère) et placer l'adjectif avant OU après le nom. Élève à besoins attentionnels : consigne fractionnée (une ligne à la fois), modèle visuel.",
+       "depassement": "Écrire une 2ᵉ phrase sur ce que fait le personnage, ou inventer son prénom et son caractère.",
+       "correction": "Production attendue : 4-5 phrases, au moins 4 adjectifs variés, majuscules et points. (Pas de corrigé unique — on valorise la richesse et la justesse des adjectifs.)",
+       "obstacles": "Erreurs fréquentes : faire une liste de mots sans phrases ; répéter « il a… il a… » ; oublier les adjectifs. Remédiation rapide : donner la structure « Mon personnage a… / Il porte… / Il tient… / Il a l'air… », s'appuyer sur la boîte à adjectifs, relire une phrase ensemble.",
+       "bilan": "",
+       "aReprendre": "",
+       "devoirs": "",
+       "notesProchaine": "",
+       "disciplineId": "francais",
+       "updatedAt": 1796646273499
+      }
+     ]
+    },
+    {
+     "id": "slot-20261208-3",
      "disciplineId": "recreation",
      "start": "10:10",
      "end": "10:40",
@@ -13756,12 +13821,12 @@
        "roleEnseignant": [],
        "deroulement": [],
        "disciplineId": "recreation",
-       "updatedAt": 1796302115049
+       "updatedAt": 1796646273499
       }
      ]
     },
     {
-     "id": "slot-20261208-3",
+     "id": "slot-20261208-4",
      "disciplineId": "maths",
      "start": "10:40",
      "end": "11:30",
@@ -13806,12 +13871,12 @@
        "devoirs": "",
        "notesProchaine": "",
        "disciplineId": "maths",
-       "updatedAt": 1796302115049
+       "updatedAt": 1796646273499
       }
      ]
     },
     {
-     "id": "slot-20261208-4",
+     "id": "slot-20261208-5",
      "disciplineId": "cantine",
      "start": "11:30",
      "end": "13:30",
@@ -13826,15 +13891,79 @@
        "roleEnseignant": [],
        "deroulement": [],
        "disciplineId": "cantine",
-       "updatedAt": 1796302115049
+       "updatedAt": 1796646273499
       }
      ]
     },
     {
-     "id": "slot-20261208-5",
-     "disciplineId": "francais",
+     "id": "slot-20261208-6",
+     "disciplineId": "eps",
      "start": "13:30",
-     "end": "14:00",
+     "end": "14:10",
+     "activities": [
+      {
+       "id": "m08eps",
+       "niveaux": [
+        "classe"
+       ],
+       "title": "EPS — Jeux collectifs : l'épervier (courir, esquiver)",
+       "objectif": "Courir vite d'un bord à l'autre, esquiver les éperviers, respecter les règles et les limites du terrain.",
+       "competence": "Adapter ses déplacements (courir, s'arrêter, esquiver) ; coopérer et s'opposer dans un jeu collectif.",
+       "competenceRef": "Programme d'EPS du cycle 2 (2018/2020) — champ « coopérer et s'opposer », adapter ses déplacements.",
+       "progPeriode": "P2",
+       "progDomaine": "Coopérer et s'opposer",
+       "progSequence": "Jeux collectifs",
+       "progSeance": "L'épervier",
+       "progRef": "",
+       "organisation": [
+        "collectif"
+       ],
+       "roleEnseignant": [
+        "meneur de jeu",
+        "sécurité"
+       ],
+       "deroulement": [
+        {
+         "id": "m08p1",
+         "label": "Mise en train — 8 min",
+         "note": "« On va dehors (ou en salle) ; on commence par se réveiller le corps. »\n« On trotte doucement autour du terrain, sans se toucher. »\n« Au signal, on change de sens ; au double signal, on s'arrête net. »\n« On réveille les chevilles, on lève les genoux, on fait quelques accélérations. »\n« Attention : on regarde devant soi pour ne pas se bousculer. »\n(je délimite clairement le terrain avec des plots.)"
+        },
+        {
+         "id": "m08p2",
+         "label": "J'explique le jeu — 5 min",
+         "note": "« Voici l'épervier : un élève est l'épervier, au milieu ; les autres sont les oiseaux, d'un côté. »\n« Au signal, les oiseaux traversent jusqu'à l'autre bord sans se faire toucher. »\n« Si l'épervier te touche, tu deviens épervier à ton tour et tu l'aides. »\n« On touche doucement, on ne pousse pas, on ne tire pas le maillot. »\n« On reste TOUJOURS dans le terrain, entre les plots. »\n(je fais reformuler la règle par un élève.)"
+        },
+        {
+         "id": "m08p3",
+         "label": "On joue — 20 min",
+         "note": "« On commence : oiseaux, prêts ? Traversez ! »\n« Les éperviers touchés restent au milieu et aident à attraper. »\n« On continue jusqu'à ce qu'il reste 2 ou 3 oiseaux : ce sont les gagnants. »\n« On rejoue une partie, on change le premier épervier. »\n« Bravo, on court vite mais on fait attention aux autres. »\n(j'arbitre, je rappelle les limites, je fais souffler ceux qui sont fatigués.)"
+        },
+        {
+         "id": "m08p4",
+         "label": "Variables + retour au calme — 7 min",
+         "note": "« Cette fois, le couloir est plus étroit : c'est plus difficile de passer ! »\n« On peut aussi mettre DEUX éperviers au départ pour aller plus vite. »\n« Dernière partie, puis on s'arrête. »\n« On marche doucement pour faire redescendre le cœur, on respire. »\n« On range les plots et les dossards, on va boire et se laver les mains. »\n(retour au calme obligatoire avant de rentrer en classe.)"
+        }
+       ],
+       "materiel": "Plots pour délimiter le terrain et le couloir, quelques dossards pour repérer les éperviers. Schéma de terrain + consignes de sécurité : voir la fiche EPS (document à imprimer).",
+       "video": "",
+       "differenciation": "Variables pour ajuster la difficulté : couloir plus large/étroit, 1 ou plusieurs éperviers au départ, zones refuges. Élève fatigué/à besoins : rôle d'aide-arbitre ou de « compteur » de passages ; on n'enlève jamais l'élève du jeu, on lui donne un rôle.",
+       "depassement": "Rôle d'épervier « chef » qui organise les autres ; proposer une nouvelle variable à la classe.",
+       "correction": "",
+       "obstacles": "Erreurs fréquentes : se bousculer/pousser, sortir du terrain, toucher trop fort. Remédiation rapide : rappeler « on touche du bout des doigts, sans pousser », re-matérialiser les limites avec des plots, arrêter le jeu 10 s si besoin pour recadrer.",
+       "bilan": "",
+       "aReprendre": "",
+       "devoirs": "",
+       "notesProchaine": "",
+       "disciplineId": "eps",
+       "updatedAt": 1796646273499
+      }
+     ]
+    },
+    {
+     "id": "slot-20261208-7",
+     "disciplineId": "francais",
+     "start": "14:10",
+     "end": "14:40",
      "activities": [
       {
        "id": "m08dic",
@@ -13875,14 +14004,14 @@
        "devoirs": "",
        "notesProchaine": "",
        "disciplineId": "francais",
-       "updatedAt": 1796302115049
+       "updatedAt": 1796646273499
       }
      ]
     },
     {
-     "id": "slot-20261208-6",
+     "id": "slot-20261208-8",
      "disciplineId": "qlm",
-     "start": "14:00",
+     "start": "14:40",
      "end": "15:10",
      "activities": [
       {
@@ -13935,12 +14064,12 @@
        "devoirs": "",
        "notesProchaine": "",
        "disciplineId": "qlm",
-       "updatedAt": 1796302115049
+       "updatedAt": 1796646273499
       }
      ]
     },
     {
-     "id": "slot-20261208-7",
+     "id": "slot-20261208-9",
      "disciplineId": "recreation",
      "start": "15:10",
      "end": "15:40",
@@ -13955,12 +14084,12 @@
        "roleEnseignant": [],
        "deroulement": [],
        "disciplineId": "recreation",
-       "updatedAt": 1796302115049
+       "updatedAt": 1796646273499
       }
      ]
     },
     {
-     "id": "slot-20261208-8",
+     "id": "slot-20261208-10",
      "disciplineId": "qlm",
      "start": "15:40",
      "end": "16:30",
@@ -14015,7 +14144,7 @@
        "devoirs": "",
        "notesProchaine": "",
        "disciplineId": "qlm",
-       "updatedAt": 1796302115049
+       "updatedAt": 1796646273499
       }
      ]
     }

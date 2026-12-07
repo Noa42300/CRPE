@@ -18,8 +18,9 @@ import { PrehistoireDiapo, PrehistoireLecon, NeolithiqueDiapo, NeolithiqueLecon,
 import { ProblemeRituelLundi, ProblemeRituelMardi } from "./ProblemeRituel";
 import { ProblemeBandesLundiCE1, ProblemeBandesLundiCE2, ProblemeBandesMardiCE1, ProblemeBandesMardiCE2 } from "./ProblemeBandes";
 import { FluenceDiapo, FluenceLecon, FluenceFicheCE1, FluenceFicheCE2 } from "./FluenceLecture";
-import { PronomsDiapo, PronomsLecon, FichePronomsCE1, FichePronomsCE2 } from "./PronomsPersonnels";
-import { QuadriDiapo, QuadriLecon, FicheQuadriCE1, FicheQuadriCE2, TrianglesTypesDiapo, TrianglesTypesLecon, FicheTrianglesTypesCE1, FicheTrianglesTypesCE2, FicheTrianglesBonusCE1, FicheTrianglesBonusCE2, EvalTrianglesCE1, EvalTrianglesCE2, FicheReproductionCE1, FicheReproductionCE2 } from "./GeoFormes";
+import { PronomsDiapo, PronomsLecon, FichePronomsCE1, FichePronomsCE2, EvalPronomsCE1, EvalPronomsCE2 } from "./PronomsPersonnels";
+import { DescriptionPersoConsigne } from "./DescriptionPersonnage";
+import { QuadriDiapo, QuadriLecon, FicheQuadriCE1, FicheQuadriCE2, TrianglesTypesDiapo, TrianglesTypesLecon, FicheTrianglesTypesCE1, FicheTrianglesTypesCE2, FicheTrianglesBonusCE1, FicheTrianglesBonusCE2, EvalTrianglesCE1, EvalTrianglesCE2, FicheReproductionCE1, FicheReproductionCE2, FicheReproductionCE1J2, FicheReproductionCE2J2 } from "./GeoFormes";
 import { FicheColoriageClasses } from "./ColoriageMagiqueClasses";
 import { EgypteDieuxDiapo, EgypteDieuxLecon, EgypteDieuxExos } from "./EgypteDieux";
 import { CleopatreDiapo, CleopatreLecon, CleopatreExos } from "./EgypteCleopatre";
@@ -1447,10 +1448,19 @@ export function supportsForActivity(activityId: string): SupportFourni[] {
       ];
     case "m08mu":
       return [
-        { key: "repro-ce1-8", label: "Reproduction de figures — Fiche CE1 (sur les carreaux, à la règle)", node: <FicheReproductionCE1 /> },
-        { key: "repro-ce2-8", label: "Reproduction de figures — Fiche CE2 (+ tracés en cm à la règle graduée)", node: <FicheReproductionCE2 /> },
-        { key: "tri-trace-ce1", label: "Tracer des triangles — Fiche CE1 (reconnaître + tracer)", node: <FicheTrianglesTypesCE1 /> },
-        { key: "tri-trace-ce2", label: "Tracer des triangles — Fiche CE2 (rectangle/isocèle/équilatéral, tracer)", node: <FicheTrianglesTypesCE2 /> },
+        { key: "repro-ce1-8", label: "Reproduction de figures — Fiche CE1 (2 pages, figures progressives, carreaux)", node: <FicheReproductionCE1J2 /> },
+        { key: "repro-ce2-8", label: "Reproduction de figures — Fiche CE2 (2 pages, + tracés en cm, grandes zones)", node: <FicheReproductionCE2J2 /> },
+      ];
+    case "m08ecrit":
+      return [
+        { key: "desc-consigne", label: "Atelier d'écriture « Mon personnage » — Consigne à projeter (méthode + exemple + adjectifs)", node: <DescriptionPersoConsigne /> },
+        { key: "eval-pron-ce1", label: "Évaluation Les pronoms personnels — CE1 (libre, au fond ; + grille LSU)", node: <EvalPronomsCE1 /> },
+        { key: "eval-pron-ce2", label: "Évaluation Les pronoms personnels — CE2 (accord du verbe ; libre ; + grille LSU)", node: <EvalPronomsCE2 /> },
+      ];
+    case "m08eps":
+      return [
+        { key: "eps-epervier", label: "EPS — L'épervier + VARIABLES (schéma de terrain + sécurité)", node: <EpsEpervier /> },
+        { key: "eps-6v6", label: "EPS — Ballon prisonnier : 2 ateliers + VARIABLES (schémas + sécurité)", node: <EpsSportCo6v6 /> },
       ];
     case "m08hist":
       return [

@@ -10,6 +10,7 @@
 import { useRef, useState } from "react";
 import { requestFullscreen } from "../lib/board";
 import { FicheModele, SectionBar, Exo, LignesModele, Defi } from "./ficheModele";
+import { EvalFrame, GrilleLSU } from "./EvalEcritureLettres";
 
 const FR = "#1d4ed8";
 const CONSIGNE_FONT = "'Aptos','Inter','Segoe UI',system-ui,sans-serif";
@@ -246,5 +247,68 @@ export function FichePronomsCE2() {
         <Defi>✍️ <b>Écris 2 phrases</b> : une avec <b>il</b>, une avec <b>ils</b>. Attention à la fin du verbe !<LignesModele n={2} /></Defi>
       </FicheModele>
     </>
+  );
+}
+
+/* ============================ ÉVALUATIONS ============================
+ * Éval LIBRE / à la demande (au fond de la classe, quand l'élève se sent
+ * prêt). Grille LSU remplie par le maître (4 niveaux). ~20 min. */
+export function EvalPronomsCE1() {
+  return (
+    <EvalFrame titre="Les pronoms personnels" niveau="CE1" duree="~20 min" accent={FR} competence="Reconnaître et employer les pronoms personnels sujets (il, elle, ils, elles).">
+      <Exo n={1} couleur={FR} consigne={<><b>Souligne</b> le pronom personnel sujet dans chaque phrase.</>}>
+        <div style={{ fontSize: "15px", fontFamily: CURSIVE, lineHeight: 2.1 }}>Il court dans la cour. &nbsp;·&nbsp; Elles chantent une chanson. &nbsp;·&nbsp; Nous lisons un livre. &nbsp;·&nbsp; Tu manges une pomme.</div>
+      </Exo>
+      <Exo n={2} couleur={FR} consigne={<><b>Écris</b> le pronom qui convient (<b>il · elle · ils · elles</b>).</>}>
+        <div style={{ fontSize: "17px", fontFamily: CURSIVE, lineHeight: 2 }}>👦 → …… &nbsp;&nbsp; 👧 → …… &nbsp;&nbsp; 👦👧 → …… &nbsp;&nbsp; 👧👧 → ……</div>
+      </Exo>
+      <Exo n={3} couleur={FR} consigne={<><b>Réécris</b> la phrase en remplaçant le groupe souligné par <b>il, elle, ils</b> ou <b>elles</b>.</>}>
+        <div style={{ fontSize: "14px", fontFamily: CURSIVE }}><u>Timoté et Alia</u> jouent au ballon.</div>
+        <LignesModele n={1} />
+        <div style={{ fontSize: "14px", fontFamily: CURSIVE, marginTop: "1mm" }}><u>La maîtresse</u> écrit au tableau.</div>
+        <LignesModele n={1} />
+      </Exo>
+      <Exo n={4} couleur={FR} consigne={<><b>Classe</b> les pronoms : <b>il · elle · ils · elles · nous</b>.</>}>
+        <div style={{ display: "flex", gap: "4mm", fontFamily: CURSIVE, fontSize: "15px" }}>
+          <div style={{ flex: 1, border: `1.5px solid ${FR}`, borderRadius: "2mm", padding: "2mm", minHeight: "15mm" }}>Un seul (singulier) :</div>
+          <div style={{ flex: 1, border: `1.5px solid ${FR}`, borderRadius: "2mm", padding: "2mm", minHeight: "15mm" }}>Plusieurs (pluriel) :</div>
+        </div>
+      </Exo>
+      <Exo n={5} couleur={FR} consigne={<><b>Complète</b> chaque phrase avec un pronom qui convient.</>}>
+        <div style={{ fontSize: "15px", fontFamily: CURSIVE, lineHeight: 2.2 }}>…… joue dans le jardin. &nbsp;&nbsp; …… regardent la télé. &nbsp;&nbsp; …… partons à l'école.</div>
+      </Exo>
+      <div className="fiche-pagebreak" style={{ breakBefore: "page", height: 0 }} />
+      <GrilleLSU accent={FR} competences={["Reconnaître un pronom personnel sujet dans une phrase", "Associer une image / un nom à son pronom (il, elle, ils, elles)", "Remplacer un nom ou un groupe nominal par le bon pronom", "Distinguer les pronoms du singulier et du pluriel"]} />
+    </EvalFrame>
+  );
+}
+
+export function EvalPronomsCE2() {
+  return (
+    <EvalFrame titre="Les pronoms personnels" niveau="CE2" duree="~20 min" accent={FR} competence="Employer les pronoms personnels sujets et accorder le verbe avec le sujet.">
+      <Exo n={1} couleur={FR} consigne={<><b>Écris</b> le pronom qui convient (<b>il · elle · ils · elles · nous · vous</b>).</>}>
+        <div style={{ fontSize: "16px", fontFamily: CURSIVE, lineHeight: 2 }}>👦 → …… &nbsp; 👧 → …… &nbsp; 👦👧 → …… &nbsp; 👧👧 → …… <br />moi et un ami → …… &nbsp;&nbsp; toi et un ami → ……</div>
+      </Exo>
+      <Exo n={2} couleur={FR} consigne={<><b>Remplace</b> le groupe souligné par un pronom et <b>réécris</b> la phrase.</>}>
+        <div style={{ fontSize: "14px", fontFamily: CURSIVE }}><u>Mon frère et moi</u> partons en voyage.</div>
+        <LignesModele n={1} />
+        <div style={{ fontSize: "14px", fontFamily: CURSIVE, marginTop: "1mm" }}><u>Les écureuils</u> cachent des noisettes.</div>
+        <LignesModele n={1} />
+      </Exo>
+      <Exo n={3} couleur={FR} consigne={<><b>Entoure</b> la bonne forme du verbe.</>}>
+        <div style={{ fontSize: "15px", fontFamily: CURSIVE, lineHeight: 2.2 }}>Elles ( mange / <b>mangent</b> ) une pomme. &nbsp;&nbsp; Il ( cours / court ) vite.<br />Nous ( chantons / chantent ). &nbsp;&nbsp; Vous ( jouez / joue ).</div>
+      </Exo>
+      <Exo n={4} couleur={FR} consigne={<><b>Complète</b> la terminaison du verbe (<b>-e · -es · -ons · -ez · -ent</b>).</>}>
+        <div style={{ fontSize: "15px", fontFamily: CURSIVE, lineHeight: 2.2 }}>je chant…… &nbsp;·&nbsp; tu chant…… &nbsp;·&nbsp; elle chant…… <br />nous chant…… &nbsp;·&nbsp; vous chant…… &nbsp;·&nbsp; ils chant……</div>
+      </Exo>
+      <Exo n={5} couleur={FR} consigne={<><b>Récris</b> au pluriel (change le pronom <u>et</u> le verbe).</>}>
+        <div style={{ fontSize: "14px", fontFamily: CURSIVE }}>Il joue dans le jardin. →</div>
+        <LignesModele n={1} />
+        <div style={{ fontSize: "14px", fontFamily: CURSIVE, marginTop: "1mm" }}>Elle finit son travail. →</div>
+        <LignesModele n={1} />
+      </Exo>
+      <div className="fiche-pagebreak" style={{ breakBefore: "page", height: 0 }} />
+      <GrilleLSU accent={FR} competences={["Employer le bon pronom personnel sujet (y compris nous, vous)", "Remplacer un groupe nominal par un pronom", "Choisir la forme du verbe accordée au pronom sujet", "Écrire la terminaison du verbe selon le sujet", "Transformer une phrase du singulier au pluriel (pronom + verbe)"]} />
+    </EvalFrame>
   );
 }
