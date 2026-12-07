@@ -47,13 +47,24 @@ const QUIZ_POOL: QuizItem[] = [
   { enonce: "Paul a 20 cartes, il en donne 8. Combien lui en reste-t-il ?", op: "soustraction", indice: "il reste (en moins)", rep: "20 − 8 = 12" },
 ];
 
+/* ---- exceptions de calcul mental par date (priorité sur les thèmes) ----
+ * Le maître fixe lui-même le calcul mental de certains jours. */
+const CM_OVERRIDE: Record<string, { t: string; but: string; ce1: QA[]; ce2: QA[] }> = {
+  "2026-12-07": {
+    t: "Les calculs du jour",
+    but: "CE1 : additions et soustractions à retenue, puis la table de 2. CE2 : une soustraction, puis surtout la table de 5.",
+    ce1: [["34 + 17", "51"], ["27 − 18", "9"], ["52 − 15", "37"], ["2 × 7", "14"], ["2 × 9", "18"]],
+    ce2: [["63 − 27", "36"], ["5 × 4", "20"], ["5 × 6", "30"], ["5 × 7", "35"], ["5 × 9", "45"]],
+  },
+};
+
 function build(i: number): RitualDay {
   const src = JOURS_P2[i];
   const [jour, dateCourt] = src.label.split(" ").length >= 2
     ? [src.label.split(" ")[0], src.label.slice(src.label.indexOf(" ") + 1)]
     : [src.label, ""];
   const n1 = NB1[i], n2 = NB2[i];
-  const cm = CM_THEMES[i % CM_THEMES.length];
+  const cm = CM_OVERRIDE[src.date] ?? CM_THEMES[i % CM_THEMES.length];
 
   // La phrase du jour = 4 phrases (une de chaque type) → on travaille le TYPE.
   const p1 = DECL[i % DECL.length], p2 = INTER[i % INTER.length], p3 = EXCL[i % EXCL.length], p4 = IMPER[i % IMPER.length];
