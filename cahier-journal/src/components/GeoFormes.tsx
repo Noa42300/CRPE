@@ -193,7 +193,7 @@ export function FicheFormesCE2() {
         <div style={{ fontFamily: CURSIVE, fontSize: "16px", lineHeight: 2 }}>Le carré a 4 côtés égaux. …… &nbsp;&nbsp; Le rectangle a 3 côtés. …… &nbsp;&nbsp; Le cercle n'a pas de sommet. …… &nbsp;&nbsp; Le carré a 4 angles droits. ……</div>
       </Exo>
       <Exo n={3} couleur={MA} consigne={<><b>Trace</b> à la règle, sur le quadrillage, un carré de 3 carreaux de côté et un rectangle de 5 sur 2.</>}>
-        <div style={{ height: "28mm", borderRadius: "2mm", backgroundImage: "repeating-linear-gradient(#cbd5e1 0 1px, transparent 1px 5mm), repeating-linear-gradient(90deg,#cbd5e1 0 1px, transparent 1px 5mm)", border: "1.3px solid #94a3b8" }} />
+        <div style={{ height: "28mm", borderRadius: "2mm", backgroundImage: "repeating-linear-gradient(#cbd5e1 0 1px, transparent 1px 5mm), repeating-linear-gradient(90deg,#cbd5e1 0 1px, transparent 1px 5mm)", border: "1.3px solid #94a3b8", WebkitPrintColorAdjust: "exact", printColorAdjust: "exact" }} />
       </Exo>
       <Exo n={4} couleur={MA} consigne={<><b>Écris</b> une phrase : quelle est la différence entre un carré et un rectangle ?</>}>
         <LignesModele n={2} />
@@ -212,7 +212,22 @@ const QUADRILLAGE: React.CSSProperties = {
     "repeating-linear-gradient(#cbd5e1 0 1px, transparent 1px 5mm), repeating-linear-gradient(90deg,#cbd5e1 0 1px, transparent 1px 5mm)",
   border: "1.3px solid #94a3b8",
   borderRadius: "2mm",
+  // Forcer l'impression du fond quadrillé (sinon le navigateur n'imprime pas
+  // les images de fond → carreaux absents à l'impression).
+  WebkitPrintColorAdjust: "exact",
+  printColorAdjust: "exact",
 };
+
+/** Carreaux 5 mm dessinés en VRAIS traits SVG (vectoriels → toujours imprimés,
+ *  contrairement à un fond CSS que le navigateur n'imprime pas par défaut). */
+function carreauxSVG(w: number, h: number): React.ReactNode {
+  const els: React.ReactNode[] = [];
+  for (let x = 0; x <= w; x += 5)
+    els.push(<line key={`v${x}`} x1={x} y1={0} x2={x} y2={h} stroke="#cbd5e1" strokeWidth={0.3} />);
+  for (let y = 0; y <= h; y += 5)
+    els.push(<line key={`h${y}`} x1={0} y1={y} x2={w} y2={y} stroke="#cbd5e1" strokeWidth={0.3} />);
+  return els;
+}
 
 /** Grande zone de tracé quadrillée (carreaux 5 mm) + points de repère optionnels
  *  (coordonnées en mm dans la zone). Les points restent contenus (overflow caché). */
@@ -867,11 +882,22 @@ export function EvalTrianglesCE2() {
  * ==================================================================== */
 function GrilleModele({ w, h, lignes }: { w: number; h: number; lignes: [number, number][][] }) {
   return (
-    <div style={{ ...QUADRILLAGE, width: `${w}mm`, height: `${h}mm`, position: "relative", overflow: "hidden" }}>
-      <svg viewBox={`0 0 ${w} ${h}`} width={`${w}mm`} height={`${h}mm`} style={{ position: "absolute", inset: 0 }}>
+    <div style={{ width: `${w}mm`, height: `${h}mm`, border: "1.3px solid #94a3b8", borderRadius: "2mm", overflow: "hidden" }}>
+      <svg viewBox={`0 0 ${w} ${h}`} width={`${w}mm`} height={`${h}mm`} style={{ display: "block" }}>
+        {carreauxSVG(w, h)}
         {lignes.map((pl, i) => (
           <polyline key={i} points={pl.map((p) => p.join(",")).join(" ")} fill="none" stroke="#0f172a" strokeWidth="0.9" strokeLinejoin="round" strokeLinecap="round" />
         ))}
+      </svg>
+    </div>
+  );
+}
+/** Quadrillage vide (zone « à reproduire ») en traits SVG. */
+function GrilleVide({ w, h }: { w: number; h: number }) {
+  return (
+    <div style={{ width: `${w}mm`, height: `${h}mm`, border: "1.3px solid #94a3b8", borderRadius: "2mm", overflow: "hidden" }}>
+      <svg viewBox={`0 0 ${w} ${h}`} width={`${w}mm`} height={`${h}mm`} style={{ display: "block" }}>
+        {carreauxSVG(w, h)}
       </svg>
     </div>
   );
@@ -889,7 +915,7 @@ function Repro({ n, w, h, lignes }: { n: number; w: number; h: number; lignes: [
         </div>
         <div>
           <div style={{ fontSize: "10px", color: "#64748b", fontFamily: CONSIGNE_FONT, marginBottom: "0.5mm" }}>À reproduire</div>
-          <div style={{ ...QUADRILLAGE, width: `${w}mm`, height: `${h}mm` }} />
+          <GrilleVide w={w} h={h} />
         </div>
       </div>
     </div>
