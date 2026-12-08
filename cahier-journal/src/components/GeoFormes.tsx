@@ -985,17 +985,17 @@ export function FicheReproductionCE1J2() {
       <div style={PAGE1}>
         <EnteteRepro sous="CE1 — je compte les carreaux et je relie à la règle" dotActif={1} />
         <SectionBar couleur={MA}>Je reproduis à l'identique (sur les carreaux)</SectionBar>
-        <Repro n={1} w={62} h={42} lignes={[[[10, 10], [35, 10], [35, 30], [10, 30], [10, 10]]]} />
-        <Repro n={2} w={62} h={42} lignes={[[[10, 30], [10, 10], [35, 30], [10, 30]]]} />
-        <Repro n={3} w={62} h={42} lignes={[[[15, 20], [35, 20], [35, 40], [15, 40], [15, 20]], [[15, 20], [25, 10], [35, 20]]]} />
+        <Repro n={1} w={60} h={40} lignes={[[[10, 10], [35, 10], [35, 30], [10, 30], [10, 10]]]} />
+        <Repro n={2} w={60} h={40} lignes={[[[10, 30], [10, 10], [35, 30], [10, 30]]]} />
+        <Repro n={3} w={60} h={45} lignes={[[[15, 20], [35, 20], [35, 40], [15, 40], [15, 20]], [[15, 20], [25, 10], [35, 20]]]} />
       </div>
       <div className="fiche-pagebreak" style={{ breakBefore: "page", height: 0 }} />
       <div>
         <EnteteRepro sous="CE1 — des figures un peu plus difficiles" dotActif={2} />
         <SectionBar couleur={MA}>Je continue — je compte bien les carreaux</SectionBar>
-        <Repro n={4} w={62} h={42} lignes={[[[10, 10], [45, 10], [45, 30], [10, 30], [10, 10]], [[10, 30], [45, 10]]]} />
-        <Repro n={5} w={62} h={45} lignes={[[[10, 40], [10, 30], [20, 30], [20, 20], [30, 20], [30, 10], [40, 10], [40, 40], [10, 40]]]} />
-        <Repro n={6} w={62} h={45} lignes={[[[10, 30], [45, 30], [40, 40], [15, 40], [10, 30]], [[25, 30], [25, 10]], [[25, 10], [25, 25], [40, 25]]]} />
+        <Repro n={4} w={60} h={40} lignes={[[[10, 10], [45, 10], [45, 30], [10, 30], [10, 10]], [[10, 30], [45, 10]]]} />
+        <Repro n={5} w={60} h={45} lignes={[[[10, 40], [10, 30], [20, 30], [20, 20], [30, 20], [30, 10], [40, 10], [40, 40], [10, 40]]]} />
+        <Repro n={6} w={60} h={45} lignes={[[[10, 30], [45, 30], [40, 40], [15, 40], [10, 30]], [[25, 30], [25, 10]], [[25, 10], [25, 25], [40, 25]]]} />
       </div>
     </div>
   );
@@ -1007,15 +1007,15 @@ export function FicheReproductionCE2J2() {
       <div style={PAGE1}>
         <EnteteRepro sous="CE2 — je compte les carreaux et je trace à la règle" dotActif={1} />
         <SectionBar couleur={MA}>Je reproduis à l'identique (sur les carreaux)</SectionBar>
-        <Repro n={1} w={66} h={42} lignes={[[[10, 10], [50, 10], [50, 35], [10, 35], [10, 10]], [[10, 10], [50, 35]], [[50, 10], [10, 35]]]} />
-        <Repro n={2} w={66} h={48} lignes={[[[30, 5], [50, 25], [30, 45], [10, 25], [30, 5]], [[30, 5], [30, 45]], [[10, 25], [50, 25]]]} />
-        <Repro n={3} w={66} h={48} lignes={[[[10, 20], [30, 20], [30, 10], [50, 25], [30, 40], [30, 30], [10, 30], [10, 20]]]} />
+        <Repro n={1} w={60} h={40} lignes={[[[10, 10], [50, 10], [50, 35], [10, 35], [10, 10]], [[10, 10], [50, 35]], [[50, 10], [10, 35]]]} />
+        <Repro n={2} w={60} h={50} lignes={[[[30, 5], [50, 25], [30, 45], [10, 25], [30, 5]], [[30, 5], [30, 45]], [[10, 25], [50, 25]]]} />
+        <Repro n={3} w={60} h={45} lignes={[[[10, 20], [30, 20], [30, 10], [50, 25], [30, 40], [30, 30], [10, 30], [10, 20]]]} />
       </div>
       <div className="fiche-pagebreak" style={{ breakBefore: "page", height: 0 }} />
       <div>
         <EnteteRepro sous="CE2 — une figure complète, puis je trace en cm" dotActif={2} />
         <SectionBar couleur={MA}>Je reproduis la maison (compte bien les carreaux)</SectionBar>
-        <Repro n={4} w={66} h={52} lignes={[[[15, 25], [45, 25], [45, 45], [15, 45], [15, 25]], [[15, 25], [30, 10], [45, 25]], [[25, 30], [35, 30], [35, 40], [25, 40], [25, 30]]]} />
+        <Repro n={4} w={60} h={50} lignes={[[[15, 25], [45, 25], [45, 45], [15, 45], [15, 25]], [[15, 25], [30, 10], [45, 25]], [[25, 30], [35, 30], [35, 40], [25, 40], [25, 30]]]} />
         <SectionBar couleur={MA}>Je trace à la règle graduée (en cm), sur la feuille blanche</SectionBar>
         <Exo n={5} couleur={MA} consigne={<><b>Trace</b> un <b>rectangle</b> de <b>6 cm</b> de long et <b>4 cm</b> de large.</>}>
           <BlancZone h="62mm" />
