@@ -64,7 +64,13 @@ export function ActivityEditor({
       const isFiche = (el as HTMLElement).classList?.contains("fiche-a4");
       const isPaysage = (el as HTMLElement).classList?.contains("fiche-a4-landscape");
       const hasBreak = !!el.querySelector?.(".fiche-pagebreak");
-      const opts = isPaysage
+      // La FICHE DE PRÉPARATION (enseignant) n'est PAS une fiche élève « une
+      // seule A4 » : elle est longue et doit se PAGINER (portrait) au
+      // téléchargement, sinon elle est écrasée en un mince « rouleau » illisible.
+      const isPrep = containerId.startsWith("print-prep-");
+      const opts = isPrep
+        ? {}
+        : isPaysage
         // Paysage : une seule feuille par défaut (mise à l'échelle), MAIS si la
         // fiche a un saut de page explicite (.fiche-pagebreak), on pagine en
         // plusieurs feuilles paysage (ex. grosse fiche « le nom » en 2 pages).
