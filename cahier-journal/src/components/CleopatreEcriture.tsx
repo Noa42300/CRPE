@@ -5,6 +5,7 @@
  * de mots + lignes). Différenciation CE1 / CE2.
  */
 import { LignesModele } from "./ficheModele";
+import { WikiImage } from "./WikiImage";
 
 const HIST = "#b45309";
 const FONT = "'Lexend','Nunito',system-ui,sans-serif";
@@ -42,35 +43,26 @@ export function FicheCleopatreEcriture() {
         </div>
 
         <div style={{ fontSize: "13px", fontFamily: CONSIGNE_FONT, marginBottom: "2mm" }}>
-          Je me mets dans la peau de <b>Cléopâtre</b> et je me présente à la <b>première personne</b> (« je »). J'utilise des <b>adjectifs</b> pour me décrire.
+          Je regarde le portrait de <b>Cléopâtre</b>. Je me mets dans sa peau et j'écris la suite à la <b>première personne</b> (« je »), avec des <b>adjectifs</b>.
         </div>
 
-        {/* banque de mots */}
-        <div style={{ border: `1.5px solid ${HIST}`, background: "#fff7ed", borderRadius: "2mm", padding: "2mm 3mm", fontSize: "13px", marginBottom: "3mm" }}>
-          <b style={{ color: HIST }}>Banque de mots :</b> {BANQUE.join(" · ")}
+        {/* image de Cléopâtre + banque de mots côte à côte */}
+        <div style={{ display: "flex", gap: "4mm", marginBottom: "3mm", alignItems: "stretch" }}>
+          <div style={{ flex: "0 0 48mm" }}>
+            <WikiImage title="Cléopâtre VII" alt="portrait de Cléopâtre, reine d'Égypte" accent={HIST} height="46mm" />
+          </div>
+          <div style={{ flex: 1, border: `1.5px solid ${HIST}`, background: "#fff7ed", borderRadius: "2mm", padding: "2mm 3mm", fontSize: "13px" }}>
+            <b style={{ color: HIST }}>Banque de mots :</b> {BANQUE.join(" · ")}
+          </div>
         </div>
 
-        {/* amorces + lignes */}
-        <div style={{ fontFamily: CURSIVE, fontSize: "19px" }}>
-          <div>Je m'appelle Cléopâtre. Je suis ..............................................</div>
-          <LignesModele n={1} />
-          <div style={{ marginTop: "1mm" }}>J'habite .......................................................................</div>
-          <LignesModele n={1} />
-          <div style={{ marginTop: "1mm" }}>Autour de moi, il y a ................................................</div>
-          <LignesModele n={1} />
-          <div style={{ marginTop: "1mm" }}>J'aime .........................................................................</div>
-          <LignesModele n={1} />
-          <div style={{ marginTop: "1mm" }}>Je suis une reine ..................................................... (adjectifs)</div>
-          <LignesModele n={2} />
-        </div>
+        {/* amorce + lignes libres */}
+        <div style={{ fontFamily: CURSIVE, fontSize: "22px", marginBottom: "1mm" }}>Je m'appelle Cléopâtre, …</div>
+        <LignesModele n={10} />
 
         <div style={{ fontSize: "11.5px", fontFamily: CONSIGNE_FONT, color: "#64748b", marginTop: "3mm" }}>
-          ✏️ <b>CE1</b> : je complète les phrases commencées. &nbsp; <b>CE2</b> : j'ajoute 2 phrases à moi pour raconter ma vie de reine.
+          ✏️ <b>CE1</b> : j'écris 3 ou 4 phrases sur moi (qui je suis, où j'habite, ce que j'aime). &nbsp; <b>CE2</b> : j'en écris 5 ou 6 et je raconte ma vie de reine.
         </div>
-
-        {/* dessin */}
-        <div style={{ fontSize: "13px", fontFamily: CONSIGNE_FONT, fontWeight: 800, marginTop: "3mm" }}>Je me dessine en Cléopâtre :</div>
-        <div style={{ border: "1.5px dashed #94a3b8", borderRadius: "3mm", height: "48mm", marginTop: "1.5mm" }} />
       </div>
     </div>
   );

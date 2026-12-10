@@ -20,7 +20,7 @@ import { ProblemeBandesLundiCE1, ProblemeBandesLundiCE2, ProblemeBandesMardiCE1,
 import { FluenceDiapo, FluenceLecon, FluenceFicheCE1, FluenceFicheCE2 } from "./FluenceLecture";
 import { PronomsDiapo, PronomsLecon, FichePronomsCE1, FichePronomsCE2, EvalPronomsCE1, EvalPronomsCE2 } from "./PronomsPersonnels";
 import { DescriptionPersoConsigne } from "./DescriptionPersonnage";
-import { QuadriDiapo, QuadriLecon, FicheQuadriCE1, FicheQuadriCE2, TrianglesTypesDiapo, TrianglesTypesLecon, FicheTrianglesTypesCE1, FicheTrianglesTypesCE2, FicheTrianglesBonusCE1, FicheTrianglesBonusCE2, EvalTrianglesCE1, EvalTrianglesCE2, FicheReproductionCE1, FicheReproductionCE2, FicheReproductionCE1J2, FicheReproductionCE2J2 } from "./GeoFormes";
+import { QuadriDiapo, QuadriLecon, FicheQuadriCE1, FicheQuadriCE2, TrianglesTypesDiapo, TrianglesTypesLecon, FicheTrianglesTypesCE1, FicheTrianglesTypesCE2, FicheTrianglesBonusCE1, FicheTrianglesBonusCE2, EvalTrianglesCE1, EvalTrianglesCE2, FicheReproductionCE1, FicheReproductionCE2, FicheReproductionCE1J2, FicheReproductionCE2J2, EvalReproductionCE1, EvalReproductionCE2 } from "./GeoFormes";
 import { FicheColoriageClasses } from "./ColoriageMagiqueClasses";
 import { EgypteDieuxDiapo, EgypteDieuxLecon, EgypteDieuxExos } from "./EgypteDieux";
 import { CleopatreDiapo, CleopatreLecon, CleopatreExos } from "./EgypteCleopatre";
@@ -47,12 +47,12 @@ import { EvalLettresCE1, EvalLettresCE2 } from "./EvalEcritureLettres";
 import { GeoVillesDiapo, GeoVillesLecon, GeoVillesExos, CarteVillesAApprendre, CarteVillesMuetteFiche, EvalVillesMersFiche } from "./GeoVillesFrance";
 import { PoesieHiverDiapo, PoesieHiverFiche } from "./PoesieHiver";
 import { AnglaisHiverDiapo, AnglaisHiverCorpus } from "./AnglaisHiver";
-import { MotsFlashDiapo, DicteeHiverFiche, MotsFlashVetementsDiapo, DicteeVetementsFiche, MotsFlashAnimauxDiapo, DicteeAnimauxFiche, MotsFlashMaisonDiapo, DicteeMaisonFiche, MotsFlashNoelDiapo } from "./DicteeFlash";
+import { MotsFlashDiapo, DicteeHiverFiche, MotsFlashVetementsDiapo, DicteeVetementsFiche, MotsFlashAnimauxDiapo, DicteeAnimauxFiche, MotsFlashMaisonDiapo, DicteeMaisonFiche, MotsFlashVacancesDiapo } from "./DicteeFlash";
 import { CopieRituelDiapo, FicheCopieScore } from "./CopieRituel";
-import { AdjectifJeu } from "./AdjectifJeu";
+import { JeuAdjectifsAnimaux } from "./JeuAdjectifsAnimaux";
 import { CalculBandeCE1, CalculBandeCE2 } from "./CalculBandes";
 import { CleopatreEcritureConsigne, FicheCleopatreEcriture } from "./CleopatreEcriture";
-import { PaysDuJourFinlande } from "./PaysDuJour";
+import { PaysDuJour14 } from "./PaysDuJour";
 import { GeoOuSommesNousDiapo, GeoOuSommesNousLecon, GeoOuSommesNousExos, CarteFranceAImprimer } from "./GeoOuSommesNous";
 import { EmcMaireDiapo, EmcMaireLecon } from "./EmcMaire";
 import { EgypteNilDiapo, EgypteNilLecon, EgypteNilExos, EgyptePharaonDiapo, EgyptePharaonLecon, EgyptePharaonExos } from "./EgypteNil";
@@ -1481,7 +1481,7 @@ export function supportsForActivity(activityId: string): SupportFourni[] {
       ];
     case "l14fr2":
       return [
-        { key: "adj-jeu", label: "L'atelier des adjectifs — 4 jeux à projeter (oral, sans papier)", node: <AdjectifJeu /> },
+        { key: "adj-jeu-etiq", label: "Jeu « Qui est-ce ? » — étiquettes d'animaux à découper + règles + score CE1/CE2", node: <JeuAdjectifsAnimaux /> },
       ];
     case "l14cm":
       return [
@@ -1490,12 +1490,12 @@ export function supportsForActivity(activityId: string): SupportFourni[] {
       ];
     case "l14geo":
       return [
-        { key: "repro-ce1", label: "Reproduction de figures — Fiche CE1 (2 pages, carreaux entiers)", node: <FicheReproductionCE1J2 /> },
-        { key: "repro-ce2", label: "Reproduction de figures — Fiche CE2 (2 pages, + tracés en cm)", node: <FicheReproductionCE2J2 /> },
+        { key: "evalrepro-ce1", label: "Évaluation — Reproduire une figure CE1 (nouvelles figures + grille LSU)", node: <EvalReproductionCE1 /> },
+        { key: "evalrepro-ce2", label: "Évaluation — Reproduire une figure CE2 (figures obliques + grille LSU)", node: <EvalReproductionCE2 /> },
       ];
     case "l14dic":
       return [
-        { key: "noel-flash", label: "Mots flash — dictée de Noël (à projeter ; dictée côté maître)", node: <MotsFlashNoelDiapo /> },
+        { key: "vac-flash", label: "Mots flash — les vacances d'hiver (à projeter ; dictée côté maître)", node: <MotsFlashVacancesDiapo /> },
       ];
     case "l14eps":
       return [
@@ -1509,7 +1509,7 @@ export function supportsForActivity(activityId: string): SupportFourni[] {
       ];
     case "l14pays":
       return [
-        { key: "pays-finlande", label: "Le pays du jour — La Finlande (Laponie, Père Noël) à projeter", node: <PaysDuJourFinlande /> },
+        { key: "pays-14", label: "Le pays du jour — La Tunisie & le Burkina Faso (à projeter)", node: <PaysDuJour14 /> },
       ];
     case "m08hist":
       return [
