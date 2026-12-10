@@ -72,15 +72,15 @@ export function MotsFlashDiapo() {
     textes={[{ ce1: TEXTE_CE1, plus: TEXTE_CE2_EN_PLUS }]} consigne="Je lis, je mémorise, je cache." />;
 }
 
-/* ---- Dictée flash n° — thème « Noël » (de saison, avant les vacances) ---- */
-const ROUGE = "#c0392b";
-const MOTS_NOEL_CE1 = ["Noël", "un sapin", "un cadeau", "une étoile", "le Père Noël", "une boule", "un renne", "la magie"];
-const MOTS_NOEL_CE2 = [...MOTS_NOEL_CE1, "décorer", "la cheminée", "offrir"];
-const TEXTE_NOEL_CE1 = "C'est bientôt Noël. Dans le salon, le sapin brille de mille étoiles. Les cadeaux attendent sous les branches. Ce soir, toute la famille est heureuse.";
-const TEXTE_NOEL_CE2_EN_PLUS = "On décore la maison et on accroche des boules colorées. Le Père Noël passera peut-être par la cheminée cette nuit.";
-export function MotsFlashNoelDiapo() {
-  return <MotsFlashDiapoBase titre="dictée de Noël" couleur={ROUGE} mots={MOTS_NOEL_CE2}
-    textes={[{ ce1: TEXTE_NOEL_CE1, plus: TEXTE_NOEL_CE2_EN_PLUS }]} consigne="Je lis, je mémorise, je cache." />;
+/* ---- Dictée flash — thème « les vacances d'hiver » (laïque, de saison) ---- */
+const VIOLET_V = "#6d28d9";
+const MOTS_VAC_CE1 = ["les vacances", "la neige", "la luge", "la montagne", "le repos", "un jeu", "le froid", "la famille"];
+const MOTS_VAC_CE2 = [...MOTS_VAC_CE1, "se reposer", "glisser", "la lecture"];
+const TEXTE_VAC_CE1 = "Bientôt, c'est les vacances. On va se reposer et bien dormir. À la montagne, on fait de la luge sur la neige. Quelle joie de jouer dehors !";
+const TEXTE_VAC_CE2_EN_PLUS = "On en profite aussi pour lire des livres et passer du temps en famille. Après l'effort, le repos fait du bien.";
+export function MotsFlashVacancesDiapo() {
+  return <MotsFlashDiapoBase titre="les vacances d'hiver" couleur={VIOLET_V} mots={MOTS_VAC_CE2}
+    textes={[{ ce1: TEXTE_VAC_CE1, plus: TEXTE_VAC_CE2_EN_PLUS }]} consigne="Je lis, je mémorise, je cache." />;
 }
 
 function Lignes({ n }: { n: number }) { return <>{Array.from({ length: n }).map((_, i) => <div key={i} style={{ borderBottom: "1.8px solid #9aa4b2", height: "8mm" }} />)}</>; }

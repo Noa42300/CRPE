@@ -1027,3 +1027,31 @@ export function FicheReproductionCE2J2() {
     </div>
   );
 }
+
+/* ====================================================================
+ * ÉVALUATION — Reproduction de figures (NOUVELLES figures + grille LSU).
+ * Une page : 3 figures à reproduire + grille de compétences (LSU).
+ * ==================================================================== */
+export function EvalReproductionCE1() {
+  return (
+    <EvalFrame titre="Reproduire une figure" niveau="CE1" duree="~20 min" accent={MA} competence="Reproduire une figure sur quadrillage en comptant les carreaux, à la règle.">
+      <Repro n={1} w={60} h={45} lignes={[[[10, 10], [50, 10], [50, 20], [35, 20], [35, 40], [25, 40], [25, 20], [10, 20], [10, 10]]]} />
+      <Repro n={2} w={60} h={40} lignes={[[[10, 35], [30, 10], [50, 35], [10, 35]]]} />
+      <Repro n={3} w={55} h={50} lignes={[[[15, 10], [15, 45]], [[15, 10], [40, 10], [40, 25], [15, 25]]]} />
+      <div className="fiche-pagebreak" style={{ breakBefore: "page", height: 0 }} />
+      <GrilleLSU accent={MA} competences={["Repérer les cases du quadrillage (compter les carreaux)", "Reproduire une figure à l'identique sur le quadrillage", "Tracer des segments à la règle, proprement"]} />
+    </EvalFrame>
+  );
+}
+
+export function EvalReproductionCE2() {
+  return (
+    <EvalFrame titre="Reproduire une figure" niveau="CE2" duree="~20 min" accent={MA} competence="Reproduire une figure sur quadrillage, lignes obliques comprises, à la règle.">
+      <Repro n={1} w={60} h={50} lignes={[[[20, 10], [40, 10], [50, 25], [40, 40], [20, 40], [10, 25], [20, 10]]]} />
+      <Repro n={2} w={55} h={45} lignes={[[[15, 10], [50, 10], [40, 40], [5, 40], [15, 10]], [[15, 10], [40, 40]]]} />
+      <Repro n={3} w={60} h={45} lignes={[[[10, 15], [50, 15], [50, 40], [10, 40], [10, 15]], [[10, 15], [30, 30], [50, 15]]]} />
+      <div className="fiche-pagebreak" style={{ breakBefore: "page", height: 0 }} />
+      <GrilleLSU accent={MA} competences={["Reproduire une figure à l'identique sur le quadrillage", "Tracer à la règle des segments et des diagonales", "Reproduire une figure comportant des lignes obliques"]} />
+    </EvalFrame>
+  );
+}

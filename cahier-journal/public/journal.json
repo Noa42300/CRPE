@@ -14152,7 +14152,7 @@
   },
   {
    "date": "2026-12-14",
-   "updatedAt": 1796899525010,
+   "updatedAt": 1796910901632,
    "info": {
     "rappels": [
      {
@@ -14299,7 +14299,8 @@
        "progSeance": "Réinvestissement ludique",
        "progRef": "",
        "organisation": [
-        "collectif"
+        "collectif",
+        "groupe"
        ],
        "roleEnseignant": [
         "meneur de jeu"
@@ -14307,37 +14308,37 @@
        "video": "",
        "depassement": "",
        "correction": "",
-       "obstacles": "Erreurs fréquentes : donner un nom ou un verbe à la place d'un adjectif ; toujours les mêmes mots (grand, beau). Remédiation : reformuler « il est comment ? », tenir la boîte à adjectifs sous les yeux, encourager la variété.",
+       "obstacles": "Erreurs fréquentes : dire le nom de l'animal, donner un verbe au lieu d'un adjectif, toujours les mêmes mots. Remédiation : rappeler « seulement des adjectifs », reformuler « il est comment ? », afficher une boîte à adjectifs.",
        "bilan": "",
        "aReprendre": "",
        "devoirs": "",
        "notesProchaine": "",
-       "updatedAt": 1796899525010,
+       "updatedAt": 1796910901632,
        "id": "l14fr2",
        "disciplineId": "francais",
-       "title": "Français — L'adjectif (2) : l'atelier des adjectifs (jeux à l'oral)",
-       "objectif": "Réinvestir l'adjectif de façon ludique et orale (sans papier) : portrait mystère, contraires, chaîne d'adjectifs, « trouve 3 adjectifs ».",
+       "title": "Français — L'adjectif (2) : jeu « Qui est-ce ? » (étiquettes, manipulation)",
+       "objectif": "Réinvestir l'adjectif par la manipulation et le jeu : décrire un animal avec des adjectifs pour le faire deviner. Compétition CE1 contre CE2.",
        "competence": "Mobiliser des adjectifs variés à l'oral pour décrire ; trouver un contraire.",
        "competenceRef": "Programme de français du cycle 2 — BO n° 41 du 31 octobre 2024, domaines « oral » et « lexique ».",
        "deroulement": [
         {
          "id": "l14f2a",
-         "label": "J'explique les jeux — 3 min",
-         "note": "« Maintenant, on joue avec les adjectifs, à l'oral, tous ensemble. »\n« Premier jeu : « le portrait mystère ». J'annonce des adjectifs, vous devinez de qui ou de quoi je parle. »\n« On lève le doigt, on ne crie pas la réponse. »\n« Il y aura aussi les contraires, la chaîne d'adjectifs et « trouve 3 adjectifs ». »\n« On écoute bien les adjectifs : c'est eux qui donnent les indices. »\n(je projette l'atelier et je choisis le jeu selon l'énergie du groupe.)"
+         "label": "Je présente le jeu — 5 min",
+         "note": "« On range les cahiers : maintenant, on joue avec les adjectifs ! »\n« Voici des étiquettes d'animaux. Un joueur en tire une en secret, sans la montrer. »\n« Il décrit l'animal avec des ADJECTIFS : « il est grand, féroce, rayé… » sans dire son nom. »\n« L'équipe qui devine gagne 1 point : on joue les CE1 contre les CE2 ! »\n« Interdit de dire le nom de l'animal, seulement des adjectifs ou des indices. »\n(je distribue les étiquettes découpées, je note le score au tableau.)"
         },
         {
          "id": "l14f2b",
-         "label": "On joue — 22 min",
-         "note": "« Portrait mystère : « il est grand, gris, et il a une longue trompe »… qui est-ce ? » (l'éléphant)\n« Les contraires : le contraire de « grand » ? de « chaud » ? »\n« La chaîne : « un chat »… tu ajoutes un adjectif, puis le suivant répète et en ajoute un autre. »\n« Trouve 3 adjectifs pour ce sapin : sa forme, sa couleur, sa taille. »\n« On peut utiliser des adjectifs rigolos, mais qui vont bien ! »\n(je fais participer tout le monde, je relance les plus timides, je valorise la richesse du vocabulaire.)"
+         "label": "On joue — 20 min",
+         "note": "« À toi : tire une étiquette et décris ton animal avec des adjectifs. »\n« Les autres écoutent bien : quels adjectifs t'aident à deviner ? »\n« Variante « Qui est-ce ? » : on pose des questions — « Est-il grand ? A-t-il des poils ? Est-il rapide ? » »\n« On lève le doigt pour proposer, on ne crie pas la réponse. »\n« Un point pour l'équipe qui trouve ; on alterne CE1 et CE2. »\n(je relance avec « trouve un autre adjectif », je valorise la variété du vocabulaire.)"
         },
         {
          "id": "l14f2c",
-         "label": "On clôt — 5 min",
-         "note": "« Quel adjectif rigolo avez-vous préféré aujourd'hui ? »\n« Un adjectif, ça sert à quoi, finalement ? » (à décrire, à préciser, à donner envie d'imaginer)\n« On en a utilisé plein : bravo ! »\n« La prochaine fois, on les réutilisera à l'écrit. »\n« On range, on se remet au calme pour la suite. »\n(bilan oral court ; aucune trace écrite, c'est voulu pour alléger le papier.)"
+         "label": "On compte les points — 5 min",
+         "note": "« On arrête : on compte les points de chaque équipe. »\n« Quels adjectifs étaient les plus utiles pour deviner ? »\n« Bravo aux deux équipes, vous avez utilisé plein d'adjectifs ! »\n« On range les étiquettes dans la pochette du jeu. »\n« On rejouera avec d'autres étiquettes la prochaine fois. »\n(bilan oral ; aucune fiche à remplir, c'est un jeu de manipulation.)"
         }
        ],
-       "differenciation": "CE1 : jeux de repérage/contraires simples, on accepte un seul adjectif. CE2 : on exige des adjectifs variés et justes, on introduit la nuance (grand/immense/gigantesque). Élève timide : rôle d'« arbitre » qui valide les réponses.",
-       "materiel": "Support à projeter « L'atelier des adjectifs » (4 jeux). Aucune fiche élève (atelier oral)."
+       "differenciation": "CE1 : décrire avec 2-3 adjectifs simples (taille, couleur) ; aide du maître pour formuler. CE2 : adjectifs variés et précis (féroce, agile, nocturne…), questions plus fines pour le « Qui est-ce ? ». Mixité possible pour équilibrer les équipes.",
+       "materiel": "Étiquettes d'animaux à découper + règles + score CE1/CE2 (document « Qui est-ce ? » à imprimer). Un support, beaucoup de manipulation."
       }
      ]
     },
@@ -14499,48 +14500,49 @@
        "progPeriode": "P2",
        "progDomaine": "Espace et géométrie",
        "progSequence": "Reproduction de figures",
-       "progSeance": "Entraînement",
+       "progSeance": "Évaluation",
        "progRef": "",
        "organisation": [
         "individuel"
        ],
        "roleEnseignant": [
-        "étayage"
+        "surveillance",
+        "correction"
        ],
        "video": "",
        "depassement": "",
-       "correction": "Chaque figure reproduite doit se superposer au modèle (mêmes carreaux, mêmes sommets).",
-       "obstacles": "Erreurs fréquentes : tracer à main levée, mal compter les carreaux, placer un point au milieu d'un carreau. Remédiation : imposer la règle, compter à voix basse, repasser le modèle au doigt avant de tracer.",
+       "correction": "Chaque figure reproduite doit se superposer au modèle. La grille LSU (4 niveaux) est remplie par le maître à la correction.",
+       "obstacles": "Erreurs fréquentes : mal compter les carreaux, tracer à main levée, rater les obliques. Remédiation (en amont, à l'entraînement) : compter au doigt, imposer la règle, repasser le modèle avant de tracer.",
        "bilan": "",
        "aReprendre": "",
        "devoirs": "",
        "notesProchaine": "",
-       "updatedAt": 1796899525010,
+       "updatedAt": 1796910901632,
        "id": "l14geo",
        "disciplineId": "maths",
-       "title": "Maths (géométrie) — Reproduction de figures (entraînement)",
-       "objectif": "Continuer à s'entraîner à reproduire une figure sur quadrillage, à la règle, en comptant bien les carreaux (préparation de l'évaluation).",
+       "title": "Maths (géométrie) — Évaluation : reproduire une figure",
+       "objectif": "Évaluer la capacité à reproduire une figure sur quadrillage (compter les carreaux, tracer à la règle, lignes obliques pour les CE2).",
        "competence": "Reproduire une figure sur quadrillage ; tracer à la règle ; (CE2) tracer en cm.",
        "competenceRef": "Programme de mathématiques du cycle 2 — BO n° 41 du 31 octobre 2024, domaine « espace et géométrie ».",
        "deroulement": [
         {
          "id": "l14g1",
-         "label": "Je rappelle la méthode — 5 min",
-         "note": "« Pour reproduire une figure, qu'est-ce qu'on fait d'abord ? » (on compte les carreaux)\n« Je repère un point de départ, puis je compte : combien de carreaux à droite, combien en haut ? »\n« Je trace toujours À LA RÈGLE, bien sur les lignes du quadrillage. »\n« Je vérifie à la fin que ma figure est identique au modèle. »\n« On prend la fiche d'entraînement, chacun à son niveau. »\n(je rappelle de bien poser la règle et de tracer des traits nets.)"
+         "label": "Je présente l'évaluation — 5 min",
+         "note": "« C'est une petite évaluation de géométrie : reproduire des figures. »\n« On travaille seul, dans le calme ; prenez votre temps. »\n« Je reproduis chaque figure à l'identique sur le quadrillage de droite. »\n« Je compte bien les carreaux et je trace À LA RÈGLE. »\n« Si je me trompe, je gomme proprement et je recommence. »\n(je distribue l'évaluation du bon niveau ; je rappelle la consigne au tableau.)"
         },
         {
          "id": "l14g2",
-         "label": "Je m'entraîne — 15 min",
-         "note": "« Je reproduis la figure à l'identique sur le quadrillage de droite. »\n« Je compte bien les carreaux avant de tracer. »\n« CE2 : pour les figures en cm, je prends la règle graduée et je mesure. »\n« Si je me trompe, je gomme et je recompte. »\n« Quand j'ai fini une figure, je la compare au modèle avant de passer à la suivante. »\n(je circule, je fais verbaliser le comptage des carreaux, je vérifie la tenue de la règle.)"
+         "label": "Je fais l'évaluation — 18 min",
+         "note": "« Je regarde le modèle, je repère un point de départ. »\n« Je compte : combien de carreaux à droite, combien en haut ? »\n« Je relie les points à la règle, bien sur les lignes. »\n« CE2 : attention aux lignes obliques, je relie bien un coin à un autre coin. »\n« Je vérifie à la fin que ma figure est identique au modèle. »\n(je circule en silence, je rassure ; pas d'aide sur la tâche elle-même.)"
         },
         {
          "id": "l14g3",
-         "label": "On fait le point — 5 min",
-         "note": "« Qu'est-ce qui était difficile ? Les figures penchées, les diagonales ? »\n« Pour une diagonale, je relie bien un coin de carreau à un autre coin. »\n« On vérifie une figure ensemble au tableau. »\n« Lundi prochain, il y aura une petite évaluation de ce type : entraînez-vous ! »\n« On range les fiches dans la pochette. »\n(je repère les élèves qui ne « voient » pas encore les carreaux pour un atelier guidé.)"
+         "label": "Je rends — 2 min",
+         "note": "« On pose le crayon, on retourne sa feuille. »\n« On range la règle et la gomme. »\n« Bravo, vous vous êtes bien entraînés pour ça. »\n« Je corrigerai et je vous rendrai l'évaluation. »\n« On passe à la suite. »\n(je remplirai la grille LSU en corrigeant : 4 niveaux par compétence.)"
         }
        ],
-       "differenciation": "CE1 : figures simples (rectangles, triangles, maison), comptage guidé. CE2 : figures plus complètes (diagonales, losange) + tracés en cm à la règle graduée. Élève en difficulté : surligner le point de départ, compter avec le doigt carreau par carreau.",
-       "materiel": "Fiches de reproduction CE1 / CE2 (2 pages, carreaux entiers). Règle, crayon à papier, gomme ; règle graduée pour les CE2."
+       "differenciation": "CE1 : figures à angles droits (lettre T, drapeau) + un triangle. CE2 : figures avec lignes obliques (hexagone, parallélogramme + diagonale, enveloppe). Temps rallongé et point de départ surligné pour les élèves fragiles.",
+       "materiel": "Évaluation « Reproduire une figure » CE1 / CE2 (nouvelles figures + grille de compétences LSU). Règle, crayon à papier, gomme."
       }
      ]
     },
@@ -14649,7 +14651,7 @@
        "progPeriode": "P2",
        "progDomaine": "Orthographe",
        "progSequence": "Dictées « maison »",
-       "progSeance": "Dictée flash — Noël",
+       "progSeance": "Dictée flash — les vacances d'hiver",
        "progRef": "",
        "organisation": [
         "collectif",
@@ -14667,11 +14669,11 @@
        "aReprendre": "",
        "devoirs": "",
        "notesProchaine": "",
-       "updatedAt": 1796899525010,
+       "updatedAt": 1796910901632,
        "id": "l14dic",
        "disciplineId": "francais",
-       "title": "Français (orthographe) — Dictée flash de Noël",
-       "objectif": "Mémoriser l'orthographe de mots du thème de Noël (mots flashés), puis écrire une courte dictée différenciée CE1 / CE2.",
+       "title": "Français (orthographe) — Dictée flash « les vacances d'hiver »",
+       "objectif": "Mémoriser l'orthographe de mots du thème « les vacances d'hiver » (mots flashés), puis écrire une courte dictée différenciée CE1 / CE2.",
        "competence": "Mémoriser l'orthographe de mots fréquents ; écrire sous la dictée en respectant les accords simples.",
        "competenceRef": "Programme de français du cycle 2 — BO n° 41 du 31 octobre 2024, domaine « orthographe ».",
        "deroulement": [
@@ -14692,7 +14694,7 @@
         }
        ],
        "differenciation": "CE1 : mots de base (Noël, sapin, cadeau, étoile, Père Noël…) + texte court. CE2 : mêmes mots + « décorer, cheminée, offrir » et 2 phrases supplémentaires. Élève fragile : moins de mots, support visuel.",
-       "materiel": "Support « Mots flash — dictée de Noël » à projeter (texte de dictée côté maître). Ardoise ; cahier vert de dictée."
+       "materiel": "Support « Mots flash — les vacances d'hiver » à projeter (texte de dictée côté maître). Ardoise ; cahier vert de dictée."
       }
      ]
     },
@@ -14871,7 +14873,7 @@
        "aReprendre": "",
        "devoirs": "",
        "notesProchaine": "",
-       "updatedAt": 1796899525010,
+       "updatedAt": 1796910901632,
        "id": "l14hist",
        "disciplineId": "qlm",
        "title": "Histoire — Expression écrite : « Je m'appelle Cléopâtre »",
@@ -14896,7 +14898,7 @@
         }
        ],
        "differenciation": "CE1 : compléter les phrases commencées (amorces), 3-4 phrases. CE2 : ajouter 2 phrases personnelles, varier les adjectifs. Élève à besoins : amorces lues une à une, dictée à l'adulte si besoin.",
-       "materiel": "Consigne à projeter + fiche élève « Je m'appelle Cléopâtre » (amorces + banque de mots + lignes + dessin). Cahier d'histoire."
+       "materiel": "Consigne à projeter + fiche élève « Je m'appelle Cléopâtre » (portrait de Cléopâtre + amorce + banque de mots + lignes). Cahier d'histoire."
       }
      ]
     },
@@ -14929,22 +14931,22 @@
        "aReprendre": "",
        "devoirs": "",
        "notesProchaine": "",
-       "updatedAt": 1796899525010,
+       "updatedAt": 1796910901632,
        "id": "l14pays",
        "disciplineId": "qlm",
-       "title": "Le pays du jour — La Finlande (Laponie, Père Noël)",
-       "objectif": "Découvrir un pays (la Finlande) dans le fil « Autour du monde » : le situer (nord de l'Europe), repérer quelques caractéristiques (froid, neige, Laponie, Père Noël).",
+       "title": "Le pays du jour — La Tunisie & le Burkina Faso",
+       "objectif": "Découvrir deux pays dans le fil « Autour du monde » : la Tunisie (Afrique du Nord) et le Burkina Faso (Afrique de l'Ouest) ; les situer par rapport à la France (sud), repérer quelques caractéristiques.",
        "competence": "Se repérer dans l'espace (du proche au lointain) ; situer un pays par rapport à la France (nord/sud).",
        "competenceRef": "Questionner le monde — l'espace (se repérer, du proche au lointain). Fil transversal « Autour du monde ».",
        "deroulement": [
         {
          "id": "l14p1",
-         "label": "Je découvre le pays — 10 min",
-         "note": "« Pour finir la journée, voici le pays du jour : la Finlande. »\n« Regardez ces photos : qu'est-ce que vous voyez ? » (de la neige, des forêts, un renne)\n« La Finlande est un pays du NORD de l'Europe, bien au-dessus de la France. »\n« Il y fait très froid, il y a beaucoup de neige ; sa capitale est Helsinki. »\n« Dans le nord, en Laponie, on dit que le Père Noël habite, avec ses rennes ! »\n« Question : la Finlande est-elle plus au nord ou plus au sud que la France ? » (plus au nord)\n(je projette les vraies photos ; court échange oral, pas de trace écrite.)"
+         "label": "Je découvre les pays — 10 min",
+         "note": "« Pour finir la journée, voici deux pays : la Tunisie et le Burkina Faso. »\n« Regardez ces photos : qu'est-ce que vous voyez ? » (la mer, le désert, la savane)\n« La Tunisie est en Afrique du Nord, de l'autre côté de la mer Méditerranée, au sud de la France. »\n« Le Burkina Faso est en Afrique de l'Ouest, bien plus au sud : il y fait très chaud. »\n« Dans ces deux pays, on parle aussi le français. »\n« Question : ces pays sont-ils au nord ou au sud de la France ? » (au sud)\n(je projette les vraies photos des deux pays ; court échange oral, pas de trace écrite.)"
         }
        ],
        "differenciation": "Oral accessible à tous ; on s'appuie sur les images. On peut relier au repère nord/sud déjà vu en géographie.",
-       "materiel": "Support à projeter « Le pays du jour — La Finlande » (vraies photos)."
+       "materiel": "Support à projeter « Le pays du jour — la Tunisie & le Burkina Faso » (vraies photos)."
       }
      ]
     }

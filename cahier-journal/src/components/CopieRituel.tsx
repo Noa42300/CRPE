@@ -11,13 +11,15 @@ const INK = "#1f3a63";
 const FONT = "'Lexend','Nunito',system-ui,sans-serif";
 const CURSIVE = "'Caveat','Comic Neue',cursive";
 
-// Texte long et original (hiver / Noël). Assez long pour qu'on ne le finisse pas.
+// Texte long et original (hiver), laïque. Volontairement long : on ne le finit pas.
 const TEXTE =
-  "Ce matin, la neige est tombée pendant toute la nuit. Le jardin est tout blanc et le silence est doux. " +
-  "Les enfants mettent leur bonnet, leur écharpe et leurs gros gants, puis ils sortent en courant. " +
-  "Ils roulent une grosse boule, puis une autre, et ils construisent un beau bonhomme de neige. " +
-  "Ils lui donnent une carotte pour le nez, deux cailloux pour les yeux et un vieux chapeau. " +
-  "Bientôt, les lumières de Noël brillent à toutes les fenêtres du village et ça sent le chocolat chaud.";
+  "Ce matin, la neige est tombée pendant toute la nuit. Le jardin est tout blanc et le silence est très doux. " +
+  "Les enfants mettent leur bonnet, leur écharpe et leurs gros gants, puis ils sortent en courant dans la cour. " +
+  "Ils roulent une grosse boule de neige, puis une autre plus petite, et ils construisent un beau bonhomme. " +
+  "Ils lui donnent une carotte pour le nez, deux cailloux noirs pour les yeux et un vieux chapeau troué. " +
+  "Un peu plus loin, deux amis se lancent des boules de neige en riant et en glissant sur le sol gelé. " +
+  "Les oiseaux, eux, se cachent dans les arbres et cherchent quelques graines pour ne pas avoir faim. " +
+  "Quand le soleil se couche, tout le monde rentre à la maison, les joues toutes rouges, boire une boisson bien chaude.";
 
 export function CopieRituelDiapo() {
   return (
