@@ -47,7 +47,12 @@ import { EvalLettresCE1, EvalLettresCE2 } from "./EvalEcritureLettres";
 import { GeoVillesDiapo, GeoVillesLecon, GeoVillesExos, CarteVillesAApprendre, CarteVillesMuetteFiche, EvalVillesMersFiche } from "./GeoVillesFrance";
 import { PoesieHiverDiapo, PoesieHiverFiche } from "./PoesieHiver";
 import { AnglaisHiverDiapo, AnglaisHiverCorpus } from "./AnglaisHiver";
-import { MotsFlashDiapo, DicteeHiverFiche, MotsFlashVetementsDiapo, DicteeVetementsFiche, MotsFlashAnimauxDiapo, DicteeAnimauxFiche, MotsFlashMaisonDiapo, DicteeMaisonFiche } from "./DicteeFlash";
+import { MotsFlashDiapo, DicteeHiverFiche, MotsFlashVetementsDiapo, DicteeVetementsFiche, MotsFlashAnimauxDiapo, DicteeAnimauxFiche, MotsFlashMaisonDiapo, DicteeMaisonFiche, MotsFlashNoelDiapo } from "./DicteeFlash";
+import { CopieRituelDiapo, FicheCopieScore } from "./CopieRituel";
+import { AdjectifJeu } from "./AdjectifJeu";
+import { CalculBandeCE1, CalculBandeCE2 } from "./CalculBandes";
+import { CleopatreEcritureConsigne, FicheCleopatreEcriture } from "./CleopatreEcriture";
+import { PaysDuJourFinlande } from "./PaysDuJour";
 import { GeoOuSommesNousDiapo, GeoOuSommesNousLecon, GeoOuSommesNousExos, CarteFranceAImprimer } from "./GeoOuSommesNous";
 import { EmcMaireDiapo, EmcMaireLecon } from "./EmcMaire";
 import { EgypteNilDiapo, EgypteNilLecon, EgypteNilExos, EgyptePharaonDiapo, EgyptePharaonLecon, EgyptePharaonExos } from "./EgypteNil";
@@ -1461,6 +1466,50 @@ export function supportsForActivity(activityId: string): SupportFourni[] {
       return [
         { key: "eps-epervier", label: "EPS — L'épervier + VARIABLES (schéma de terrain + sécurité)", node: <EpsEpervier /> },
         { key: "eps-6v6", label: "EPS — Ballon prisonnier : 2 ateliers + VARIABLES (schémas + sécurité)", node: <EpsSportCo6v6 /> },
+      ];
+    case "l14rit":
+      return [
+        { key: "copie-diapo", label: "Copie chronométrée — Texte à projeter (10 min, le plus loin possible)", node: <CopieRituelDiapo /> },
+        { key: "copie-fiche", label: "Copie chronométrée — Fiche élève (réglure + grille de score)", node: <FicheCopieScore /> },
+      ];
+    case "l14fr1":
+      return [
+        { key: "adj-diapo", label: "L'adjectif — Diaporama de découverte (rappel, à projeter)", node: <AdjectifDiapo /> },
+        { key: "adj-lecon", label: "L'adjectif — Leçon à coller (rappel)", node: <AdjectifLecon /> },
+        { key: "adj-ce1", label: "L'adjectif — Fiche d'exercices CE1", node: <FicheAdjectifCE1 /> },
+        { key: "adj-ce2", label: "L'adjectif — Fiche d'exercices CE2 (accord)", node: <FicheAdjectifCE2 /> },
+      ];
+    case "l14fr2":
+      return [
+        { key: "adj-jeu", label: "L'atelier des adjectifs — 4 jeux à projeter (oral, sans papier)", node: <AdjectifJeu /> },
+      ];
+    case "l14cm":
+      return [
+        { key: "bande-ce1", label: "Calcul mental — Ma bande P/M + grille de score — CE1", node: <CalculBandeCE1 /> },
+        { key: "bande-ce2", label: "Calcul mental — Ma bande P/M + grille de score — CE2", node: <CalculBandeCE2 /> },
+      ];
+    case "l14geo":
+      return [
+        { key: "repro-ce1", label: "Reproduction de figures — Fiche CE1 (2 pages, carreaux entiers)", node: <FicheReproductionCE1J2 /> },
+        { key: "repro-ce2", label: "Reproduction de figures — Fiche CE2 (2 pages, + tracés en cm)", node: <FicheReproductionCE2J2 /> },
+      ];
+    case "l14dic":
+      return [
+        { key: "noel-flash", label: "Mots flash — dictée de Noël (à projeter ; dictée côté maître)", node: <MotsFlashNoelDiapo /> },
+      ];
+    case "l14eps":
+      return [
+        { key: "eps-6v6", label: "EPS — Sport co : 2 ateliers + VARIABLES (ballon prisonnier / passe à 10)", node: <EpsSportCo6v6 /> },
+        { key: "eps-epervier", label: "EPS — Atelier de secours : l'épervier + VARIABLES", node: <EpsEpervier /> },
+      ];
+    case "l14hist":
+      return [
+        { key: "cleo-ecrit-consigne", label: "« Je m'appelle Cléopâtre » — Consigne à projeter (amorces + banque de mots)", node: <CleopatreEcritureConsigne /> },
+        { key: "cleo-ecrit-fiche", label: "« Je m'appelle Cléopâtre » — Fiche élève (amorces + lignes + dessin)", node: <FicheCleopatreEcriture /> },
+      ];
+    case "l14pays":
+      return [
+        { key: "pays-finlande", label: "Le pays du jour — La Finlande (Laponie, Père Noël) à projeter", node: <PaysDuJourFinlande /> },
       ];
     case "m08hist":
       return [
