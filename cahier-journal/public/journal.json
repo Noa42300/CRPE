@@ -14152,77 +14152,799 @@
   },
   {
    "date": "2026-12-14",
-   "updatedAt": 1796202650494,
+   "updatedAt": 1796899525010,
    "info": {
     "rappels": [
      {
       "heure": "10:00",
       "texte": "EXERCICE PPMS — risque majeur (cf. calendrier école). Revoir le protocole avec les élèves.",
       "type": "securite"
-     },
-     {
-      "texte": "Maths : ÉVALUATION des types de triangles (déplacée du 7 décembre).",
-      "type": "autre"
      }
     ],
-    "devoirs": ""
+    "devoirs": "Pour la rentrée de janvier : apprendre les mots de la dictée de Noël ; revoir la leçon sur l'adjectif ; s'entraîner à reproduire une figure (fiche bonus) ; réviser les tables de 2 et 5. Terminer la poésie d'hiver à réciter."
    },
    "slots": [
     {
      "id": "slot-20261214-0",
-     "disciplineId": "maths",
-     "start": "10:40",
-     "end": "11:30",
+     "disciplineId": "autre",
+     "start": "08:30",
+     "end": "08:50",
      "activities": [
       {
-       "id": "l14mu",
        "niveaux": [
         "classe"
        ],
-       "title": "Maths (géométrie) — Évaluation : les types de triangles",
-       "objectif": "Évaluer la reconnaissance et le tracé des triangles (reportée du 7 déc). CE1 : reconnaître, angle droit, tracer. CE2 : types, propriétés, tracer.",
-       "competence": "Reconnaître, nommer et tracer des triangles ; connaître leurs propriétés.",
-       "competenceRef": "Programme de mathématiques du cycle 2 — BO n° 41 du 31 octobre 2024, « espace et géométrie ».",
        "progPeriode": "P2",
-       "progDomaine": "",
-       "progSequence": "Les triangles",
-       "progSeance": "Évaluation",
+       "progDomaine": "Écriture",
+       "progSequence": "Rituels",
+       "progSeance": "",
        "progRef": "",
        "organisation": [
         "individuel"
        ],
        "roleEnseignant": [
-        "observation",
+        "étayage",
         "correction"
        ],
-       "deroulement": [
-        {
-         "id": "l14m1",
-         "label": "Présentation (5 min)",
-         "note": "« Aujourd'hui l'évaluation sur les triangles qu'on avait préparée. Pas de panique, c'est pour voir ce que vous savez. »\n« Chacun sa feuille : CE1 et CE2. On lit bien chaque consigne. »\n« On a sa règle, son crayon et son équerre pour les tracés. »\n« On travaille seul, en silence. »\n(je distribue et relis les consignes.)"
-        },
-        {
-         "id": "l14m2",
-         "label": "Passation (35 min)",
-         "note": "« C'est parti. Pour tracer, on pose bien la règle et on relie lentement. »\n« Si on bloque, on passe et on revient après. »\n« Celui qui a fini se relit et vérifie l'angle droit à l'équerre. »\n« Je passe sans aider sur le fond. »\n(j'observe pour remplir la grille de compétences LSU.)"
-        },
-        {
-         "id": "l14m3",
-         "label": "Ramassage (5 min)",
-         "note": "« On repose les crayons, je ramasse. »\n« Petit retour oral : le triangle avec un angle droit, c'est le triangle… ? »\n« On verra la correction ensemble. »\n(je range les copies par niveau pour le report LSU.)"
-        }
-       ],
-       "materiel": "Feuilles d'évaluation CE1 et CE2 (avec grille LSU, ci-dessous). Règle, crayon, équerre.",
        "video": "",
-       "differenciation": "CE1 : reconnaître / angle droit / tracer. CE2 : types, propriétés, tracer rectangle + isocèle. Fragiles : lecture des consignes, temps allongé.",
-       "depassement": "CE2 rapides : tracer un équilatéral et coder les côtés égaux.",
-       "correction": "Rectangle = un angle droit · isocèle = 2 côtés égaux · équilatéral = 3 côtés égaux. Tracés valides à la règle, codages présents.",
-       "obstacles": "Confondre isocèle/équilatéral ; croire que le rectangle a 2 angles droits. Remédiation : compter les marques des côtés égaux, vérifier à l'équerre.",
+       "depassement": "",
+       "correction": "Le « corrigé » est le texte projeté lui-même : chaque mot bien orthographié et bien recopié compte 1 point.",
+       "obstacles": "Erreurs fréquentes : copier lettre à lettre (très lent), oublier majuscules/points, se décourager si on « n'a pas fini ». Remédiation : apprendre à copier par groupes de mots (je lis, je cache, j'écris), rappeler que FINIR n'est pas le but, valoriser le progrès du score.",
        "bilan": "",
        "aReprendre": "",
        "devoirs": "",
        "notesProchaine": "",
-       "disciplineId": "maths"
+       "updatedAt": 1796899525010,
+       "id": "l14rit",
+       "disciplineId": "autre",
+       "title": "Rituel — Copie chronométrée (le plus loin possible, sans faute)",
+       "objectif": "Soigner le geste et la vitesse de copie : en 10 minutes, copier le texte projeté le plus loin possible, sans faute. On compte les mots bien copiés = le score.",
+       "competence": "Copier un texte sans erreur, en soignant la présentation.",
+       "competenceRef": "Programme de français du cycle 2 — BO n° 41 du 31 octobre 2024, domaine « écriture » (copie).",
+       "deroulement": [
+        {
+         "id": "l14r1",
+         "label": "Je lance la copie — 2 min",
+         "note": "« Aujourd'hui, on fait un défi de copie : je projette un texte, et en 10 minutes vous le copiez le plus loin possible. »\n« Le but, ce n'est pas d'aller vite n'importe comment : on écrit proprement et SANS FAUTE. »\n« On comptera les mots bien copiés : c'est votre score, et on essaie de battre celui de la dernière fois. »\n« Je prépare mon cahier, je m'assois bien, je tiens bien mon crayon. »\n« Prêts ? Je lance le chronomètre… c'est parti ! »\n(je projette le texte en grand et je lance le minuteur de 10 min.)"
+        },
+        {
+         "id": "l14r2",
+         "label": "Je copie — 10 min",
+         "note": "« Je copie mot à mot, je lève les yeux le moins possible pour aller plus vite. »\n« Je fais bien attention aux majuscules, aux points et à l'orthographe des mots. »\n« Si je me trompe, je barre proprement d'un trait et je continue. »\n« Il reste 5 minutes… 2 minutes… on finit son mot. »\n« Stop, on pose le crayon ! »\n(je circule, j'encourage, je repère ceux qui copient lettre à lettre pour les aider à copier par groupes de mots.)"
+        },
+        {
+         "id": "l14r3",
+         "label": "Je compte mon score — 3 min",
+         "note": "« On relit sa copie : on entoure les erreurs qu'on voit. »\n« On compte les mots bien copiés, sans faute : c'est le score. »\n« On écrit son score dans la case, puis dans la grille de score. »\n« Qui a battu son record d'aujourd'hui ? Bravo ! »\n« La prochaine fois, on essaie d'aller encore un peu plus loin, toujours sans faute. »\n(la correction fine se fait en autocorrection supervisée, je ne réécris pas à leur place.)"
+        }
+       ],
+       "differenciation": "CE1 : texte identique mais objectif = aller moins loin, en soignant ; lignage adapté. CE2 : viser plus de mots + relecture orthographique. Élève à besoins attentionnels : masquer une partie du texte, copier ligne par ligne, minuteur visuel.",
+       "materiel": "Texte projeté (support « Copie chronométrée »). Fiche de copie (réglure Seyès + grille de score) OU cahier du jour. Minuteur 10 min."
+      }
+     ]
+    },
+    {
+     "id": "slot-20261214-1",
+     "disciplineId": "francais",
+     "start": "08:50",
+     "end": "09:20",
+     "activities": [
+      {
+       "niveaux": [
+        "classe"
+       ],
+       "progPeriode": "P2",
+       "progDomaine": "Grammaire",
+       "progSequence": "L'adjectif",
+       "progSeance": "Consolidation (exercices)",
+       "progRef": "",
+       "organisation": [
+        "collectif",
+        "individuel"
+       ],
+       "roleEnseignant": [
+        "étayage",
+        "correction"
+       ],
+       "video": "",
+       "depassement": "",
+       "correction": "Corrigé des fiches CE1/CE2 projeté/affiché ; accents mis sur la justification (« pourquoi c'est un adjectif », « pourquoi cet accord »).",
+       "obstacles": "Erreurs fréquentes : confondre l'adjectif avec le nom ou le verbe ; oublier l'accord au pluriel/féminin. Remédiation : test « c'est comment ? / il est comment ? », revenir au groupe nominal (déterminant + nom + adjectif), manipuler l'accord à l'oral avant d'écrire.",
+       "bilan": "",
+       "aReprendre": "",
+       "devoirs": "",
+       "notesProchaine": "",
+       "updatedAt": 1796899525010,
+       "id": "l14fr1",
+       "disciplineId": "francais",
+       "title": "Français (grammaire) — L'adjectif (1) : séance d'exercices",
+       "objectif": "Consolider l'adjectif : le repérer, choisir le bon adjectif, l'accorder (CE2). Séance courte et cadrée, sur fiche.",
+       "competence": "Identifier l'adjectif qualificatif et l'accorder avec le nom (CE2).",
+       "competenceRef": "Programme de français du cycle 2 — BO n° 41 du 31 octobre 2024, domaine « grammaire et orthographe ».",
+       "deroulement": [
+        {
+         "id": "l14f1a",
+         "label": "Je rappelle la leçon — 5 min",
+         "note": "« Qui se souvient : à quoi sert un adjectif ? » (il décrit, il donne des précisions sur le nom)\n« Dans « un gros chat noir », quels sont les adjectifs ? » (gros, noir)\n« L'adjectif s'accorde avec le nom : « une petite fille », « des petites filles ». »\n« On ressort la leçon de l'adjectif, on la relit à voix basse. »\n« On va s'entraîner sur la fiche : je lis la première consigne avec vous. »\n(je projette la leçon en rappel ; je vérifie que chacun a compris la première consigne.)"
+        },
+        {
+         "id": "l14f1b",
+         "label": "Je m'entraîne — 20 min",
+         "note": "« CE2, vous êtes en autonomie sur votre fiche ; CE1, on fait les premiers ensemble. »\n« Exercice 1 : je souligne les adjectifs dans les phrases. »\n« Exercice 2 : je choisis le bon adjectif et je l'accorde. »\n« Je m'applique, je relis ma phrase pour vérifier l'accord. »\n« Si j'ai fini, je prends la fiche du commerce « 1,2,3 Étude de la langue » en autonomie. »\n(je circule, je guide le groupe CE1 du doigt sur les premiers items, j'aide à verbaliser l'accord.)"
+        },
+        {
+         "id": "l14f1c",
+         "label": "On corrige — 5 min",
+         "note": "« On corrige ensemble : qui lit l'exercice 1 ? »\n« Es-tu d'accord ? Pourquoi est-ce un adjectif ? »\n« Pour l'accord, on explique : le nom est au pluriel, donc l'adjectif prend un -s. »\n« On corrige au stylo vert, proprement. »\n« Bravo, on a bien travaillé l'adjectif. »\n(autocorrection supervisée ; je note qui est fragile pour y revenir.)"
+        }
+       ],
+       "differenciation": "CE1 : repérer et choisir l'adjectif (pas d'accord complexe), items guidés. CE2 : accord en genre et en nombre, écrire des phrases. Rapides : fiche « 1,2,3 Étude de la langue » en autonomie.",
+       "materiel": "Leçon de l'adjectif (rappel projeté). Fiches d'exercices CE1 / CE2 (classeur). Fichier « 1,2,3 Étude de la langue » pour les rapides."
+      }
+     ]
+    },
+    {
+     "id": "slot-20261214-2",
+     "disciplineId": "francais",
+     "start": "09:20",
+     "end": "09:50",
+     "activities": [
+      {
+       "niveaux": [
+        "classe"
+       ],
+       "progPeriode": "P2",
+       "progDomaine": "Grammaire / Oral",
+       "progSequence": "L'adjectif",
+       "progSeance": "Réinvestissement ludique",
+       "progRef": "",
+       "organisation": [
+        "collectif"
+       ],
+       "roleEnseignant": [
+        "meneur de jeu"
+       ],
+       "video": "",
+       "depassement": "",
+       "correction": "",
+       "obstacles": "Erreurs fréquentes : donner un nom ou un verbe à la place d'un adjectif ; toujours les mêmes mots (grand, beau). Remédiation : reformuler « il est comment ? », tenir la boîte à adjectifs sous les yeux, encourager la variété.",
+       "bilan": "",
+       "aReprendre": "",
+       "devoirs": "",
+       "notesProchaine": "",
+       "updatedAt": 1796899525010,
+       "id": "l14fr2",
+       "disciplineId": "francais",
+       "title": "Français — L'adjectif (2) : l'atelier des adjectifs (jeux à l'oral)",
+       "objectif": "Réinvestir l'adjectif de façon ludique et orale (sans papier) : portrait mystère, contraires, chaîne d'adjectifs, « trouve 3 adjectifs ».",
+       "competence": "Mobiliser des adjectifs variés à l'oral pour décrire ; trouver un contraire.",
+       "competenceRef": "Programme de français du cycle 2 — BO n° 41 du 31 octobre 2024, domaines « oral » et « lexique ».",
+       "deroulement": [
+        {
+         "id": "l14f2a",
+         "label": "J'explique les jeux — 3 min",
+         "note": "« Maintenant, on joue avec les adjectifs, à l'oral, tous ensemble. »\n« Premier jeu : « le portrait mystère ». J'annonce des adjectifs, vous devinez de qui ou de quoi je parle. »\n« On lève le doigt, on ne crie pas la réponse. »\n« Il y aura aussi les contraires, la chaîne d'adjectifs et « trouve 3 adjectifs ». »\n« On écoute bien les adjectifs : c'est eux qui donnent les indices. »\n(je projette l'atelier et je choisis le jeu selon l'énergie du groupe.)"
+        },
+        {
+         "id": "l14f2b",
+         "label": "On joue — 22 min",
+         "note": "« Portrait mystère : « il est grand, gris, et il a une longue trompe »… qui est-ce ? » (l'éléphant)\n« Les contraires : le contraire de « grand » ? de « chaud » ? »\n« La chaîne : « un chat »… tu ajoutes un adjectif, puis le suivant répète et en ajoute un autre. »\n« Trouve 3 adjectifs pour ce sapin : sa forme, sa couleur, sa taille. »\n« On peut utiliser des adjectifs rigolos, mais qui vont bien ! »\n(je fais participer tout le monde, je relance les plus timides, je valorise la richesse du vocabulaire.)"
+        },
+        {
+         "id": "l14f2c",
+         "label": "On clôt — 5 min",
+         "note": "« Quel adjectif rigolo avez-vous préféré aujourd'hui ? »\n« Un adjectif, ça sert à quoi, finalement ? » (à décrire, à préciser, à donner envie d'imaginer)\n« On en a utilisé plein : bravo ! »\n« La prochaine fois, on les réutilisera à l'écrit. »\n« On range, on se remet au calme pour la suite. »\n(bilan oral court ; aucune trace écrite, c'est voulu pour alléger le papier.)"
+        }
+       ],
+       "differenciation": "CE1 : jeux de repérage/contraires simples, on accepte un seul adjectif. CE2 : on exige des adjectifs variés et justes, on introduit la nuance (grand/immense/gigantesque). Élève timide : rôle d'« arbitre » qui valide les réponses.",
+       "materiel": "Support à projeter « L'atelier des adjectifs » (4 jeux). Aucune fiche élève (atelier oral)."
+      }
+     ]
+    },
+    {
+     "id": "slot-20261214-3",
+     "disciplineId": "francais",
+     "start": "09:50",
+     "end": "10:10",
+     "activities": [
+      {
+       "niveaux": [
+        "classe"
+       ],
+       "progPeriode": "P2",
+       "progDomaine": "Lecture",
+       "progSequence": "Lecture autonome",
+       "progSeance": "",
+       "progRef": "",
+       "organisation": [
+        "individuel"
+       ],
+       "roleEnseignant": [
+        "étayage"
+       ],
+       "video": "",
+       "depassement": "",
+       "correction": "",
+       "obstacles": "Erreurs fréquentes : choisir un livre trop difficile, feuilleter sans lire. Remédiation : aider à choisir un livre à sa portée (règle des 5 doigts), rappeler l'objectif « lire une histoire en entier ».",
+       "bilan": "",
+       "aReprendre": "",
+       "devoirs": "",
+       "notesProchaine": "",
+       "updatedAt": 1796899525010,
+       "id": "l14lectM",
+       "disciplineId": "francais",
+       "title": "Lecture plaisir — au coin lecture (CE1-CE2)",
+       "objectif": "Lire pour le plaisir, au calme, au coin lecture : prendre un livre à son niveau, lire en silence, en garder une trace courte à l'oral.",
+       "competence": "Lire de façon autonome un texte à sa portée ; dire ce qu'on a lu.",
+       "competenceRef": "Programme de français du cycle 2 — BO n° 41 du 31 octobre 2024, domaine « lecture ».",
+       "deroulement": [
+        {
+         "id": "l14lm1",
+         "label": "Je m'installe — 3 min",
+         "note": "« On va au coin lecture : chacun choisit un livre qui lui plaît et qu'il sait lire. »\n« On s'installe confortablement, on lit dans sa tête, en silence. »\n« Si un mot est trop difficile, je passe et je continue l'histoire. »\n« Je lis le plus possible pendant le temps donné. »\n« Quand on aura fini, quelques-uns raconteront ce qu'ils ont lu. »\n(je laisse le choix libre des livres du coin lecture CE2 et des albums pour les CE1.)"
+        },
+        {
+         "id": "l14lm2",
+         "label": "Je lis et je partage — 15 min",
+         "note": "« Je lis tranquillement mon histoire. »\n« Qui veut dire en une phrase ce qu'il a lu ? »\n« De quoi parlait ton livre ? Qu'as-tu préféré ? »\n« On écoute celui qui parle, ça donne envie de lire ce livre après. »\n« On repose les livres bien rangés dans le coin lecture. »\n(moment calme, sans fiche ; je valorise la lecture plaisir.)"
+        }
+       ],
+       "differenciation": "CE1 : albums illustrés, textes courts ; aide à l'oral pour raconter. CE2 : livres du coin lecture CE2, textes plus longs ; on demande un avis (« j'ai aimé parce que… »).",
+       "materiel": "Les livres du coin lecture (CE2) et des albums (CE1). Aucun papier."
+      }
+     ]
+    },
+    {
+     "id": "slot-20261214-4",
+     "disciplineId": "recreation",
+     "start": "10:10",
+     "end": "10:40",
+     "activities": [
+      {
+       "niveaux": [
+        "classe"
+       ],
+       "progPeriode": "P2",
+       "progDomaine": "",
+       "progSequence": "",
+       "progSeance": "",
+       "progRef": "",
+       "organisation": [],
+       "roleEnseignant": [],
+       "video": "",
+       "depassement": "",
+       "correction": "",
+       "obstacles": "",
+       "bilan": "",
+       "aReprendre": "",
+       "devoirs": "",
+       "notesProchaine": "",
+       "updatedAt": 1796899525010,
+       "id": "l14rec",
+       "disciplineId": "recreation",
+       "title": "Récréation",
+       "deroulement": []
+      }
+     ]
+    },
+    {
+     "id": "slot-20261214-5",
+     "disciplineId": "maths",
+     "start": "10:40",
+     "end": "11:05",
+     "activities": [
+      {
+       "niveaux": [
+        "classe"
+       ],
+       "progPeriode": "P2",
+       "progDomaine": "Calcul",
+       "progSequence": "Calcul mental",
+       "progSeance": "La bande P/M (score)",
+       "progRef": "",
+       "organisation": [
+        "individuel"
+       ],
+       "roleEnseignant": [
+        "étayage",
+        "correction"
+       ],
+       "video": "",
+       "depassement": "",
+       "correction": "CE1 : 37 · 24 · 72 · 34 · 70 · 35 · 10 · 15. CE2 : 12 · 30 · 28 · 18 · 40 · 18 · 20 · 45 · 24 · 28.",
+       "obstacles": "Erreurs fréquentes : tout poser par peur de se tromper ; erreurs de table ; oublier la retenue. Remédiation : encourager à tenter le mental sur les calculs faciles, s'appuyer sur les résultats connus (doubles, ×2, ×5), autoriser la vérification au brouillon.",
+       "bilan": "",
+       "aReprendre": "",
+       "devoirs": "",
+       "notesProchaine": "",
+       "updatedAt": 1796899525010,
+       "id": "l14cm",
+       "disciplineId": "maths",
+       "title": "Maths (calcul) — Calcul mental : la bande « P ou M ? » (score)",
+       "objectif": "Automatiser le calcul réfléchi : pour chaque calcul, choisir de le faire en MENTAL (M) ou en POSÉ (P), s'auto-évaluer et compter ses points. Objectif : faire de plus en plus de calculs dans sa tête.",
+       "competence": "Calculer en ligne / mentalement (CE2 : tables de multiplication ; CE1 : additions, soustractions, premières tables).",
+       "competenceRef": "Programme de mathématiques du cycle 2 — BO n° 41 du 31 octobre 2024, domaine « calcul ».",
+       "deroulement": [
+        {
+         "id": "l14cm1",
+         "label": "J'explique la bande — 5 min",
+         "note": "« Aujourd'hui, le calcul mental devient un jeu de score. »\n« Pour chaque calcul, vous choisissez : je le fais DANS MA TÊTE, je coche M ; ou je le POSE, je coche P. »\n« Réussi en M, ça vaut 2 points ; réussi en P, 1 point ; faux, 0. »\n« Le but, c'est de faire le plus possible dans sa tête pour gagner plus de points. »\n« On écrit le résultat, on comptera les points à la fin. »\n(je distribue la bande CE1 / CE2 et je montre un exemple au tableau.)"
+        },
+        {
+         "id": "l14cm2",
+         "label": "Je fais ma bande — 15 min",
+         "note": "« Je lis le premier calcul, je choisis P ou M, je coche, j'écris le résultat. »\n« CE1 : des additions et des soustractions, et à la fin deux multiplications (tables de 2 et 5). »\n« CE2 : surtout des multiplications ; essaie de les faire de tête. »\n« Je prends mon temps, mais j'essaie d'en faire un maximum dans ma tête. »\n« Quand j'ai terminé, je vérifie avec le calcul posé au brouillon si je ne suis pas sûr. »\n(je circule, j'encourage à oser le mental, j'aide à poser proprement ceux qui en ont besoin.)"
+        },
+        {
+         "id": "l14cm3",
+         "label": "Je compte mon score — 5 min",
+         "note": "« On corrige ensemble : combien font 5 × 6 ? 24 + 13 ? »\n« Pour chaque bonne réponse, j'écris 2 points si c'était en M, 1 point si c'était en P. »\n« Je fais le total : c'est mon score du jour. »\n« Je le note dans ma grille de score. Qui a battu son record ? »\n« La prochaine fois, j'essaie de cocher M encore plus souvent ! »\n(j'observe qui n'ose jamais le mental pour l'accompagner ; score = progrès, pas compétition entre élèves.)"
+        }
+       ],
+       "differenciation": "CE1 : additions/soustractions + tables de 2 et 5 ; on autorise le posé sans culpabiliser. CE2 : tables de multiplication, on vise le mental. Élève fragile (ex. qui compte de 1 en 1) : bande raccourcie, appui sur la file numérique / les doubles, on valorise chaque point gagné.",
+       "materiel": "Bande de calcul CE1 / CE2 (P ou M ? + grille de score). Ardoise / brouillon pour le calcul posé."
+      }
+     ]
+    },
+    {
+     "id": "slot-20261214-6",
+     "disciplineId": "maths",
+     "start": "11:05",
+     "end": "11:30",
+     "activities": [
+      {
+       "niveaux": [
+        "classe"
+       ],
+       "progPeriode": "P2",
+       "progDomaine": "Espace et géométrie",
+       "progSequence": "Reproduction de figures",
+       "progSeance": "Entraînement",
+       "progRef": "",
+       "organisation": [
+        "individuel"
+       ],
+       "roleEnseignant": [
+        "étayage"
+       ],
+       "video": "",
+       "depassement": "",
+       "correction": "Chaque figure reproduite doit se superposer au modèle (mêmes carreaux, mêmes sommets).",
+       "obstacles": "Erreurs fréquentes : tracer à main levée, mal compter les carreaux, placer un point au milieu d'un carreau. Remédiation : imposer la règle, compter à voix basse, repasser le modèle au doigt avant de tracer.",
+       "bilan": "",
+       "aReprendre": "",
+       "devoirs": "",
+       "notesProchaine": "",
+       "updatedAt": 1796899525010,
+       "id": "l14geo",
+       "disciplineId": "maths",
+       "title": "Maths (géométrie) — Reproduction de figures (entraînement)",
+       "objectif": "Continuer à s'entraîner à reproduire une figure sur quadrillage, à la règle, en comptant bien les carreaux (préparation de l'évaluation).",
+       "competence": "Reproduire une figure sur quadrillage ; tracer à la règle ; (CE2) tracer en cm.",
+       "competenceRef": "Programme de mathématiques du cycle 2 — BO n° 41 du 31 octobre 2024, domaine « espace et géométrie ».",
+       "deroulement": [
+        {
+         "id": "l14g1",
+         "label": "Je rappelle la méthode — 5 min",
+         "note": "« Pour reproduire une figure, qu'est-ce qu'on fait d'abord ? » (on compte les carreaux)\n« Je repère un point de départ, puis je compte : combien de carreaux à droite, combien en haut ? »\n« Je trace toujours À LA RÈGLE, bien sur les lignes du quadrillage. »\n« Je vérifie à la fin que ma figure est identique au modèle. »\n« On prend la fiche d'entraînement, chacun à son niveau. »\n(je rappelle de bien poser la règle et de tracer des traits nets.)"
+        },
+        {
+         "id": "l14g2",
+         "label": "Je m'entraîne — 15 min",
+         "note": "« Je reproduis la figure à l'identique sur le quadrillage de droite. »\n« Je compte bien les carreaux avant de tracer. »\n« CE2 : pour les figures en cm, je prends la règle graduée et je mesure. »\n« Si je me trompe, je gomme et je recompte. »\n« Quand j'ai fini une figure, je la compare au modèle avant de passer à la suivante. »\n(je circule, je fais verbaliser le comptage des carreaux, je vérifie la tenue de la règle.)"
+        },
+        {
+         "id": "l14g3",
+         "label": "On fait le point — 5 min",
+         "note": "« Qu'est-ce qui était difficile ? Les figures penchées, les diagonales ? »\n« Pour une diagonale, je relie bien un coin de carreau à un autre coin. »\n« On vérifie une figure ensemble au tableau. »\n« Lundi prochain, il y aura une petite évaluation de ce type : entraînez-vous ! »\n« On range les fiches dans la pochette. »\n(je repère les élèves qui ne « voient » pas encore les carreaux pour un atelier guidé.)"
+        }
+       ],
+       "differenciation": "CE1 : figures simples (rectangles, triangles, maison), comptage guidé. CE2 : figures plus complètes (diagonales, losange) + tracés en cm à la règle graduée. Élève en difficulté : surligner le point de départ, compter avec le doigt carreau par carreau.",
+       "materiel": "Fiches de reproduction CE1 / CE2 (2 pages, carreaux entiers). Règle, crayon à papier, gomme ; règle graduée pour les CE2."
+      }
+     ]
+    },
+    {
+     "id": "slot-20261214-7",
+     "disciplineId": "cantine",
+     "start": "11:30",
+     "end": "13:30",
+     "activities": [
+      {
+       "niveaux": [
+        "classe"
+       ],
+       "progPeriode": "P2",
+       "progDomaine": "",
+       "progSequence": "",
+       "progSeance": "",
+       "progRef": "",
+       "organisation": [],
+       "roleEnseignant": [],
+       "video": "",
+       "depassement": "",
+       "correction": "",
+       "obstacles": "",
+       "bilan": "",
+       "aReprendre": "",
+       "devoirs": "",
+       "notesProchaine": "",
+       "updatedAt": 1796899525010,
+       "id": "l14rep",
+       "disciplineId": "cantine",
+       "title": "Pause méridienne",
+       "deroulement": []
+      }
+     ]
+    },
+    {
+     "id": "slot-20261214-8",
+     "disciplineId": "francais",
+     "start": "13:30",
+     "end": "14:00",
+     "activities": [
+      {
+       "niveaux": [
+        "classe"
+       ],
+       "progPeriode": "P2",
+       "progDomaine": "Lecture",
+       "progSequence": "Lecture / compréhension",
+       "progSeance": "Atelier différencié",
+       "progRef": "",
+       "organisation": [
+        "groupe",
+        "individuel"
+       ],
+       "roleEnseignant": [
+        "étayage"
+       ],
+       "video": "",
+       "depassement": "",
+       "correction": "Les fiches-réponses du rallye servent à l'autocorrection des CE2.",
+       "obstacles": "Erreurs fréquentes : CE2 qui répondent sans relire le texte ; CE1 qui déchiffrent sans comprendre. Remédiation : exiger de retourner au texte pour justifier, reformuler le sens avec les CE1, questions de compréhension orales.",
+       "bilan": "",
+       "aReprendre": "",
+       "devoirs": "",
+       "notesProchaine": "",
+       "updatedAt": 1796899525010,
+       "id": "l14lect",
+       "disciplineId": "francais",
+       "title": "Atelier lecture — CE1 lecture collective (maître) / CE2 rallye lecture (autonomie)",
+       "objectif": "Travailler la lecture en atelier différencié : avec le maître, les CE1 lisent un texte collectif ; en autonomie, les CE2 font un rallye lecture (lecture + questionnaire autocorrectif).",
+       "competence": "CE1 : lire à voix haute, comprendre un texte lu ensemble. CE2 : lire seul un texte et répondre à un questionnaire de compréhension.",
+       "competenceRef": "Programme de français du cycle 2 — BO n° 41 du 31 octobre 2024, domaine « lecture et compréhension de l'écrit ».",
+       "deroulement": [
+        {
+         "id": "l14l1",
+         "label": "Je lance les deux groupes — 5 min",
+         "note": "« On travaille en deux groupes : les CE2 en autonomie sur le rallye lecture, les CE1 avec moi. »\n« CE2 : vous prenez une fiche de rallye, vous lisez le texte, vous répondez au questionnaire, puis vous vous corrigez avec la fiche-réponses. »\n« Vous notez votre score sur votre carnet de rallye. »\n« CE1 : on se met en cercle, on va lire un texte ensemble à voix haute. »\n« Chacun lira un passage, on écoute celui qui lit. »\n(je mets les CE2 au travail d'abord, puis je m'installe avec les CE1.)"
+        },
+        {
+         "id": "l14l2",
+         "label": "CE1 avec le maître / CE2 en rallye — 20 min",
+         "note": "« CE1, on lit la première phrase : attention à la ponctuation, on s'arrête au point. »\n« Qui peut relire cette phrase avec le ton ? De quoi parle le texte ? »\n« On explique les mots difficiles ensemble. »\n« CE2, si vous avez fini une fiche et que vous vous êtes corrigés, prenez-en une autre. »\n« Chacun avance à son rythme ; en cas de doute, je viendrai vous voir après les CE1. »\n(je guide la lecture des CE1 ; je jette un œil régulier sur l'autonomie des CE2.)"
+        },
+        {
+         "id": "l14l3",
+         "label": "On fait le bilan — 5 min",
+         "note": "« CE1 : qu'avez-vous compris de l'histoire ? »\n« CE2 : combien de fiches avez-vous réussies ? Qu'avez-vous appris ? »\n« On range les fiches de rallye et les carnets. »\n« Bravo aux deux groupes : chacun a bien lu à sa façon. »\n« La prochaine fois, on échangera peut-être les rôles. »\n(je relève les carnets de rallye pour suivre les progrès des CE2.)"
+        }
+       ],
+       "differenciation": "CE1 : lecture guidée collective, étayage fort, textes à leur portée. CE2 : rallye lecture en autonomie, textes + questionnaires de difficulté progressive, autocorrection.",
+       "materiel": "CE1 : un texte de lecture collectif (coin lecture / manuel). CE2 : fiches de RALLYE LECTURE + fiches-réponses (correction) imprimées — voir les liens fournis (ex. rallye-lecture.fr pour la correction, ou rallyes PDF gratuits). Carnets de rallye."
+      }
+     ]
+    },
+    {
+     "id": "slot-20261214-9",
+     "disciplineId": "francais",
+     "start": "14:00",
+     "end": "14:25",
+     "activities": [
+      {
+       "niveaux": [
+        "classe"
+       ],
+       "progPeriode": "P2",
+       "progDomaine": "Orthographe",
+       "progSequence": "Dictées « maison »",
+       "progSeance": "Dictée flash — Noël",
+       "progRef": "",
+       "organisation": [
+        "collectif",
+        "individuel"
+       ],
+       "roleEnseignant": [
+        "étayage",
+        "correction"
+       ],
+       "video": "",
+       "depassement": "",
+       "correction": "Texte de dictée (côté maître) sur le support ; chaque mot appris bien orthographié est valorisé.",
+       "obstacles": "Erreurs fréquentes : « eau » de cadeau, lettres muettes, accents, oubli des majuscules. Remédiation : épeler, s'appuyer sur des mots-référents, segmenter la dictée, relecture ciblée des accords.",
+       "bilan": "",
+       "aReprendre": "",
+       "devoirs": "",
+       "notesProchaine": "",
+       "updatedAt": 1796899525010,
+       "id": "l14dic",
+       "disciplineId": "francais",
+       "title": "Français (orthographe) — Dictée flash de Noël",
+       "objectif": "Mémoriser l'orthographe de mots du thème de Noël (mots flashés), puis écrire une courte dictée différenciée CE1 / CE2.",
+       "competence": "Mémoriser l'orthographe de mots fréquents ; écrire sous la dictée en respectant les accords simples.",
+       "competenceRef": "Programme de français du cycle 2 — BO n° 41 du 31 octobre 2024, domaine « orthographe ».",
+       "deroulement": [
+        {
+         "id": "l14d1",
+         "label": "Mots flash — 8 min",
+         "note": "« On sort l'ardoise. Je vais vous montrer des mots de Noël, vous les mémorisez. »\n« Je lis, je mémorise, je cache : regardez bien les lettres difficiles. »\n« Comment s'écrit « sapin » ? et « cadeau » ? attention au « eau ». »\n« Je flashe le mot, vous l'écrivez sur l'ardoise, puis on vérifie ensemble. »\n« On efface et on recommence avec le mot suivant. »\n(je projette les mots flash un à un ; je fais épeler les mots difficiles.)"
+        },
+        {
+         "id": "l14d2",
+         "label": "La dictée — 12 min",
+         "note": "« On range l'ardoise, on prend le cahier vert de dictée. »\n« Je dicte lentement, phrase par phrase ; j'écoute bien jusqu'au bout avant d'écrire. »\n« Je pense aux majuscules en début de phrase et au point à la fin. »\n« CE2, vous aurez deux phrases de plus. »\n« Je relis ma phrase : est-ce que j'ai bien mis les accords ? »\n(texte côté maître ; je dicte en segmentant, je relis chaque phrase une fois.)"
+        },
+        {
+         "id": "l14d3",
+         "label": "On corrige — 5 min",
+         "note": "« On relit ensemble : comment s'écrit « étoile » ? »\n« On souligne les mots qu'on a appris et bien écrits. »\n« On corrige au vert, proprement, sans se cacher. »\n« Bravo, vous avez retenu les mots de Noël ! »\n« Les mots de la prochaine dictée sont pour la semaine prochaine. »\n(autocorrection supervisée ; je note les réussites pour le suivi.)"
+        }
+       ],
+       "differenciation": "CE1 : mots de base (Noël, sapin, cadeau, étoile, Père Noël…) + texte court. CE2 : mêmes mots + « décorer, cheminée, offrir » et 2 phrases supplémentaires. Élève fragile : moins de mots, support visuel.",
+       "materiel": "Support « Mots flash — dictée de Noël » à projeter (texte de dictée côté maître). Ardoise ; cahier vert de dictée."
+      }
+     ]
+    },
+    {
+     "id": "slot-20261214-10",
+     "disciplineId": "eps",
+     "start": "14:25",
+     "end": "15:10",
+     "activities": [
+      {
+       "niveaux": [
+        "classe"
+       ],
+       "progPeriode": "P2",
+       "progDomaine": "Coopérer et s'opposer",
+       "progSequence": "Jeux collectifs",
+       "progSeance": "2 ateliers + variables",
+       "progRef": "",
+       "organisation": [
+        "collectif"
+       ],
+       "roleEnseignant": [
+        "meneur de jeu",
+        "sécurité"
+       ],
+       "video": "",
+       "depassement": "",
+       "correction": "",
+       "obstacles": "Erreurs fréquentes : tirer sans passer, se bousculer, garder le ballon trop longtemps. Remédiation : rappeler la règle des passes, re-matérialiser les zones, limiter le temps ballon en main, arrêter 10 s pour recadrer.",
+       "bilan": "",
+       "aReprendre": "",
+       "devoirs": "",
+       "notesProchaine": "",
+       "updatedAt": 1796899525010,
+       "id": "l14eps",
+       "disciplineId": "eps",
+       "title": "EPS — Jeux collectifs : 2 ateliers (avec variables)",
+       "objectif": "Coopérer et s'opposer dans deux jeux collectifs (ballon prisonnier / passe à 10), en introduisant des variables (passes avant de tirer, terrain, nombre de ballons).",
+       "competence": "Coopérer et s'opposer ; adapter ses déplacements ; respecter les règles et la sécurité.",
+       "competenceRef": "Programme d'EPS du cycle 2 (2018/2020) — champ « coopérer et s'opposer ».",
+       "deroulement": [
+        {
+         "id": "l14e1",
+         "label": "Échauffement — 8 min",
+         "note": "« On court doucement autour du terrain, puis on fait des passes à deux. »\n« On réveille le corps : montées de genoux, petites accélérations. »\n« On rappelle les règles de sécurité : on ne pousse pas, on ne tire pas au visage. »\n« On met les dossards : deux équipes par atelier. »\n« Au sifflet, on s'arrête net : on teste le signal d'arrêt. »\n(je délimite les deux terrains aux plots.)"
+        },
+        {
+         "id": "l14e2",
+         "label": "Les deux ateliers + variables — 25 min",
+         "note": "« Atelier 1 : ballon prisonnier. Variable du jour : on doit faire au moins 2 PASSES avant de tirer. »\n« On touche seulement en dessous de la ceinture ; un prisonnier est délivré s'il attrape une passe. »\n« Atelier 2 : passe à 10. On marque après 10 passes réussies, sans courir avec le ballon. »\n« On garde le ballon 3 secondes maximum. »\n« Au signal, les équipes TOURNENT d'atelier. »\n(j'arbitre un terrain, un élève responsable compte les points de l'autre ; j'ajuste les variables selon le niveau.)"
+        },
+        {
+         "id": "l14e3",
+         "label": "Retour au calme — 7 min",
+         "note": "« Dernière manche, puis on s'arrête. »\n« On marche doucement, on respire pour faire redescendre le cœur. »\n« Qu'est-ce qui a changé avec les 2 passes obligatoires ? » (on coopère plus)\n« On range les plots, les ballons et les dossards. »\n« On va boire et se laver les mains avant de rentrer. »\n(retour au calme obligatoire ; bilan oral sur l'effet des variables.)"
+        }
+       ],
+       "differenciation": "Variables pour ajuster : nombre de passes avant de tirer (1→3), taille du terrain, nombre de ballons, ajout d'un défenseur. Élève fatigué/à besoins : rôle d'arbitre ou de compteur de points, on n'enlève jamais l'élève du jeu.",
+       "materiel": "Ballons en mousse, dossards 2 couleurs, plots pour délimiter les 2 terrains. Fiche EPS (schéma de terrain + sécurité + variables) à imprimer."
+      }
+     ]
+    },
+    {
+     "id": "slot-20261214-11",
+     "disciplineId": "recreation",
+     "start": "15:10",
+     "end": "15:40",
+     "activities": [
+      {
+       "niveaux": [
+        "classe"
+       ],
+       "progPeriode": "P2",
+       "progDomaine": "",
+       "progSequence": "",
+       "progSeance": "",
+       "progRef": "",
+       "organisation": [],
+       "roleEnseignant": [],
+       "video": "",
+       "depassement": "",
+       "correction": "",
+       "obstacles": "",
+       "bilan": "",
+       "aReprendre": "",
+       "devoirs": "",
+       "notesProchaine": "",
+       "updatedAt": 1796899525010,
+       "id": "l14rec2",
+       "disciplineId": "recreation",
+       "title": "Récréation",
+       "deroulement": []
+      }
+     ]
+    },
+    {
+     "id": "slot-20261214-12",
+     "disciplineId": "autre",
+     "start": "15:40",
+     "end": "15:50",
+     "activities": [
+      {
+       "niveaux": [
+        "classe"
+       ],
+       "progPeriode": "P2",
+       "progDomaine": "Vie de classe",
+       "progSequence": "Rituels",
+       "progSeance": "",
+       "progRef": "",
+       "organisation": [
+        "individuel"
+       ],
+       "roleEnseignant": [
+        "étayage"
+       ],
+       "video": "",
+       "depassement": "",
+       "correction": "",
+       "obstacles": "Erreurs fréquentes : découragement, comparaison entre élèves. Remédiation : cadre bienveillant, centrer sur « ce que j'ai appris / ce que je retravaille », confidentialité.",
+       "bilan": "",
+       "aReprendre": "",
+       "devoirs": "",
+       "notesProchaine": "",
+       "updatedAt": 1796899525010,
+       "id": "l14eval",
+       "disciplineId": "autre",
+       "title": "Je range mes évaluations (retour et collage)",
+       "objectif": "Rendre les évaluations corrigées, les commenter rapidement et les coller dans le cahier d'évaluation, pour garder une trace et savoir ce qu'on révise.",
+       "competence": "Prendre en compte une correction ; organiser ses traces.",
+       "competenceRef": "Transversal — autonomie et rapport à l'évaluation.",
+       "deroulement": [
+        {
+         "id": "l14ev1",
+         "label": "Je reçois et je regarde — 5 min",
+         "note": "« Je vous rends vos évaluations ; on les regarde calmement, sans comparer avec le voisin. »\n« On regarde ce qui est réussi — bravo ! — et ce qu'il faudra retravailler. »\n« Une évaluation, ça sert à savoir ce qu'on sait faire et ce qu'on apprend encore. »\n« Si tu as une question sur ta correction, lève le doigt, je passe te voir. »\n« On ne déchire pas, on ne froisse pas : on en prend soin. »\n(je commente individuellement et discrètement pour les élèves fragiles.)"
+        },
+        {
+         "id": "l14ev2",
+         "label": "Je colle dans le cahier d'évaluation — 5 min",
+         "note": "« On colle l'évaluation dans le cahier d'évaluation, bien droit. »\n« On met un peu de colle aux quatre coins, on lisse la feuille. »\n« On range le cahier dans le cartable pour le montrer à la maison. »\n« Ce qui était fragile, on le retravaillera cette semaine. »\n« Merci, on passe à la suite. »\n(je vérifie que chacun a bien rangé sa trace ; les résultats restent confidentiels.)"
+        }
+       ],
+       "differenciation": "Accompagnement renforcé et bienveillant pour les élèves en difficulté (commentaire oral positif, objectif simple de progrès). Valoriser le progrès plutôt que la note.",
+       "materiel": "Les évaluations corrigées (cahier violet pour le français, cahier orange pour les maths selon le rangement). Cahier d'évaluation, colle."
+      }
+     ]
+    },
+    {
+     "id": "slot-20261214-13",
+     "disciplineId": "qlm",
+     "start": "15:50",
+     "end": "16:15",
+     "activities": [
+      {
+       "niveaux": [
+        "classe"
+       ],
+       "progPeriode": "P2",
+       "progDomaine": "Histoire / Écriture",
+       "progSequence": "L'Égypte ancienne",
+       "progSeance": "Tâche finale — production d'écrit",
+       "progRef": "",
+       "organisation": [
+        "collectif",
+        "individuel"
+       ],
+       "roleEnseignant": [
+        "étayage"
+       ],
+       "video": "",
+       "depassement": "",
+       "correction": "Production attendue : 4-5 phrases à la 1re personne, avec des éléments de la leçon (Égypte, Nil, palais…) et des adjectifs.",
+       "obstacles": "Erreurs fréquentes : oublier le « je », faire une liste sans phrases, ne pas réinvestir la leçon. Remédiation : rappeler qu'on parle en tant que Cléopâtre, structurer avec les amorces, s'appuyer sur la banque de mots.",
+       "bilan": "",
+       "aReprendre": "",
+       "devoirs": "",
+       "notesProchaine": "",
+       "updatedAt": 1796899525010,
+       "id": "l14hist",
+       "disciplineId": "qlm",
+       "title": "Histoire — Expression écrite : « Je m'appelle Cléopâtre »",
+       "objectif": "Réinvestir la leçon sur l'Égypte et Cléopâtre dans une courte production d'écrit à la première personne (« je »), en utilisant des adjectifs.",
+       "competence": "Écrire un court texte en réinvestissant des connaissances (histoire) et des adjectifs ; écrire à la 1re personne.",
+       "competenceRef": "Questionner le monde — le temps (Antiquité, l'Égypte) ; français — écriture (production d'écrit, réinvestissement).",
+       "deroulement": [
+        {
+         "id": "l14h1",
+         "label": "Je me souviens de Cléopâtre — 5 min",
+         "note": "« Qui était Cléopâtre ? » (la dernière reine d'Égypte)\n« Où vivait-elle ? » (en Égypte, au bord du Nil, dans un palais)\n« Qu'avons-nous appris sur l'Égypte ? » (le Nil, les pyramides, les pharaons, les hiéroglyphes)\n« Aujourd'hui, vous allez devenir Cléopâtre et vous présenter en disant « je ». »\n« On va utiliser des adjectifs pour se décrire : puissante, intelligente, célèbre… »\n(je projette la consigne et la banque de mots.)"
+        },
+        {
+         "id": "l14h2",
+         "label": "J'écris mon texte — 20 min",
+         "note": "« Je commence : « Je m'appelle Cléopâtre. Je suis la reine d'Égypte… » »\n« Je complète les phrases commencées sur ma fiche, avec mes idées. »\n« J'utilise la banque de mots et des adjectifs pour me décrire. »\n« Je pense à la majuscule et au point à chaque phrase. »\n« CE2 : vous ajoutez deux phrases à vous pour raconter votre vie de reine. »\n(je circule, j'aide à formuler, je relance avec « ajoute un adjectif », « raconte ce que tu aimes ».)"
+        },
+        {
+         "id": "l14h3",
+         "label": "On partage — 5 min",
+         "note": "« Deux ou trois « Cléopâtre » viennent lire leur présentation. »\n« On écoute : quels adjectifs ont bien décrit la reine ? »\n« Est-ce qu'on a bien parlé de l'Égypte (le Nil, les pyramides) ? »\n« Bravo, vous avez réutilisé la leçon à l'écrit. »\n« On range la fiche dans le cahier d'histoire. »\n(je valorise le réinvestissement des connaissances et la richesse des adjectifs.)"
+        }
+       ],
+       "differenciation": "CE1 : compléter les phrases commencées (amorces), 3-4 phrases. CE2 : ajouter 2 phrases personnelles, varier les adjectifs. Élève à besoins : amorces lues une à une, dictée à l'adulte si besoin.",
+       "materiel": "Consigne à projeter + fiche élève « Je m'appelle Cléopâtre » (amorces + banque de mots + lignes + dessin). Cahier d'histoire."
+      }
+     ]
+    },
+    {
+     "id": "slot-20261214-14",
+     "disciplineId": "qlm",
+     "start": "16:15",
+     "end": "16:30",
+     "activities": [
+      {
+       "niveaux": [
+        "classe"
+       ],
+       "progPeriode": "P2",
+       "progDomaine": "Géographie / Autour du monde",
+       "progSequence": "Le pays du jour",
+       "progSeance": "",
+       "progRef": "",
+       "organisation": [
+        "collectif"
+       ],
+       "roleEnseignant": [
+        "étayage"
+       ],
+       "video": "",
+       "depassement": "",
+       "correction": "",
+       "obstacles": "Erreurs fréquentes : confondre « pays » et « ville ». Remédiation : rappeler Helsinki = la ville capitale, la Finlande = le pays ; situer sur un planisphère si disponible.",
+       "bilan": "",
+       "aReprendre": "",
+       "devoirs": "",
+       "notesProchaine": "",
+       "updatedAt": 1796899525010,
+       "id": "l14pays",
+       "disciplineId": "qlm",
+       "title": "Le pays du jour — La Finlande (Laponie, Père Noël)",
+       "objectif": "Découvrir un pays (la Finlande) dans le fil « Autour du monde » : le situer (nord de l'Europe), repérer quelques caractéristiques (froid, neige, Laponie, Père Noël).",
+       "competence": "Se repérer dans l'espace (du proche au lointain) ; situer un pays par rapport à la France (nord/sud).",
+       "competenceRef": "Questionner le monde — l'espace (se repérer, du proche au lointain). Fil transversal « Autour du monde ».",
+       "deroulement": [
+        {
+         "id": "l14p1",
+         "label": "Je découvre le pays — 10 min",
+         "note": "« Pour finir la journée, voici le pays du jour : la Finlande. »\n« Regardez ces photos : qu'est-ce que vous voyez ? » (de la neige, des forêts, un renne)\n« La Finlande est un pays du NORD de l'Europe, bien au-dessus de la France. »\n« Il y fait très froid, il y a beaucoup de neige ; sa capitale est Helsinki. »\n« Dans le nord, en Laponie, on dit que le Père Noël habite, avec ses rennes ! »\n« Question : la Finlande est-elle plus au nord ou plus au sud que la France ? » (plus au nord)\n(je projette les vraies photos ; court échange oral, pas de trace écrite.)"
+        }
+       ],
+       "differenciation": "Oral accessible à tous ; on s'appuie sur les images. On peut relier au repère nord/sud déjà vu en géographie.",
+       "materiel": "Support à projeter « Le pays du jour — La Finlande » (vraies photos)."
       }
      ]
     }
