@@ -12,23 +12,28 @@ const CURSIVE = "'Caveat','Comic Neue',cursive";
 
 function Bande({ lettre, calculs }: { lettre: string; calculs: string[] }) {
   return (
-    <div style={{ border: `2px solid ${MA}`, borderRadius: "3mm", padding: "3mm 4mm", background: "#fff" }}>
-      <div style={{ display: "flex", alignItems: "center", gap: "3mm", marginBottom: "2mm" }}>
-        <span style={{ background: MA, color: "#fff", fontWeight: 800, fontSize: "13px", borderRadius: "2mm", padding: "1mm 3mm" }}>Bande {lettre}</span>
-        <span style={{ fontSize: "11.5px", fontWeight: 700, color: "#334155" }}>⏱️ 1 min pour choisir <b>P</b> ou <b>M</b> · 5 min pour calculer · <b>P</b> = je pose (ardoise) · <b>M</b> = dans ma tête</span>
-        <span style={{ marginLeft: "auto", fontSize: "11px", fontWeight: 700, color: "#64748b" }}>Prénom : ............</span>
+    <div style={{ border: `2px solid ${MA}`, borderRadius: "3mm", padding: "3.5mm 4mm", background: "#fff" }}>
+      <div style={{ display: "flex", alignItems: "center", gap: "3mm", marginBottom: "2.5mm" }}>
+        <span style={{ background: MA, color: "#fff", fontWeight: 800, fontSize: "14px", borderRadius: "2mm", padding: "1.2mm 3.5mm" }}>Bande {lettre}</span>
+        <span style={{ fontSize: "12px", fontWeight: 700, color: "#334155" }}>⏱️ 1 min pour choisir <b>P</b> ou <b>M</b> · 5 min pour calculer</span>
+        <span style={{ marginLeft: "auto", fontSize: "11.5px", fontWeight: 700, color: "#64748b" }}>Prénom : ..............</span>
       </div>
-      <div style={{ display: "flex", gap: "2mm" }}>
+      <div style={{ display: "flex", gap: "2.5mm", alignItems: "stretch" }}>
         {calculs.map((c, i) => (
-          <div key={i} style={{ flex: 1, border: "1.3px solid #94a3b8", borderRadius: "2mm", textAlign: "center", padding: "1mm" }}>
-            <div style={{ fontFamily: CURSIVE, fontSize: "21px", fontWeight: 700 }}>{c}</div>
-            <div style={{ fontSize: "10px", fontWeight: 800, color: "#475569", margin: "0.5mm 0" }}>
-              P <span style={{ display: "inline-block", width: "3.5mm", height: "3.5mm", border: "1.3px solid #475569", borderRadius: "0.8mm", verticalAlign: "middle" }} />
-              &nbsp; M <span style={{ display: "inline-block", width: "3.5mm", height: "3.5mm", border: `1.3px solid ${MA}`, borderRadius: "0.8mm", verticalAlign: "middle" }} />
+          <div key={i} style={{ flex: 1, border: "1.4px solid #94a3b8", borderRadius: "2mm", textAlign: "center", padding: "2mm 1mm" }}>
+            <div style={{ fontFamily: CURSIVE, fontSize: "26px", fontWeight: 700 }}>{c}</div>
+            <div style={{ fontSize: "12px", fontWeight: 800, color: "#475569", margin: "1.5mm 0" }}>
+              P <span style={{ display: "inline-block", width: "4.5mm", height: "4.5mm", border: "1.4px solid #475569", borderRadius: "1mm", verticalAlign: "middle" }} />
+              &nbsp; M <span style={{ display: "inline-block", width: "4.5mm", height: "4.5mm", border: `1.4px solid ${MA}`, borderRadius: "1mm", verticalAlign: "middle" }} />
             </div>
-            <div style={{ borderTop: "1px dashed #cbd5e1", paddingTop: "1mm", fontSize: "11px", color: "#94a3b8" }}>= ........</div>
+            <div style={{ borderTop: "1px dashed #cbd5e1", paddingTop: "2mm", fontSize: "13px", color: "#94a3b8" }}>= ..........</div>
           </div>
         ))}
+        {/* case SCORE, plus grande */}
+        <div style={{ flex: "0 0 24mm", border: `2px solid ${MA}`, background: "#ecfeff", borderRadius: "2mm", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", padding: "1mm" }}>
+          <div style={{ fontSize: "12px", fontWeight: 800, color: MA }}>SCORE</div>
+          <div style={{ fontSize: "20px", fontWeight: 900, color: "#0f172a" }}>…… / 6</div>
+        </div>
       </div>
     </div>
   );
@@ -41,9 +46,9 @@ function Scissors() {
 function Page({ niveau, bandes }: { niveau: "CE1" | "CE2"; bandes: { lettre: string; calculs: string[] }[] }) {
   return (
     <div className="fiche-a4" style={{ background: "#fff", color: "#141414", boxSizing: "border-box", padding: "9mm 7mm", fontFamily: FONT }}>
-      <div style={{ textAlign: "center", marginBottom: "4mm" }}>
-        <span style={{ fontSize: "20px", fontWeight: 900, color: MA }}>Calcul mental — bandes {niveau}</span>
-        <div style={{ fontSize: "11px", color: "#64748b" }}>Je découpe les 3 bandes. Pour chaque calcul, je coche P (posé) ou M (mental), puis j'écris le résultat.</div>
+      <div style={{ textAlign: "center", marginBottom: "5mm" }}>
+        <span style={{ fontSize: "24px", fontWeight: 900, color: MA }}>Calcul mental</span>
+        <span style={{ fontSize: "13px", fontWeight: 700, color: "#94a3b8", marginLeft: "3mm" }}>· {niveau}</span>
       </div>
       {bandes.map((b, i) => (
         <div key={b.lettre}>

@@ -19,7 +19,11 @@ const TEXTE =
   "Ils lui donnent une carotte pour le nez, deux cailloux noirs pour les yeux et un vieux chapeau troué. " +
   "Un peu plus loin, deux amis se lancent des boules de neige en riant et en glissant sur le sol gelé. " +
   "Les oiseaux, eux, se cachent dans les arbres et cherchent quelques graines pour ne pas avoir faim. " +
-  "Quand le soleil se couche, tout le monde rentre à la maison, les joues toutes rouges, boire une boisson bien chaude.";
+  "Sur l'étang, la glace est si solide qu'on pourrait presque marcher dessus sans tomber dans l'eau froide. " +
+  "Les plus grands fabriquent une longue piste et se laissent glisser très vite, les uns derrière les autres. " +
+  "Une petite fille dessine un bonhomme dans la neige avec son doigt, puis elle souffle un nuage de buée dans l'air. " +
+  "On entend des rires partout dans le quartier, et les traces de pas se croisent dans toutes les directions. " +
+  "Quand le soleil se couche derrière les toits blancs, tout le monde rentre à la maison, les joues toutes rouges, boire une boisson bien chaude et se réchauffer les mains près du feu.";
 
 export function CopieRituelDiapo() {
   return (

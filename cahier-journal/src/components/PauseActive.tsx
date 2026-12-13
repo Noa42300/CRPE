@@ -48,6 +48,21 @@ function star5(cx: number, cy: number, R: number): string {
     return `${i === 0 ? "M" : "L"} ${(cx + R * Math.cos(a)).toFixed(1)} ${(cy + R * Math.sin(a)).toFixed(1)}`;
   }).join(" ");
 }
+/** Rosace / fleur (courbe de rose r = R·cos(kθ)). */
+function flower(cx: number, cy: number, petals: number, R: number): string {
+  const pts: string[] = [];
+  const steps = 480;
+  for (let i = 0; i <= steps; i++) {
+    const a = (i / steps) * 2 * Math.PI;
+    const r = R * Math.cos(petals * a);
+    pts.push(`${i === 0 ? "M" : "L"} ${(cx + r * Math.cos(a)).toFixed(1)} ${(cy + r * Math.sin(a)).toFixed(1)}`);
+  }
+  return pts.join(" ");
+}
+/** Cercle complet (deux demi-arcs). */
+function circle(cx: number, cy: number, r: number): string {
+  return `M ${cx - r} ${cy} A ${r} ${r} 0 1 1 ${cx + r} ${cy} A ${r} ${r} 0 1 1 ${cx - r} ${cy} Z`;
+}
 
 interface Figure {
   id: string; label: string; emoji: string; color: string; d: string;
@@ -64,6 +79,25 @@ const FIGURES: Figure[] = [
   { id: "etoile", label: "L'étoile", emoji: "⭐", color: "#d97706", d: star5(CX, CY, 230) },
   { id: "montagne", label: "La montagne", emoji: "⛰️", color: "#16a34a",
     d: "M 110 420 L 240 170 L 370 420 L 500 170 L 630 420 L 760 170 L 890 420" },
+  { id: "coeur", label: "Le cœur", emoji: "❤️", color: "#e11d48",
+    d: "M 500 180 C 455 110, 340 115, 330 210 C 322 290, 430 360, 500 430 C 570 360, 678 290, 670 210 C 660 115, 545 110, 500 180 Z" },
+  { id: "nuage", label: "Le nuage", emoji: "☁️", color: "#0284c7",
+    d: "M 180 360 Q 230 250 330 310 Q 380 210 480 290 Q 560 205 650 290 Q 760 250 800 360" },
+  { id: "eclair", label: "L'éclair", emoji: "⚡", color: "#f59e0b",
+    d: "M 160 150 L 330 390 L 500 150 L 670 390 L 840 150" },
+  { id: "escalier", label: "L'escalier", emoji: "🪜", color: "#7c3aed",
+    d: "M 160 450 L 160 370 L 320 370 L 320 290 L 480 290 L 480 210 L 640 210 L 640 130 L 820 130" },
+  { id: "fleur", label: "La fleur", emoji: "🌸", color: "#db2777", d: flower(CX, CY, 4, 230) },
+  { id: "cercle", label: "Le rond", emoji: "⚪", color: "#0d9488", d: circle(CX, CY, 195) },
+  { id: "triangle", label: "Le triangle", emoji: "🔺", color: "#16a34a",
+    d: "M 500 110 L 760 450 L 240 450 Z" },
+  { id: "creneaux", label: "Les créneaux", emoji: "🏰", color: "#2563eb",
+    d: "M 150 380 L 150 200 L 310 200 L 310 380 L 470 380 L 470 200 L 630 200 L 630 380 L 790 380 L 790 200 L 850 200" },
+  { id: "dents", label: "Les dents de scie", emoji: "🦈", color: "#9333ea",
+    d: "M 150 410 L 270 180 L 270 410 L 390 180 L 390 410 L 510 180 L 510 410 L 630 180 L 630 410 L 750 180 L 750 410" },
+  { id: "ressort", label: "Le ressort", emoji: "🌀", color: "#ea580c", d: loops(160, 860, 290, 8, 70) },
+  { id: "huit", label: "Le huit", emoji: "🎱", color: "#4f46e5",
+    d: "M 500 290 C 360 200, 360 70, 500 70 C 640 70, 640 200, 500 290 C 360 380, 360 500, 500 500 C 640 500, 640 380, 500 290 Z" },
   // Carré de la respiration : tracé dans le SENS DES AIGUILLES D'UNE MONTRE
   // (haut = inspire → droite = garde → bas = souffle → gauche = garde).
   { id: "respiration", label: "Carré de la respiration", emoji: "🫧", color: "#0d9488",
@@ -126,7 +160,14 @@ export function PauseActive() {
       cur += (now - prev) / duration; prev = now;
       if (cur >= 1) {
         // figure terminée → on enchaîne la suivante
-        setFigIndex((i) => (i + 1) % FIGURES.length);
+        // Pendant la session, la figure suivante est tirée AU HASARD (jamais la
+        // même deux fois de suite) → les élèves ne peuvent pas anticiper.
+        setFigIndex((i) => {
+          if (FIGURES.length < 2) return i;
+          let n = i;
+          while (n === i) n = Math.floor(Math.random() * FIGURES.length);
+          return n;
+        });
         return; // l'effet se relance sur la nouvelle figure (figIndex change)
       }
       const pt = p.getPointAtLength(cur * L);

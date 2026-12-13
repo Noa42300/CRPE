@@ -14152,7 +14152,7 @@
   },
   {
    "date": "2026-12-14",
-   "updatedAt": 1796910901632,
+   "updatedAt": 1797159978355,
    "info": {
     "rappels": [
      {
@@ -14931,22 +14931,22 @@
        "aReprendre": "",
        "devoirs": "",
        "notesProchaine": "",
-       "updatedAt": 1796910901632,
+       "updatedAt": 1797159978355,
        "id": "l14pays",
        "disciplineId": "qlm",
-       "title": "Le pays du jour — La Tunisie & le Burkina Faso",
-       "objectif": "Découvrir deux pays dans le fil « Autour du monde » : la Tunisie (Afrique du Nord) et le Burkina Faso (Afrique de l'Ouest) ; les situer par rapport à la France (sud), repérer quelques caractéristiques.",
+       "title": "Le pays du jour — Autour du monde (projet)",
+       "objectif": "Découvrir le pays de la semaine dans le projet « Autour du monde » (continent Afrique) : à projeter depuis l'onglet Projets (carte d'identité, culture, monument, vidéo, dictée).",
        "competence": "Se repérer dans l'espace (du proche au lointain) ; situer un pays par rapport à la France (nord/sud).",
        "competenceRef": "Questionner le monde — l'espace (se repérer, du proche au lointain). Fil transversal « Autour du monde ».",
        "deroulement": [
         {
          "id": "l14p1",
-         "label": "Je découvre les pays — 10 min",
-         "note": "« Pour finir la journée, voici deux pays : la Tunisie et le Burkina Faso. »\n« Regardez ces photos : qu'est-ce que vous voyez ? » (la mer, le désert, la savane)\n« La Tunisie est en Afrique du Nord, de l'autre côté de la mer Méditerranée, au sud de la France. »\n« Le Burkina Faso est en Afrique de l'Ouest, bien plus au sud : il y fait très chaud. »\n« Dans ces deux pays, on parle aussi le français. »\n« Question : ces pays sont-ils au nord ou au sud de la France ? » (au sud)\n(je projette les vraies photos des deux pays ; court échange oral, pas de trace écrite.)"
+         "label": "Je découvre le pays du jour — 10 min",
+         "note": "« Pour finir la journée, on continue notre tour du monde : le pays du jour ! »\n« On ouvre le projet « Autour du monde », on est sur le continent de l'Afrique. »\n« On regarde les photos, la carte d'identité du pays et son monument. »\n« On situe le pays : est-il au nord ou au sud de la France ? »\n« On lit la petite dictée du pays, et on regarde la vidéo si on a le temps. »\n(je projette depuis l'onglet Projets ; échange oral, pas de trace écrite.)"
         }
        ],
        "differenciation": "Oral accessible à tous ; on s'appuie sur les images. On peut relier au repère nord/sud déjà vu en géographie.",
-       "materiel": "Support à projeter « Le pays du jour — la Tunisie & le Burkina Faso » (vraies photos)."
+       "materiel": "Onglet Projets → « Autour du monde » → Afrique (après Madagascar : la Tunisie, le Burkina Faso). Carte d'identité + dictée + vidéo intégrées au projet."
       }
      ]
     }

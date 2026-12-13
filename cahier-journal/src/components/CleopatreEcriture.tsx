@@ -16,18 +16,17 @@ const BANQUE = ["la reine", "l'Égypte", "le Nil", "un palais", "une pyramide", 
 
 export function CleopatreEcritureConsigne() {
   return (
-    <div className="w-[92vw] max-w-[880px] rounded-2xl bg-white p-6 shadow-2xl sm:p-8" style={{ fontFamily: FONT, color: "#1f2937" }}>
-      <div className="flex items-center gap-3">
-        <span className="rounded-xl px-3 py-1 text-sm font-extrabold uppercase tracking-wide text-white" style={{ background: HIST }}>Histoire · Écriture</span>
-        <h2 className="text-2xl font-extrabold sm:text-3xl" style={{ color: HIST }}>« Je m'appelle Cléopâtre »</h2>
+    <div className="w-[92vw] max-w-[860px] overflow-hidden rounded-2xl bg-white shadow-2xl" style={{ fontFamily: FONT, color: "#1f2937" }}>
+      <div className="flex items-center gap-3 px-4 py-2" style={{ background: HIST }}>
+        <span className="text-sm font-extrabold uppercase tracking-wide text-white">👑 Histoire · Expression écrite</span>
       </div>
-      <p className="mt-4 text-lg">👑 Je me mets dans la peau de <b>Cléopâtre</b>. J'écris à la <b>première personne</b> (« je ») pour me présenter et raconter des choses sur moi et sur l'Égypte.</p>
-      <div className="mt-4 rounded-xl border-2 p-4" style={{ borderColor: "#f6d9b0", background: "#fff7ed" }}>
-        <p className="font-extrabold" style={{ color: HIST }}>Pour m'aider, je commence par :</p>
-        <p className="mt-1 text-[17px] italic" style={{ fontFamily: CURSIVE, fontSize: "20px" }}>« Je m'appelle Cléopâtre. Je suis la reine d'Égypte. J'habite dans un grand palais, au bord du Nil… »</p>
-      </div>
-      <div className="mt-3 rounded-xl p-3 text-[15px]" style={{ background: "#f1f5f9", color: "#334155" }}>
-        <b style={{ color: "#0f172a" }}>Banque de mots :</b> {BANQUE.join(" · ")}
+      <div className="grid place-items-center p-6 text-center sm:p-9">
+        <div className="flex justify-center">
+          <WikiImage title="Cléopâtre VII" alt="portrait de Cléopâtre, reine d'Égypte" accent={HIST} height="clamp(170px, 34vh, 300px)" />
+        </div>
+        <h1 className="mt-5 text-3xl font-extrabold sm:text-4xl" style={{ color: HIST, fontFamily: CURSIVE }}>Je m'appelle Cléopâtre.</h1>
+        <p className="mt-3 text-2xl font-semibold text-stone-700 sm:text-3xl">Et je vais vous raconter une journée<br />en tant que <b style={{ color: HIST }}>reine d'Égypte</b>…</p>
+        <p className="mt-5 text-base text-stone-500">✍️ À toi d'écrire la suite à la première personne (« je »), avec des adjectifs.</p>
       </div>
     </div>
   );
@@ -57,11 +56,11 @@ export function FicheCleopatreEcriture() {
         </div>
 
         {/* amorce + lignes libres */}
-        <div style={{ fontFamily: CURSIVE, fontSize: "22px", marginBottom: "1mm" }}>Je m'appelle Cléopâtre, …</div>
+        <div style={{ fontFamily: CURSIVE, fontSize: "21px", marginBottom: "1mm" }}>Je m'appelle Cléopâtre, et je vais vous raconter une journée en tant que reine d'Égypte…</div>
         <LignesModele n={10} />
 
         <div style={{ fontSize: "11.5px", fontFamily: CONSIGNE_FONT, color: "#64748b", marginTop: "3mm" }}>
-          ✏️ <b>CE1</b> : j'écris 3 ou 4 phrases sur moi (qui je suis, où j'habite, ce que j'aime). &nbsp; <b>CE2</b> : j'en écris 5 ou 6 et je raconte ma vie de reine.
+          ✏️ <b>CE1</b> : j'écris 3 ou 4 phrases sur ma journée (ce que je fais, où je vais, ce que je vois). &nbsp; <b>CE2</b> : j'en écris 5 ou 6 et je raconte toute ma journée de reine.
         </div>
       </div>
     </div>
