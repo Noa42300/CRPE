@@ -52,7 +52,6 @@ import { CopieRituelDiapo, FicheCopieScore } from "./CopieRituel";
 import { JeuAdjectifsAnimaux } from "./JeuAdjectifsAnimaux";
 import { CalculBandeCE1, CalculBandeCE2 } from "./CalculBandes";
 import { CleopatreEcritureConsigne, FicheCleopatreEcriture } from "./CleopatreEcriture";
-import { PaysDuJour14 } from "./PaysDuJour";
 import { GeoOuSommesNousDiapo, GeoOuSommesNousLecon, GeoOuSommesNousExos, CarteFranceAImprimer } from "./GeoOuSommesNous";
 import { EmcMaireDiapo, EmcMaireLecon } from "./EmcMaire";
 import { EgypteNilDiapo, EgypteNilLecon, EgypteNilExos, EgyptePharaonDiapo, EgyptePharaonLecon, EgyptePharaonExos } from "./EgypteNil";
@@ -1508,9 +1507,7 @@ export function supportsForActivity(activityId: string): SupportFourni[] {
         { key: "cleo-ecrit-fiche", label: "« Je m'appelle Cléopâtre » — Fiche élève (amorces + lignes + dessin)", node: <FicheCleopatreEcriture /> },
       ];
     case "l14pays":
-      return [
-        { key: "pays-14", label: "Le pays du jour — La Tunisie & le Burkina Faso (à projeter)", node: <PaysDuJour14 /> },
-      ];
+      return []; // Le pays du jour se projette depuis l'onglet Projets (Autour du monde — Afrique).
     case "m08hist":
       return [
         { key: "cleo-diapo", label: "Cléopâtre — Diaporama (vraies images : buste, Jules César…)", node: <CleopatreDiapo /> },
