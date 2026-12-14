@@ -11,7 +11,6 @@ import { LireFriseDiapo, SolidesProprietesDiapo, LireFriseLecon, SolidesLecon } 
 import { SeRepererDiapo, SymetrieDiapo } from "./GeoDiapos";
 import { EpsTerrainSupport, type EpsFiche } from "./EpsTerrainSupport";
 import { ColoriageMagique } from "./ColoriageMagique";
-import { MesurerTempsDiapo, FriseUnitesTemps, MesurerTempsLecon } from "./MesurerTempsDiapo";
 import { PoesieCopie } from "./PoesieCopie";
 import { EpsSeanceFiche, EPS_COURIR_VITE_S3, EPS_COURIR_CARRES_L21, EPS_COURIR_CARRES_M22, EPS_COURIR_CARTONS_BINOME, EPS_COURIR_EVAL } from "./EpsSeanceFiche";
 import { PrehistoireDiapo, PrehistoireLecon, NeolithiqueDiapo, NeolithiqueLecon, MasseDiapo, MasseLecon, VolTempDiapo, VolTempLecon, ExperienceBouteilleMaison } from "./QlmS4Supports";
@@ -1117,7 +1116,6 @@ export function supportsForActivity(activityId: string): SupportFourni[] {
         { key: "eps-terrain-s2", label: "Courir longtemps (séance 2) — schéma du terrain & sécurité", node: EpsTerrainSupport() },
         { key: "eps-tours", label: "Fiche binôme — compter les tours (élève A puis B)", node: ficheNode(EPS_TOURS) },
       ];
-    case "l14eps":
     case "m15eps":
       return [
         { key: "eps-s3-seance", label: "Séance « courir vite » — la séance mise en page (à lire d'un coup d'œil)", node: <EpsSeanceFiche data={EPS_COURIR_VITE_S3} /> },
@@ -1321,12 +1319,6 @@ export function supportsForActivity(activityId: string): SupportFourni[] {
     case "l14poesie":
       return [
         { key: "poesie-ponctuation", label: "« La ponctuation » (Maurice Carême) — fiche copie & illustration (A4)", node: <PoesieCopie /> },
-      ];
-    case "l14hist":
-      return [
-        { key: "hist-mesurer-diapo", label: "Comment mesure-t-on le temps ? — Diaporama à projeter (photos réelles)", node: <MesurerTempsDiapo /> },
-        { key: "hist-mesurer-lecon", label: "Comment mesure-t-on le temps ? — Leçon à coller (frise + chiffres romains IV, XIX)", node: <MesurerTempsLecon /> },
-        { key: "hist-mesurer-frise", label: "La frise des unités de temps — 3 exemplaires à découper & coller (A4)", node: <FriseUnitesTemps print /> },
       ];
     case "l14auto":
       return [
