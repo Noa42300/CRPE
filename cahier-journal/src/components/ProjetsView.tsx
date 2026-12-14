@@ -11,7 +11,7 @@
 import { useMemo, useState } from "react";
 import { useStore } from "../lib/store";
 import { cap, formatLong, weeksOfPeriod } from "../lib/dates";
-import { AUTOUR_DU_MONDE, THEMES, paysForIndex, type Pays } from "../lib/projets";
+import { AUTOUR_DU_MONDE, THEMES, type Pays } from "../lib/projets";
 import { Diaporama } from "./Diaporama";
 import { CarteIdentiteOverlay } from "./CarteIdentiteA4";
 
@@ -31,11 +31,14 @@ export function ProjetsView() {
   const theme = THEMES[periodNum];
   const period = settings.periods.find((p) => p.number === periodNum);
 
+  // On affiche TOUS les pays de la période (un par escale). Chaque pays reçoit
+  // le lundi correspondant quand il existe ; les pays « en plus » (au-delà du
+  // nombre de lundis de la période) sont montrés comme des escales bonus.
   const lundis = useMemo(() => {
-    if (!period) return [];
-    return weeksOfPeriod(period.start, period.end).map((w, k) => ({
-      mondayISO: w.mondayISO,
-      pays: paysForIndex(cont, k),
+    const weeks = period ? weeksOfPeriod(period.start, period.end) : [];
+    return cont.pays.map((pays, k) => ({
+      mondayISO: weeks[k]?.mondayISO ?? null,
+      pays,
     }));
   }, [period, cont]);
 
@@ -95,7 +98,7 @@ export function ProjetsView() {
       ) : (
         <div className="space-y-3">
           {lundis.map(({ mondayISO, pays }, k) => (
-            <div key={mondayISO} className="card overflow-hidden">
+            <div key={pays.id} className="card overflow-hidden">
               <div className="flex flex-wrap items-center justify-between gap-3 p-4">
                 <div className="flex items-center gap-3">
                   <div className="grid h-14 w-14 shrink-0 place-items-center rounded-2xl text-3xl" style={{ background: theme.soft }}>
@@ -103,7 +106,9 @@ export function ProjetsView() {
                   </div>
                   <div>
                     <div className="text-[11px] font-bold uppercase tracking-wide text-stone-400">
-                      Lundi {k + 1} · <span className="capitalize">{cap(formatLong(mondayISO))}</span>
+                      {mondayISO
+                        ? <>Lundi {k + 1} · <span className="capitalize">{cap(formatLong(mondayISO))}</span></>
+                        : <>Escale {k + 1} · bonus</>}
                     </div>
                     <div className="font-ludique text-lg font-extrabold text-stone-800 dark:text-stone-100">{pays.nom}</div>
                     <div className="text-xs text-stone-500 dark:text-stone-400">{pays.capitale} · {pays.monument}</div>
