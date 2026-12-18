@@ -16,7 +16,7 @@ export interface Ressource {
   cadre?: string;
   description: string;
   matieres: string[]; // "français","maths","qlm","anglais","eps","emc","arts","poésie","transversal"
-  type: "séances" | "vidéos" | "fiches" | "officiel" | "outil";
+  type: "séances" | "vidéos" | "fiches" | "officiel" | "outil" | "jeu";
   /** "parents" → ressource à proposer AUX FAMILLES (sous-rubrique dédiée). */
   public?: "parents";
 }
@@ -91,6 +91,17 @@ export const RESSOURCES: Ressource[] = [
   { nom: "Maître Lucas", domaine: "maitrelucas.fr", cadre: "CP CE1 CE2", type: "vidéos",
     description: "Vidéos de leçons très claires + cartes mentales et fiches GRATUITES (grammaire, conjugaison, maths) pour le cycle 2. Bibliothèque vidéo complète.",
     matieres: ["français", "maths", "transversal"] },
+
+  /* --- Jeux de société de la classe (ateliers maths / autonomie) --- */
+  { nom: "Flip 7 (jeu de société)", cadre: "Flip 7 règle du jeu", type: "jeu",
+    description: "Jeu de cartes rapide « stop ou encore » : on additionne les cartes tirées sans repiocher deux fois le même nombre (sinon on perd tout). Super pour le calcul mental (additions) et la prise de décision. En atelier maths ou en autonomie.",
+    matieres: ["maths"] },
+  { nom: "Trix (jeu de société)", cadre: "jeu Trix triominos calcul règle", type: "jeu",
+    description: "Jeu de tuiles façon triominos, mais avec des calculs : on pose une tuile en faisant correspondre les résultats. Travaille le calcul (additions / multiplications) et la logique.",
+    matieres: ["maths"] },
+  { nom: "Shut the Box — « Fermez la boîte »", cadre: "Shut the Box règle du jeu calcul", type: "jeu",
+    description: "Jeu de dés classique : on rabat les clapets de 1 à 9 en décomposant la somme des dés. Idéal pour les additions, les compléments et les décompositions de nombres. Parfait en atelier calcul mental.",
+    matieres: ["maths"] },
 
   /* --- Sous-rubrique « Pour les parents » (travail à la maison) --- */
   { nom: "Cartable Fantastique", domaine: "cartablefantastique.fr", cadre: "", type: "outil", public: "parents",

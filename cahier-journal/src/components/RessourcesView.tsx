@@ -7,7 +7,7 @@ import { useMemo, useState } from "react";
 import { RESSOURCES, MATIERES_RESSOURCE, ressourceUrl } from "../lib/ressources";
 
 const TYPE_LABEL: Record<string, string> = {
-  séances: "Séances", vidéos: "Vidéos", fiches: "Fiches", officiel: "Officiel", outil: "Outil",
+  séances: "Séances", vidéos: "Vidéos", fiches: "Fiches", officiel: "Officiel", outil: "Outil", jeu: "Jeu",
 };
 
 export function RessourcesView() {
