@@ -28,6 +28,25 @@ if ("serviceWorker" in navigator) {
     reloading = true;
     window.location.reload();
   });
+
+  // VÉRIFICATION ACTIVE d'une nouvelle version.
+  // Problème observé : sur une appli installée (PWA), le navigateur ne vérifie
+  // pas toujours tout seul s'il existe un nouveau code → la séance (données) est
+  // à jour mais pas les « Documents à imprimer » (code). On force donc la
+  // vérification : à l'ouverture, à chaque RETOUR sur l'appli, et toutes les
+  // minutes. Dès qu'une nouvelle version est trouvée, elle s'active (autoUpdate)
+  // → controllerchange → rechargement automatique.
+  navigator.serviceWorker.ready
+    .then((reg) => {
+      const check = () => { reg.update().catch(() => {}); };
+      check();
+      window.setInterval(check, 60_000);
+      document.addEventListener("visibilitychange", () => {
+        if (document.visibilityState === "visible") check();
+      });
+      window.addEventListener("focus", check);
+    })
+    .catch(() => {});
 }
 
 createRoot(document.getElementById("root")!).render(
