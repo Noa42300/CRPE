@@ -16393,6 +16393,537 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2027-01-05",
+   "updatedAt": 1798537159069,
+   "info": {
+    "rappels": [],
+    "devoirs": "Pour lundi prochain : revoir la leçon des nombres pairs et impairs ; mots/leçon à apprendre ; terminer les fiches non finies."
+   },
+   "slots": [
+    {
+     "id": "slot-20270105-0",
+     "disciplineId": "autre",
+     "start": "08:30",
+     "end": "08:50",
+     "activities": [
+      {
+       "niveaux": [
+        "classe"
+       ],
+       "progPeriode": "P3",
+       "progDomaine": "Résolution de problèmes",
+       "progSequence": "Rituels",
+       "progSeance": "",
+       "progRef": "",
+       "organisation": [
+        "individuel"
+       ],
+       "roleEnseignant": [
+        "étayage"
+       ],
+       "video": "",
+       "depassement": "",
+       "correction": "",
+       "obstacles": "Erreurs fréquentes : calculer avant de lire la question. Remédiation : reformuler, souligner la question, schématiser.",
+       "bilan": "",
+       "aReprendre": "",
+       "devoirs": "",
+       "notesProchaine": "",
+       "updatedAt": 1798537159069,
+       "id": "rj05rit",
+       "disciplineId": "autre",
+       "title": "Rituel du matin — Le problème du jour",
+       "objectif": "Résoudre un petit problème recopié dans le cahier gris (compréhension, choix du calcul, phrase réponse).",
+       "competence": "Comprendre un énoncé et résoudre un problème simple.",
+       "competenceRef": "Programme de mathématiques du cycle 2 — BO n° 41 du 31 octobre 2024, domaine « résolution de problèmes ».",
+       "deroulement": [
+        {
+         "id": "rj05r1",
+         "label": "Je recopie et je cherche — 20 min",
+         "note": "« Problème du jour au tableau : je le recopie dans le cahier gris. »\n« Je relis, je souligne la question. »\n« Je choisis mon calcul, je le fais, je vérifie. »\n« J'écris une phrase réponse. »\n« On corrige ensemble à la fin. »\n(je projette le problème suivant de la série ; j'aide à la compréhension.)"
+        }
+       ],
+       "materiel": "Support « Le problème du jour » (choisir le problème du jour dans la série). Cahier gris.",
+       "differenciation": "CE1 : petits nombres. CE2 : énoncé à 2 étapes. Élève fragile : énoncé lu + schéma."
+      }
+     ]
+    },
+    {
+     "id": "slot-20270105-1",
+     "disciplineId": "francais",
+     "start": "08:50",
+     "end": "09:30",
+     "activities": [
+      {
+       "niveaux": [
+        "classe"
+       ],
+       "progPeriode": "P3",
+       "progDomaine": "Grammaire",
+       "progSequence": "L'adjectif",
+       "progSeance": "Évaluation",
+       "progRef": "",
+       "organisation": [
+        "individuel"
+       ],
+       "roleEnseignant": [
+        "surveillance",
+        "correction"
+       ],
+       "video": "",
+       "depassement": "",
+       "correction": "Corrigé selon les réponses attendues ; la grille LSU (4 niveaux) est remplie par le maître.",
+       "obstacles": "Erreurs fréquentes : oublier l'accord (féminin/pluriel), confondre adjectif et verbe. (Travaillé en amont ; ici on évalue.)",
+       "bilan": "",
+       "aReprendre": "",
+       "devoirs": "",
+       "notesProchaine": "",
+       "updatedAt": 1798537159069,
+       "id": "rj05fr",
+       "disciplineId": "francais",
+       "title": "Français — ÉVALUATION de l'adjectif",
+       "objectif": "Évaluer : reconnaître l'adjectif, l'accorder (genre, et nombre pour les CE2), enrichir un nom / une phrase avec des adjectifs.",
+       "competence": "Identifier l'adjectif et l'accorder avec le nom ; enrichir un groupe nominal.",
+       "competenceRef": "Programme de français du cycle 2 — BO n° 41 du 31 octobre 2024, domaine « grammaire et orthographe ».",
+       "deroulement": [
+        {
+         "id": "rj05f1",
+         "label": "Je présente l'évaluation — 5 min",
+         "note": "« Après les jeux d'hier, voici une petite évaluation sur l'adjectif. »\n« On travaille seul, dans le calme ; prenez votre temps. »\n« Je lis bien chaque consigne avant de répondre. »\n« L'adjectif, c'est le mot qui dit comment est le nom : je le cherche, puis je l'accorde. »\n« Si je ne suis pas sûr, je relis le groupe du nom en entier. »\n(je distribue l'évaluation du bon niveau ; je rappelle la consigne 1 au tableau.)"
+        },
+        {
+         "id": "rj05f2",
+         "label": "Je fais l'évaluation — 25 min",
+         "note": "« Exercice 1 : je souligne l'adjectif (ou les adjectifs). »\n« Exercice 2 : j'accorde l'adjectif — attention au féminin (et au pluriel pour les CE2). »\n« J'enrichis le nom / la phrase avec des adjectifs qui conviennent. »\n« Je relis mes réponses avant de rendre. »\n« Je m'applique, j'écris proprement. »\n(je circule en silence, je rassure ; pas d'aide sur la tâche évaluée.)"
+        },
+        {
+         "id": "rj05f3",
+         "label": "Je rends — 5 min",
+         "note": "« On pose le crayon, on retourne la feuille. »\n« Bravo, vous vous êtes bien entraînés hier avec les jeux de cartes. »\n« Je corrigerai et je remplirai la grille de compétences. »\n« Ceux qui ont fini avant prennent une fiche d'entraînement ou un livre. »\n« On passe à la suite. »\n(grille LSU 4 niveaux remplie à la correction.)"
+        }
+       ],
+       "materiel": "Évaluation « L'adjectif » CE1 / CE2 (+ grille LSU). Cahier violet (évaluations de français). Feuille d'entraînement / coin lecture pour les rapides.",
+       "differenciation": "CE1 : reconnaître + accord au féminin + enrichir un nom. CE2 : accord genre ET nombre, récrire au pluriel, enrichir une phrase. Éval libre possible au fond pour les plus stressés."
+      }
+     ]
+    },
+    {
+     "id": "slot-20270105-2",
+     "disciplineId": "maths",
+     "start": "09:30",
+     "end": "10:10",
+     "activities": [
+      {
+       "niveaux": [
+        "classe"
+       ],
+       "progPeriode": "P3",
+       "progDomaine": "Nombres et calculs",
+       "progSequence": "Pairs et impairs",
+       "progSeance": "Consolidation",
+       "progRef": "",
+       "organisation": [
+        "collectif",
+        "individuel"
+       ],
+       "roleEnseignant": [
+        "étayage",
+        "correction"
+       ],
+       "video": "",
+       "depassement": "",
+       "correction": "",
+       "obstacles": "Erreurs fréquentes : regarder le mauvais chiffre, oublier que 0 est pair. Remédiation : insister sur le dernier chiffre, revenir au partage 2 par 2.",
+       "bilan": "",
+       "aReprendre": "",
+       "devoirs": "",
+       "notesProchaine": "",
+       "updatedAt": 1798537159069,
+       "id": "rj05mu",
+       "disciplineId": "maths",
+       "title": "Maths — Pairs et impairs (consolidation + jeu)",
+       "objectif": "Consolider pairs/impairs : reconnaître vite (chiffre des unités), trier, jouer au furet pair/impair, s'entraîner.",
+       "competence": "Distinguer pair et impair et justifier ; appliquer sur des nombres plus grands.",
+       "competenceRef": "Programme de mathématiques du cycle 2 — BO n° 41 du 31 octobre 2024, domaine « nombres et calculs ».",
+       "deroulement": [
+        {
+         "id": "rj05m1",
+         "label": "On réactive + jeu du furet — 15 min",
+         "note": "« Qui me rappelle : comment on sait si un nombre est pair ? » (il se range 2 par 2 sans reste ; unités 0,2,4,6,8)\n« Jeu du furet : je dis un nombre, le suivant doit dire si c'est pair ou impair, puis en donner un autre. »\n« On accélère : pair, impair, pair… on ne se trompe pas ! »\n« Jeu de tri projeté : vert pair, rouge impair, on vérifie. »\n« On regarde toujours le dernier chiffre. »\n(rythme rapide, tout le monde participe ; je relance les hésitants.)"
+        },
+        {
+         "id": "rj05m2",
+         "label": "Je m'entraîne — 20 min",
+         "note": "« Chacun reprend sa fiche pairs/impairs et la termine. »\n« CE1 : je reconnais et je range 2 par 2. CE2 : jusqu'à 100 + le petit problème. »\n« Si j'ai fini, je m'entraîne avec un jeu de maths (Shut the box, dés) au coin maths. »\n« Je vérifie en relisant le chiffre des unités. »\n« On corrige ensemble les derniers items. »\n(je corrige au fil de l'eau, je repère qui confond encore.)"
+        }
+       ],
+       "materiel": "Diaporama pairs/impairs (jeu de tri). Fiches CE1/CE2 (consolidation). Jeux de maths au coin (Shut the box…) pour les rapides.",
+       "differenciation": "CE1 : jusqu'à 20-30, manipulation. CE2 : jusqu'à 100 + problème. Élève fragile : file numérique (pairs en vert), jetons."
+      }
+     ]
+    },
+    {
+     "id": "slot-20270105-3",
+     "disciplineId": "recreation",
+     "start": "10:10",
+     "end": "10:40",
+     "activities": [
+      {
+       "niveaux": [
+        "classe"
+       ],
+       "progPeriode": "P3",
+       "progDomaine": "",
+       "progSequence": "",
+       "progSeance": "",
+       "progRef": "",
+       "organisation": [],
+       "roleEnseignant": [],
+       "video": "",
+       "depassement": "",
+       "correction": "",
+       "obstacles": "",
+       "bilan": "",
+       "aReprendre": "",
+       "devoirs": "",
+       "notesProchaine": "",
+       "updatedAt": 1798537159069,
+       "id": "rj05rec",
+       "disciplineId": "recreation",
+       "title": "Récréation",
+       "deroulement": []
+      }
+     ]
+    },
+    {
+     "id": "slot-20270105-4",
+     "disciplineId": "francais",
+     "start": "10:40",
+     "end": "11:30",
+     "activities": [
+      {
+       "niveaux": [
+        "classe"
+       ],
+       "progPeriode": "P3",
+       "progDomaine": "Lecture",
+       "progSequence": "Rallye lecture",
+       "progSeance": "Compréhension (atelier)",
+       "progRef": "",
+       "organisation": [
+        "individuel",
+        "groupe"
+       ],
+       "roleEnseignant": [
+        "étayage"
+       ],
+       "video": "",
+       "depassement": "",
+       "correction": "",
+       "obstacles": "Erreurs fréquentes : répondre sans relire. Remédiation : montrer où c'est écrit dans le texte.",
+       "bilan": "",
+       "aReprendre": "",
+       "devoirs": "",
+       "notesProchaine": "",
+       "updatedAt": 1798537159069,
+       "id": "rj05lect",
+       "disciplineId": "francais",
+       "title": "Lecture — Rallye lecture (atelier différencié)",
+       "objectif": "Lire un texte et répondre à un questionnaire de compréhension (autocorrection) ; atelier CE1 / CE2.",
+       "competence": "Comprendre un texte lu seul ; prélever des informations.",
+       "competenceRef": "Programme de français du cycle 2 — BO n° 41 du 31 octobre 2024, domaine « lecture et compréhension de l'écrit ».",
+       "deroulement": [
+        {
+         "id": "rj05l1",
+         "label": "Je lis et je réponds — 40 min",
+         "note": "« On continue le rallye lecture : CE1 « Le petit renard », CE2 « Le bonhomme de neige ». »\n« Je lis le texte dans ma tête, puis je réponds en retournant au texte. »\n« Je me corrige avec les réponses au bas de la fiche, je note mon score. »\n« Quand j'ai fini, je prends une autre fiche ou un livre du coin lecture. »\n« On lit en silence, chacun à son rythme. »\n(je prends le groupe CE1 fragile en lecture guidée ; je supervise l'autonomie des CE2.)"
+        },
+        {
+         "id": "rj05l2",
+         "label": "Bilan — 10 min",
+         "note": "« Qui raconte son histoire en une phrase ? »\n« Quelles questions étaient difficiles ? »\n« On range les fiches et les scores. »\n« Bravo, vous progressez en lecture ! »\n« La prochaine fois, de nouveaux textes. »\n(je relève les fiches pour le suivi.)"
+        }
+       ],
+       "materiel": "Fiches rallye CE1 / CE2 (texte + questions + corrigé). Coin lecture.",
+       "differenciation": "CE1 : texte court, questions localisées. CE2 : texte long, inférences, réponses rédigées. Élève fragile : lecture accompagnée."
+      }
+     ]
+    },
+    {
+     "id": "slot-20270105-5",
+     "disciplineId": "cantine",
+     "start": "11:30",
+     "end": "13:30",
+     "activities": [
+      {
+       "niveaux": [
+        "classe"
+       ],
+       "progPeriode": "P3",
+       "progDomaine": "",
+       "progSequence": "",
+       "progSeance": "",
+       "progRef": "",
+       "organisation": [],
+       "roleEnseignant": [],
+       "video": "",
+       "depassement": "",
+       "correction": "",
+       "obstacles": "",
+       "bilan": "",
+       "aReprendre": "",
+       "devoirs": "",
+       "notesProchaine": "",
+       "updatedAt": 1798537159069,
+       "id": "rj05rep",
+       "disciplineId": "cantine",
+       "title": "Pause méridienne",
+       "deroulement": []
+      }
+     ]
+    },
+    {
+     "id": "slot-20270105-6",
+     "disciplineId": "anglais",
+     "start": "13:30",
+     "end": "14:10",
+     "activities": [
+      {
+       "niveaux": [
+        "classe"
+       ],
+       "progPeriode": "P3",
+       "progDomaine": "Anglais",
+       "progSequence": "The feelings",
+       "progSeance": "Séance 2 — réinvestissement",
+       "progRef": "",
+       "organisation": [
+        "collectif"
+       ],
+       "roleEnseignant": [
+        "modèle",
+        "meneur de jeu"
+       ],
+       "video": "",
+       "depassement": "",
+       "correction": "",
+       "obstacles": "Confusion happy/hungry. Remédiation : geste associé, prononciation exagérée.",
+       "bilan": "",
+       "aReprendre": "",
+       "devoirs": "",
+       "notesProchaine": "",
+       "updatedAt": 1798537159069,
+       "id": "rj05ang",
+       "disciplineId": "anglais",
+       "title": "Anglais — The feelings (révision & jeux)",
+       "objectif": "Revoir happy, angry, sleepy, hungry ; dire « How do you feel? / I am… » ; jeux oraux.",
+       "competence": "Comprendre et utiliser le lexique des émotions à l'oral.",
+       "competenceRef": "Programme de langue vivante (anglais) du cycle 2 — comprendre et s'exprimer à l'oral.",
+       "deroulement": [
+        {
+         "id": "rj05a1",
+         "label": "On revoit les mots — 12 min",
+         "note": "« Let's remember! Je montre une flashcard, vous dites le feeling : happy! angry! »\n« On associe toujours le geste au mot. »\n« How do you feel today? I am… »\n« On répète la question et la réponse plusieurs fois. »\n« Very good! »\n(flashcards projetées, répétition chorale puis individuelle.)"
+        },
+        {
+         "id": "rj05a2",
+         "label": "On joue — 13 min",
+         "note": "« Flashcard game : je cache une carte, qui devine le feeling ? »\n« Mime : un élève mime, les autres : Are you sleepy? → Yes, I am! / No, I'm not. »\n« Simon says: be happy! be angry! »\n« Chacun dit son humeur du jour : I am… »\n« Well done everybody! »\n(beaucoup d'oral, on valorise l'essai.)"
+        }
+       ],
+       "materiel": "Diaporama « The feelings » (flashcards + jeux). Cahier violet (anglais).",
+       "differenciation": "CE2 : phrase complète + question. CE1 : le mot + le geste. Élève timide : rôle de juge."
+      }
+     ]
+    },
+    {
+     "id": "slot-20270105-7",
+     "disciplineId": "eps",
+     "start": "14:10",
+     "end": "15:10",
+     "activities": [
+      {
+       "niveaux": [
+        "classe"
+       ],
+       "progPeriode": "P3",
+       "progDomaine": "Coopérer et s'opposer",
+       "progSequence": "Jeux collectifs",
+       "progSeance": "Poule-renard-vipère + arbitrage",
+       "progRef": "",
+       "organisation": [
+        "collectif"
+       ],
+       "roleEnseignant": [
+        "meneur de jeu",
+        "sécurité"
+       ],
+       "video": "",
+       "depassement": "",
+       "correction": "",
+       "obstacles": "Contester l'arbitre, se bousculer. Remédiation : rappeler le respect de l'arbitre, re-matérialiser les zones.",
+       "bilan": "",
+       "aReprendre": "",
+       "devoirs": "",
+       "notesProchaine": "",
+       "updatedAt": 1798537159069,
+       "id": "rj05eps",
+       "disciplineId": "eps",
+       "title": "EPS — Jeux collectifs : poule-renard-vipère (+ le béret) — avec arbitrage",
+       "objectif": "Coopérer et s'opposer ; stratégie d'équipe, poursuite, délivrance ; tenir un rôle d'arbitre.",
+       "competence": "Coopérer et s'opposer ; adapter ses déplacements ; arbitrer.",
+       "competenceRef": "Programme d'EPS du cycle 2 (2018/2020) — champ « coopérer et s'opposer ».",
+       "deroulement": [
+        {
+         "id": "rj05e1",
+         "label": "Échauffement — 8 min",
+         "note": "« On va dans la cour : on trotte, on réveille le corps, changements de direction. »\n« Sécurité : on touche doucement, on ne pousse pas, on reste dans le terrain. »\n« On met les dossards des 3 équipes, on délimite les maisons et les prisons. »\n« Signal d'arrêt testé. »\n« On rappelle qui mange qui : poule > vipère > renard > poule. »\n(je fais reformuler la règle du plus fort par un élève.)"
+        },
+        {
+         "id": "rj05e2",
+         "label": "Poule-renard-vipère + arbitrage — 30 min",
+         "note": "« On joue : on sort chasser, on met en prison, on délivre ses coéquipiers. »\n« Un élève ARBITRE par équipe surveille la prison et compte (le rôle tourne). »\n« On écoute l'arbitre, on ne discute pas sa décision. »\n« Au signal, on compte les prisonniers : l'équipe qui en a le plus gagne la manche. »\n« On change les rôles des équipes à chaque manche. »\n(je supervise la sécurité ; si trop facile, on passe au béret.)"
+        },
+        {
+         "id": "rj05e3",
+         "label": "Variables + retour au calme — 7 min",
+         "note": "« On corse : zone de délivrance protégée, ou interdiction de rester dans sa maison. »\n« Dernière manche, puis on s'arrête. »\n« Qu'a-t-on préféré : attaquer ou délivrer ? »\n« On marche, on respire, on fait redescendre le cœur. »\n« On range plots et dossards, on va boire et se laver les mains. »\n(retour au calme obligatoire.)"
+        }
+       ],
+       "materiel": "Fiche EPS « Poule, renard, vipère » (+ « Le béret » en variante) : schéma, rôles d'arbitres, sécurité, variables. Plots, dossards 3 couleurs.",
+       "differenciation": "Rôles adaptés (arbitre/compteur pour élève fatigué). Variables de difficulté. Pas d'élimination."
+      }
+     ]
+    },
+    {
+     "id": "slot-20270105-8",
+     "disciplineId": "recreation",
+     "start": "15:10",
+     "end": "15:40",
+     "activities": [
+      {
+       "niveaux": [
+        "classe"
+       ],
+       "progPeriode": "P3",
+       "progDomaine": "",
+       "progSequence": "",
+       "progSeance": "",
+       "progRef": "",
+       "organisation": [],
+       "roleEnseignant": [],
+       "video": "",
+       "depassement": "",
+       "correction": "",
+       "obstacles": "",
+       "bilan": "",
+       "aReprendre": "",
+       "devoirs": "",
+       "notesProchaine": "",
+       "updatedAt": 1798537159069,
+       "id": "rj05rec2",
+       "disciplineId": "recreation",
+       "title": "Récréation",
+       "deroulement": []
+      }
+     ]
+    },
+    {
+     "id": "slot-20270105-9",
+     "disciplineId": "autre",
+     "start": "15:40",
+     "end": "16:00",
+     "activities": [
+      {
+       "niveaux": [
+        "classe"
+       ],
+       "progPeriode": "P3",
+       "progDomaine": "Vie de classe",
+       "progSequence": "Rituels",
+       "progSeance": "",
+       "progRef": "",
+       "organisation": [
+        "collectif"
+       ],
+       "roleEnseignant": [
+        "étayage"
+       ],
+       "video": "",
+       "depassement": "",
+       "correction": "",
+       "obstacles": "",
+       "bilan": "",
+       "aReprendre": "",
+       "devoirs": "",
+       "notesProchaine": "",
+       "updatedAt": 1798537159069,
+       "id": "rj05net",
+       "disciplineId": "autre",
+       "title": "Nettoyage et rangement de la classe",
+       "objectif": "Prendre soin de l'espace et du matériel communs ; ranger les classeurs.",
+       "competence": "Participer à l'entretien de l'espace de vie ; coopérer.",
+       "competenceRef": "Transversal — autonomie, vie collective (EMC).",
+       "deroulement": [
+        {
+         "id": "rj05n1",
+         "label": "On range la classe — 10 min",
+         "note": "« On remet la classe en ordre : table, casier, affaires à leur place. »\n« On range les classeurs (français, maths, histoire, géo, anglais). »\n« Les responsables s'occupent des bacs et du coin lecture. »\n« On ramasse ce qui traîne, on aligne les chaises. »\n« Merci à tous ! »\n(on finit de ranger les pochettes noires terminées dans les classeurs.)"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "slot-20270105-10",
+     "disciplineId": "qlm",
+     "start": "16:00",
+     "end": "16:30",
+     "activities": [
+      {
+       "niveaux": [
+        "classe"
+       ],
+       "progPeriode": "P3",
+       "progDomaine": "Géographie / Autour du monde",
+       "progSequence": "Le pays du jour — Asie",
+       "progSeance": "",
+       "progRef": "",
+       "organisation": [
+        "collectif"
+       ],
+       "roleEnseignant": [
+        "étayage"
+       ],
+       "video": "",
+       "depassement": "",
+       "correction": "",
+       "obstacles": "",
+       "bilan": "",
+       "aReprendre": "",
+       "devoirs": "",
+       "notesProchaine": "",
+       "updatedAt": 1798537159069,
+       "id": "rj05pays",
+       "disciplineId": "qlm",
+       "title": "Le pays du jour — Le Japon (suite)",
+       "objectif": "Approfondir le Japon (projet Autour du monde — Asie) : revoir la carte d'identité, coller les affiches, faire la dictée du pays.",
+       "competence": "Se repérer dans l'espace ; mémoriser quelques repères sur un pays.",
+       "competenceRef": "Questionner le monde — l'espace. Fil « Autour du monde ».",
+       "deroulement": [
+        {
+         "id": "rj05p1",
+         "label": "Le Japon, suite — 15 min",
+         "note": "« On retrouve le Japon dans le projet Autour du monde. »\n« Qui se souvient : la capitale ? le grand volcan ? ce qu'on mange ? » (Tokyo, le mont Fuji, les sushis)\n« On colle les affiches du Japon dans la classe / le cahier. »\n« On fait la petite dictée du pays (CE1 / CE2). »\n« On regarde la vidéo si on a le temps. »\n(je projette depuis l'onglet Projets → Asie → Japon ; affiches : PDF fourni.)"
+        }
+       ],
+       "materiel": "Onglet Projets → Autour du monde → Asie → Japon (carte d'identité, dictée, vidéo). Affiches Japon (PDF)."
+      }
+     ]
+    }
+   ]
   }
  ],
  "templates": [],
