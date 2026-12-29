@@ -5,12 +5,31 @@
  *  • Fiches d'exercices CE1 / CE2.
  */
 import { useState } from "react";
-import { FicheModele, SectionBar, Exo } from "./ficheModele";
+import { FicheModele, SectionBar, Exo, Defi } from "./ficheModele";
 import { LeconCahier, MotCle } from "./LeconCahier";
 
 const MA = "#0e7490";
 const CURSIVE = "'Caveat','Comic Neue',cursive";
 const CONSIGNE = "'Aptos','Inter','Segoe UI',system-ui,sans-serif";
+
+/* Dessin de n jetons rangés PAR PAIRS (2 par 2) : le concret « pair / impair ».
+   Les paires sont encadrées ; un jeton qui reste tout seul est en rouge. */
+function Jetons({ n, done = false }: { n: number; done?: boolean }) {
+  const paires = Math.floor(n / 2);
+  const reste = n % 2;
+  const dot = (c: string) => <span style={{ width: 11, height: 11, borderRadius: "50%", background: c, display: "inline-block" }} />;
+  return (
+    <span style={{ display: "inline-flex", alignItems: "center", gap: "3px", verticalAlign: "middle" }}>
+      {Array.from({ length: paires }).map((_, i) => (
+        <span key={i} style={{ display: "inline-flex", gap: "3px", border: `2px solid ${MA}`, borderRadius: "3mm", padding: "2px 3px" }}>
+          {dot(MA)}{dot(MA)}
+        </span>
+      ))}
+      {reste === 1 && <span style={{ display: "inline-flex", border: "2px dashed #dc2626", borderRadius: "3mm", padding: "2px 3px" }}>{dot("#dc2626")}</span>}
+      {done && <b style={{ fontFamily: CURSIVE, fontSize: "20px", color: reste ? "#dc2626" : "#16a34a", marginLeft: "3mm" }}>→ {reste ? "impair" : "pair"}</b>}
+    </span>
+  );
+}
 
 const ET = ["Le défi", "Pair ?", "Impair ?", "La règle", "Jeu : je trie"];
 const TRI = [12, 7, 20, 15, 8, 31, 46, 9, 50, 23];
@@ -100,22 +119,44 @@ export function PairsImpairsLecon() {
   );
 }
 
+/* Un item « je range 2 par 2 » : le nombre, ses jetons dessinés, et les pointillés à compléter. */
+function RangeItem({ n }: { n: number }) {
+  return (
+    <div style={{ display: "flex", alignItems: "center", gap: "3mm", margin: "2.5mm 0" }}>
+      <span style={{ fontFamily: CURSIVE, fontSize: "24px", fontWeight: 700, width: "10mm" }}>{n}</span>
+      <Jetons n={n} />
+      <span style={{ fontFamily: CURSIVE, fontSize: "20px", color: "#64748b" }}>→ …………………</span>
+    </div>
+  );
+}
+
 export function FichePairsImpairsCE1() {
   return (
     <FicheModele matiere="Maths" titre="Pairs et impairs" couleur={MA} dotActif={1} page="Pairs et impairs · CE1">
       <SectionBar couleur={MA}>Je reconnais</SectionBar>
-      <Exo n={1} couleur={MA} consigne={<><b>Entoure</b> en vert les nombres <b>pairs</b>, en rouge les <b>impairs</b>. <i>(Ex. : 4 → vert, 7 → rouge)</i></>}>
+      <Exo n={1} couleur={MA} consigne={<><b>Entoure</b> en vert les nombres <b>pairs</b>, en rouge les <b>impairs</b>.</>}>
+        <div style={{ fontFamily: CURSIVE, fontSize: "18px", color: "#15803d", background: "#f0fdf4", border: "1.5px solid #86efac", borderRadius: "2mm", padding: "1mm 3mm", display: "inline-block", marginBottom: "2mm" }}>
+          Exemple : <b style={{ color: "#16a34a" }}>4</b> → <Jetons n={4} done /> &nbsp;·&nbsp; <b style={{ color: "#dc2626" }}>7</b> → <Jetons n={7} done />
+        </div>
         <div style={{ fontFamily: CURSIVE, fontSize: "26px", letterSpacing: "4mm", marginTop: "1mm" }}>6 &nbsp; 9 &nbsp; 10 &nbsp; 13 &nbsp; 8 &nbsp; 15 &nbsp; 2 &nbsp; 11</div>
       </Exo>
-      <Exo n={2} couleur={MA} consigne={<><b>Range</b> ces jetons 2 par 2 et dis si le nombre est pair ou impair. <i>(Ex. : 4 = 2+2 → pair)</i></>}>
-        <div style={{ fontFamily: CURSIVE, fontSize: "19px", lineHeight: 2.1 }}>5 : ……… → …………  &nbsp;&nbsp; 8 : ……… → …………  &nbsp;&nbsp; 12 : ……… → …………</div>
+      <Exo n={2} couleur={MA} consigne={<><b>Range</b> les jetons 2 par 2, puis écris <b>pair</b> ou <b>impair</b>.</>}>
+        <div style={{ fontFamily: CURSIVE, fontSize: "18px", color: "#334155", marginBottom: "1mm" }}>
+          Exemple : 4 &nbsp;<Jetons n={4} done /></div>
+        <RangeItem n={6} />
+        <RangeItem n={5} />
+        <RangeItem n={9} />
       </Exo>
-      <Exo n={3} couleur={MA} consigne={<><b>Complète</b> : j'écris les nombres <b>pairs</b> de 0 à 10.</>}>
-        <div style={{ fontFamily: CURSIVE, fontSize: "24px" }}>0 — … — … — … — … — 10</div>
+      <SectionBar couleur={MA}>Je m'entraîne</SectionBar>
+      <Exo n={3} couleur={MA} consigne={<><b>Complète</b> la liste des nombres <b>pairs</b>.</>}>
+        <div style={{ fontFamily: CURSIVE, fontSize: "18px", color: "#334155", marginBottom: "1mm" }}>Exemple : 0 — <b>2</b> — 4 — …</div>
+        <div style={{ fontFamily: CURSIVE, fontSize: "24px" }}>0 — … — 4 — … — … — 10</div>
       </Exo>
-      <Exo n={4} couleur={MA} consigne={<><b>Colorie</b> : le chiffre des unités qui rend un nombre <b>pair</b>. <i>(Ex. : 0)</i></>}>
-        <div style={{ fontFamily: CURSIVE, fontSize: "24px", letterSpacing: "5mm" }}>0 1 2 3 4 5 6 7 8 9</div>
+      <Exo n={4} couleur={MA} consigne={<><b>Colorie</b> les chiffres des unités qui rendent un nombre <b>pair</b>.</>}>
+        <div style={{ fontFamily: CURSIVE, fontSize: "18px", color: "#334155", marginBottom: "1mm" }}>Exemple : je colorie le <b style={{ color: "#16a34a" }}>0</b> (10, 20… sont pairs).</div>
+        <div style={{ fontFamily: CURSIVE, fontSize: "26px", letterSpacing: "6mm" }}>0 1 2 3 4 5 6 7 8 9</div>
       </Exo>
+      <Defi>Dessine un nombre <b>pair</b> de cœurs, puis un nombre <b>impair</b> d'étoiles.</Defi>
     </FicheModele>
   );
 }
@@ -124,21 +165,29 @@ export function FichePairsImpairsCE2() {
   return (
     <FicheModele matiere="Maths" titre="Pairs et impairs" couleur={MA} dotActif={2} page="Pairs et impairs · CE2">
       <SectionBar couleur={MA}>Je reconnais (jusqu'à 100)</SectionBar>
-      <Exo n={1} couleur={MA} consigne={<><b>Entoure</b> les nombres <b>pairs</b>. <i>(Je regarde le chiffre des unités. Ex. : 34 → pair)</i></>}>
+      <Exo n={1} couleur={MA} consigne={<><b>Entoure</b> les nombres <b>pairs</b>.</>}>
+        <div style={{ fontFamily: CURSIVE, fontSize: "18px", color: "#15803d", background: "#f0fdf4", border: "1.5px solid #86efac", borderRadius: "2mm", padding: "1mm 3mm", display: "inline-block", marginBottom: "2mm" }}>
+          Exemple : <b>34</b> → le chiffre des unités est <b>4</b> → <b style={{ color: "#16a34a" }}>pair</b>.
+        </div>
         <div style={{ fontFamily: CURSIVE, fontSize: "24px", letterSpacing: "3mm" }}>23 &nbsp; 40 &nbsp; 57 &nbsp; 68 &nbsp; 71 &nbsp; 90 &nbsp; 85 &nbsp; 46 &nbsp; 99 &nbsp; 100</div>
       </Exo>
       <Exo n={2} couleur={MA} consigne={<><b>Classe</b> ces nombres dans le tableau : <i>12 · 25 · 48 · 63 · 70 · 81 · 54 · 97</i>.</>}>
+        <div style={{ fontFamily: CURSIVE, fontSize: "17px", color: "#334155", marginBottom: "1mm" }}>Exemple : <b>12</b> va dans la colonne <b style={{ color: "#16a34a" }}>Pairs</b>.</div>
         <table style={{ width: "100%", borderCollapse: "collapse", marginTop: "1mm" }}>
           <thead><tr>{["Pairs", "Impairs"].map((h) => <th key={h} style={{ border: `1.5px solid ${MA}`, background: "#ecfeff", color: MA, fontFamily: CONSIGNE, fontWeight: 800, fontSize: "12px", padding: "1.2mm" }}>{h}</th>)}</tr></thead>
-          <tbody><tr>{[0, 1].map((k) => <td key={k} style={{ border: `1.5px solid ${MA}`, height: "22mm" }} />)}</tr></tbody>
+          <tbody><tr>{[0, 1].map((k) => <td key={k} style={{ border: `1.5px solid ${MA}`, height: "20mm" }} />)}</tr></tbody>
         </table>
       </Exo>
-      <Exo n={3} couleur={MA} consigne={<><b>Vrai ou faux ?</b> <i>(Ex. : « 10 est pair » → Vrai)</i></>}>
+      <SectionBar couleur={MA}>Je réfléchis</SectionBar>
+      <Exo n={3} couleur={MA} consigne={<><b>Vrai ou faux ?</b> Écris V ou F.</>}>
+        <div style={{ fontFamily: CURSIVE, fontSize: "17px", color: "#334155", marginBottom: "1mm" }}>Exemple : « 10 est pair » → <b style={{ color: "#16a34a" }}>V</b>.</div>
         <div style={{ fontFamily: CURSIVE, fontSize: "19px", lineHeight: 2 }}>« 36 est impair » → …………  &nbsp;&nbsp; « 50 est pair » → …………  &nbsp;&nbsp; « Le voisin de 8 (le 9) est impair » → …………</div>
       </Exo>
       <Exo n={4} couleur={MA} consigne={<><b>Problème.</b> 25 élèves veulent se mettre <b>2 par 2</b>. Est-ce possible ? Explique.</>}>
+        <div style={{ fontFamily: CURSIVE, fontSize: "17px", color: "#334155", marginBottom: "1mm", display: "flex", alignItems: "center", gap: "3mm" }}>Exemple : avec <b>6</b>, oui &nbsp;<Jetons n={6} /></div>
         <LignesCE2 />
       </Exo>
+      <Defi>Trouve un nombre pair plus grand que 50, puis un nombre impair plus grand que 80.</Defi>
     </FicheModele>
   );
 }
