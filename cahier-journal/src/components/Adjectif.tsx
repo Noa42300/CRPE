@@ -14,6 +14,7 @@ import { useRef, useState } from "react";
 import { requestFullscreen } from "../lib/board";
 import { WikiImage } from "./WikiImage";
 import { FicheModele, SectionBar, Exo, Choix, ListeIntrus, LignesModele, Defi } from "./ficheModele";
+import { EvalFrame, GrilleLSU } from "./EvalEcritureLettres";
 
 const FR = "#1d4ed8";
 const VIOLET = "#7c3aed";
@@ -254,5 +255,48 @@ export function FicheAdjectifCE2() {
       </Exo>
       <Defi>Écris une phrase avec un nom et <b>deux</b> adjectifs bien accordés.</Defi>
     </FicheModele>
+  );
+}
+
+/* ============================ ÉVALUATIONS ADJECTIF ============================ */
+export function EvalAdjectifCE1() {
+  return (
+    <EvalFrame titre="L'adjectif" niveau="CE1" duree="~20 min" accent={FR} competence="Reconnaître l'adjectif et l'accorder (genre) ; enrichir un nom avec un adjectif.">
+      <Exo n={1} couleur={FR} consigne={<><b>Souligne</b> l'adjectif dans chaque groupe.</>}>
+        <div style={{ fontFamily: CURSIVE, fontSize: "19px", lineHeight: 2 }}>un gros chat &nbsp;·&nbsp; une jolie fleur &nbsp;·&nbsp; un ballon rouge &nbsp;·&nbsp; une petite souris</div>
+      </Exo>
+      <Exo n={2} couleur={FR} consigne={<><b>Accorde</b> l'adjectif au féminin. <i>(Ex. : un petit garçon → une petite fille)</i></>}>
+        <div style={{ fontFamily: CURSIVE, fontSize: "17px", lineHeight: 2.1 }}>un grand arbre → une grande ……………<br />un chat noir → une chatte ……………<br />un gentil garçon → une …………… fille</div>
+      </Exo>
+      <Exo n={3} couleur={FR} consigne={<><b>Choisis</b> et <b>écris</b> un adjectif qui convient pour chaque nom.</>}>
+        <div style={{ fontFamily: CURSIVE, fontSize: "18px", lineHeight: 2.1 }}>un …………… chien &nbsp;·&nbsp; une …………… maison &nbsp;·&nbsp; un gâteau ……………</div>
+      </Exo>
+      <Exo n={4} couleur={FR} consigne={<><b>Barre</b> l'intrus (le mot qui n'est pas un adjectif).</>}>
+        <ListeIntrus mots={["rouge", "manger", "grand", "doux"]} />
+      </Exo>
+      <div className="fiche-pagebreak" style={{ breakBefore: "page", height: 0 }} />
+      <GrilleLSU accent={FR} competences={["Reconnaître l'adjectif dans un groupe nominal", "Accorder l'adjectif avec le nom (féminin)", "Enrichir un nom avec un adjectif qui convient"]} />
+    </EvalFrame>
+  );
+}
+
+export function EvalAdjectifCE2() {
+  return (
+    <EvalFrame titre="L'adjectif" niveau="CE2" duree="~20 min" accent={FR} competence="Reconnaître l'adjectif et l'accorder en genre et en nombre ; enrichir une phrase.">
+      <Exo n={1} couleur={FR} consigne={<><b>Souligne</b> tous les adjectifs.</>}>
+        <div style={{ fontFamily: CURSIVE, fontSize: "17px", lineHeight: 2 }}>De grands oiseaux noirs volent au-dessus d'une vieille maison abandonnée.</div>
+      </Exo>
+      <Exo n={2} couleur={FR} consigne={<><b>Accorde</b> l'adjectif entre parenthèses (genre <u>et</u> nombre).</>}>
+        <div style={{ fontFamily: CURSIVE, fontSize: "17px", lineHeight: 2.1 }}>des fleurs (blanc) → des fleurs ……………<br />une voiture (rapide) → ……………<br />des chats (gris) → ……………<br />une histoire (amusant) → ……………</div>
+      </Exo>
+      <Exo n={3} couleur={FR} consigne={<><b>Récris</b> le groupe du nom au pluriel.</>}>
+        <div style={{ fontFamily: CURSIVE, fontSize: "16px" }}>un petit chien noir →</div><LignesModele n={1} />
+      </Exo>
+      <Exo n={4} couleur={FR} consigne={<><b>Enrichis</b> la phrase : ajoute <b>2 adjectifs</b> bien accordés.</>}>
+        <div style={{ fontFamily: CURSIVE, fontSize: "16px" }}>Le chat dort sur le canapé. →</div><LignesModele n={2} />
+      </Exo>
+      <div className="fiche-pagebreak" style={{ breakBefore: "page", height: 0 }} />
+      <GrilleLSU accent={FR} competences={["Reconnaître les adjectifs dans une phrase", "Accorder l'adjectif en genre et en nombre", "Récrire un groupe nominal au pluriel", "Enrichir une phrase avec des adjectifs"]} />
+    </EvalFrame>
   );
 }
