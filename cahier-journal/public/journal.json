@@ -15728,6 +15728,671 @@
    "slots": [],
    "createdAt": 1790700000000,
    "updatedAt": 1790700000027
+  },
+  {
+   "date": "2027-01-04",
+   "updatedAt": 1798536337218,
+   "info": {
+    "rappels": [
+     {
+      "texte": "Rentrée P3 — bonne année ! Vérifier les cahiers d'écriture (pages non finies) ; ranger les classeurs.",
+      "type": "autre"
+     }
+    ],
+    "devoirs": "Pour lundi prochain : apprendre la leçon sur les nombres pairs et impairs ; revoir les tables (×2, ×5) ; finir la fiche de pairs/impairs si pas terminée."
+   },
+   "slots": [
+    {
+     "id": "slot-20270104-0",
+     "disciplineId": "autre",
+     "start": "08:30",
+     "end": "08:50",
+     "activities": [
+      {
+       "niveaux": [
+        "classe"
+       ],
+       "progPeriode": "P3",
+       "progDomaine": "Résolution de problèmes",
+       "progSequence": "Rituels",
+       "progSeance": "",
+       "progRef": "",
+       "organisation": [
+        "individuel"
+       ],
+       "roleEnseignant": [
+        "étayage"
+       ],
+       "video": "",
+       "depassement": "",
+       "correction": "",
+       "obstacles": "Erreurs fréquentes : se lancer dans un calcul sans lire la question ; choisir la mauvaise opération. Remédiation : faire reformuler l'histoire, souligner la question, dessiner/schématiser avant de calculer.",
+       "bilan": "",
+       "aReprendre": "",
+       "devoirs": "",
+       "notesProchaine": "",
+       "updatedAt": 1798536337218,
+       "id": "rj04rit",
+       "disciplineId": "autre",
+       "title": "Rituel du matin — Le problème du jour",
+       "objectif": "Résoudre un petit problème recopié dans le cahier gris (lecture de l'énoncé, choix du calcul, phrase réponse).",
+       "competence": "Comprendre un énoncé et résoudre un problème simple ; soigner la copie.",
+       "competenceRef": "Programme de mathématiques du cycle 2 — BO n° 41 du 31 octobre 2024, domaine « résolution de problèmes ».",
+       "deroulement": [
+        {
+         "id": "rj04r1",
+         "label": "Je recopie et je cherche — 20 min",
+         "note": "« Bonne année et bon retour ! On commence par le problème du jour, affiché au tableau. »\n« Je recopie l'énoncé dans mon cahier gris, proprement. »\n« Je relis, je souligne la question : qu'est-ce qu'on me demande ? »\n« Je choisis mon calcul, je le pose ou je le fais dans ma tête. »\n« J'écris une phrase réponse complète. »\n(je projette l'énoncé du bon niveau ; je passe aider ceux qui bloquent sur la compréhension.)"
+        }
+       ],
+       "materiel": "Support « Le problème du jour » (à projeter). Cahier gris. Énoncés CE1/CE2 + correction côté maître intégrés.",
+       "differenciation": "CE1 : énoncé court, petits nombres (addition/soustraction). CE2 : énoncé plus long, 2 étapes ou multiplication. Élève fragile : énoncé lu avec lui, schéma pour visualiser."
+      }
+     ]
+    },
+    {
+     "id": "slot-20270104-1",
+     "disciplineId": "francais",
+     "start": "08:50",
+     "end": "09:15",
+     "activities": [
+      {
+       "niveaux": [
+        "classe"
+       ],
+       "progPeriode": "P3",
+       "progDomaine": "Grammaire / Lexique",
+       "progSequence": "L'adjectif",
+       "progSeance": "Révision par le jeu (ateliers)",
+       "progRef": "",
+       "organisation": [
+        "groupe"
+       ],
+       "roleEnseignant": [
+        "meneur de jeu",
+        "étayage"
+       ],
+       "video": "",
+       "depassement": "",
+       "correction": "",
+       "obstacles": "Erreurs fréquentes : accord oublié (féminin/pluriel), confondre adjectif et nom. Remédiation : relire le groupe nominal en entier, s'appuyer sur « il/elle est comment ? », afficher la règle d'accord.",
+       "bilan": "",
+       "aReprendre": "",
+       "devoirs": "",
+       "notesProchaine": "",
+       "updatedAt": 1798536337218,
+       "id": "rj04fr",
+       "disciplineId": "francais",
+       "title": "Français — L'adjectif : ateliers jeux de cartes (révision)",
+       "objectif": "Réviser l'adjectif par le jeu, en ateliers tournants : 2 jeux de cartes (les contraires · le bon accord). Les groupes s'échangent les paquets.",
+       "competence": "Reconnaître l'adjectif, trouver un contraire, accorder l'adjectif avec le nom.",
+       "competenceRef": "Programme de français du cycle 2 — BO n° 41 du 31 octobre 2024, domaines « grammaire et orthographe » et « lexique ».",
+       "deroulement": [
+        {
+         "id": "rj04f1",
+         "label": "J'organise les ateliers — 3 min",
+         "note": "« On révise les adjectifs en jouant, en petits groupes. »\n« Il y a deux jeux de cartes : le paquet 1 « Les contraires », le paquet 2 « Le bon accord ». »\n« On commence : la moitié des groupes avec le paquet 1, l'autre moitié avec le paquet 2. »\n« Quand je dis « on tourne ! », les groupes s'échangent les paquets. »\n« On range bien les cartes dans la bonne pochette à la fin. »\n(je distribue les paquets découpés ; groupes de 3-4, CE1/CE2 mélangés ou séparés selon le jeu.)"
+        },
+        {
+         "id": "rj04f2",
+         "label": "Jeu 1 — Les contraires (paquet 1) — 11 min",
+         "note": "« Paquet 1 : on associe chaque adjectif à son contraire (grand / petit, chaud / froid…). »\n« On retourne deux cartes, si elles vont ensemble on garde la paire, sinon on repose. »\n« Quand on gagne une paire, on dit les deux adjectifs à voix haute. »\n« Celui qui a le plus de paires a gagné. »\n« Si tu finis vite, tu fais une phrase avec une paire. »\n(je circule, je vérifie les paires, je relance le vocabulaire.)"
+        },
+        {
+         "id": "rj04f3",
+         "label": "Jeu 2 — Le bon accord (paquet 2) — 11 min",
+         "note": "« On tourne ! Paquet 2 : on associe une carte « nom » (un chat, une fleur, des oiseaux) à l'adjectif bien accordé (noir, jolie, gris). »\n« Attention au genre et au nombre : « une fleur » → « jolie », pas « joli ». »\n« Quand on pose une bonne association, on lit le groupe en entier. »\n« On vérifie ensemble en cas de doute. »\n« Celui qui place le plus de bonnes associations gagne. »\n(je passe valider les accords, je fais justifier « pourquoi un -e ? pourquoi un -s ? ».)"
+        }
+       ],
+       "materiel": "2 jeux de cartes à découper (PDF fourni) : paquet 1 « Les contraires », paquet 2 « Le bon accord ». En bonus pour les rapides : le jeu « Qui est-ce ? » (étiquettes animaux). Pochettes pour ranger.",
+       "differenciation": "CE1 : paquet « contraires » (lexique) en priorité ; aide pour lire les cartes. CE2 : paquet « accord » (genre et nombre), on exige la justification. Rapides : jeu « Qui est-ce ? » ou écrire une phrase."
+      }
+     ]
+    },
+    {
+     "id": "slot-20270104-2",
+     "disciplineId": "francais",
+     "start": "09:15",
+     "end": "09:40",
+     "activities": [
+      {
+       "niveaux": [
+        "classe"
+       ],
+       "progPeriode": "P3",
+       "progDomaine": "Grammaire / Lexique",
+       "progSequence": "L'adjectif",
+       "progSeance": "Révision par le jeu (ateliers)",
+       "progRef": "",
+       "organisation": [
+        "groupe"
+       ],
+       "roleEnseignant": [
+        "meneur de jeu",
+        "étayage"
+       ],
+       "video": "",
+       "depassement": "",
+       "correction": "",
+       "obstacles": "Erreurs fréquentes : accord oublié (féminin/pluriel), confondre adjectif et nom. Remédiation : relire le groupe nominal en entier, s'appuyer sur « il/elle est comment ? », afficher la règle d'accord.",
+       "bilan": "",
+       "aReprendre": "",
+       "devoirs": "",
+       "notesProchaine": "",
+       "updatedAt": 1798536337218,
+       "id": "rj04fr",
+       "disciplineId": "francais",
+       "title": "Français — L'adjectif : ateliers jeux de cartes (révision)",
+       "objectif": "Réviser l'adjectif par le jeu, en ateliers tournants : 2 jeux de cartes (les contraires · le bon accord). Les groupes s'échangent les paquets.",
+       "competence": "Reconnaître l'adjectif, trouver un contraire, accorder l'adjectif avec le nom.",
+       "competenceRef": "Programme de français du cycle 2 — BO n° 41 du 31 octobre 2024, domaines « grammaire et orthographe » et « lexique ».",
+       "deroulement": [
+        {
+         "id": "rj04f1",
+         "label": "J'organise les ateliers — 3 min",
+         "note": "« On révise les adjectifs en jouant, en petits groupes. »\n« Il y a deux jeux de cartes : le paquet 1 « Les contraires », le paquet 2 « Le bon accord ». »\n« On commence : la moitié des groupes avec le paquet 1, l'autre moitié avec le paquet 2. »\n« Quand je dis « on tourne ! », les groupes s'échangent les paquets. »\n« On range bien les cartes dans la bonne pochette à la fin. »\n(je distribue les paquets découpés ; groupes de 3-4, CE1/CE2 mélangés ou séparés selon le jeu.)"
+        },
+        {
+         "id": "rj04f2",
+         "label": "Jeu 1 — Les contraires (paquet 1) — 11 min",
+         "note": "« Paquet 1 : on associe chaque adjectif à son contraire (grand / petit, chaud / froid…). »\n« On retourne deux cartes, si elles vont ensemble on garde la paire, sinon on repose. »\n« Quand on gagne une paire, on dit les deux adjectifs à voix haute. »\n« Celui qui a le plus de paires a gagné. »\n« Si tu finis vite, tu fais une phrase avec une paire. »\n(je circule, je vérifie les paires, je relance le vocabulaire.)"
+        },
+        {
+         "id": "rj04f3",
+         "label": "Jeu 2 — Le bon accord (paquet 2) — 11 min",
+         "note": "« On tourne ! Paquet 2 : on associe une carte « nom » (un chat, une fleur, des oiseaux) à l'adjectif bien accordé (noir, jolie, gris). »\n« Attention au genre et au nombre : « une fleur » → « jolie », pas « joli ». »\n« Quand on pose une bonne association, on lit le groupe en entier. »\n« On vérifie ensemble en cas de doute. »\n« Celui qui place le plus de bonnes associations gagne. »\n(je passe valider les accords, je fais justifier « pourquoi un -e ? pourquoi un -s ? ».)"
+        }
+       ],
+       "materiel": "2 jeux de cartes à découper (PDF fourni) : paquet 1 « Les contraires », paquet 2 « Le bon accord ». En bonus pour les rapides : le jeu « Qui est-ce ? » (étiquettes animaux). Pochettes pour ranger.",
+       "differenciation": "CE1 : paquet « contraires » (lexique) en priorité ; aide pour lire les cartes. CE2 : paquet « accord » (genre et nombre), on exige la justification. Rapides : jeu « Qui est-ce ? » ou écrire une phrase."
+      }
+     ]
+    },
+    {
+     "id": "slot-20270104-3",
+     "disciplineId": "maths",
+     "start": "09:40",
+     "end": "10:10",
+     "activities": [
+      {
+       "niveaux": [
+        "classe"
+       ],
+       "progPeriode": "P3",
+       "progDomaine": "Nombres et calculs",
+       "progSequence": "Pairs et impairs",
+       "progSeance": "Découverte",
+       "progRef": "",
+       "organisation": [
+        "collectif",
+        "individuel"
+       ],
+       "roleEnseignant": [
+        "étayage",
+        "correction"
+       ],
+       "video": "https://www.maitrelucas.fr/",
+       "depassement": "",
+       "correction": "CE1 : pairs = 6, 10, 8, 2. CE2 ex.1 pairs = 40, 68, 90, 46, 100 ; ex.2 pairs = 12, 48, 70, 54 / impairs = 25, 63, 81, 97 ; ex.3 : faux, vrai, vrai ; ex.4 : non, 25 est impair (12 paires et il reste 1).",
+       "obstacles": "Erreurs fréquentes : croire que « pair = petit » ; regarder le mauvais chiffre ; oublier le 0 (pair). Remédiation : revenir au partage 2 par 2 concret, insister « c'est le DERNIER chiffre qui compte », afficher 0 2 4 6 8.",
+       "bilan": "",
+       "aReprendre": "",
+       "devoirs": "",
+       "notesProchaine": "",
+       "updatedAt": 1798536337218,
+       "id": "rj04mu",
+       "disciplineId": "maths",
+       "title": "Maths — Les nombres pairs et impairs (découverte)",
+       "objectif": "Découvrir les nombres pairs et impairs : un nombre est pair s'il se range 2 par 2 sans reste ; reconnaître au chiffre des unités.",
+       "competence": "Distinguer un nombre pair d'un nombre impair ; justifier (partage en 2, chiffre des unités).",
+       "competenceRef": "Programme de mathématiques du cycle 2 — BO n° 41 du 31 octobre 2024, domaine « nombres et calculs ».",
+       "deroulement": [
+        {
+         "id": "rj04m1",
+         "label": "Le défi + découverte (jeu de tri) — 25 min",
+         "note": "« Défi : j'ai 12 gommes, je veux les partager en 2 tas égaux. Et avec 7 gommes, est-ce possible ? »\n« On essaie sur l'ardoise ou avec des jetons, puis on en parle. »\n« 12, on peut : 6 et 6, rien ne reste → c'est un nombre PAIR. »\n« 7, il reste 1 tout seul → c'est un nombre IMPAIR. »\n« Le truc : je regarde le chiffre des unités. Pair = 0, 2, 4, 6, 8 ; impair = 1, 3, 5, 7, 9. »\n« Jeu de tri projeté : pair (vert) ou impair (rouge) ? On vérifie ensemble. »"
+        },
+        {
+         "id": "rj04m2",
+         "label": "Pause active (2 min)",
+         "note": "« On se lève, petite pause active de 2 minutes avant d'écrire. »\n(vue « Pause active » ; on reprend au calme.)"
+        },
+        {
+         "id": "rj04m3",
+         "label": "Vidéo Maître Lucas + exercices — 25 min",
+         "note": "« On regarde la petite vidéo de Maître Lucas sur les nombres pairs et impairs. »\n« Qu'est-ce qu'on retient ? » (pair = 2 par 2 sans reste ; on regarde les unités)\n« On colle la leçon dans le cahier rouge. »\n« Puis chacun sa fiche : CE1, je reconnais ; CE2, jusqu'à 100 + un problème. »\n« Si j'ai fini, je m'entraîne à dire si un grand nombre est pair ou impair. »\n(je lance la vidéo (bibliothèque Maître Lucas, « pairs et impairs ») ; je corrige au fil de l'eau.)"
+        }
+       ],
+       "materiel": "Diaporama « pairs et impairs » (défi + jeu de tri). Vidéo Maître Lucas (bibliothèque, « pairs et impairs »). Leçon à coller (cahier rouge). Fiches CE1/CE2. Jetons/ardoise pour la manipulation.",
+       "differenciation": "CE1 : nombres jusqu'à 20, manipulation de jetons, repérage des unités. CE2 : jusqu'à 100, tri en tableau, petit problème (partage 2 par 2). Élève fragile : jetons pour montrer le reste, file numérique colorée (pairs en vert)."
+      }
+     ]
+    },
+    {
+     "id": "slot-20270104-4",
+     "disciplineId": "recreation",
+     "start": "10:10",
+     "end": "10:40",
+     "activities": [
+      {
+       "niveaux": [
+        "classe"
+       ],
+       "progPeriode": "P3",
+       "progDomaine": "",
+       "progSequence": "",
+       "progSeance": "",
+       "progRef": "",
+       "organisation": [],
+       "roleEnseignant": [],
+       "video": "",
+       "depassement": "",
+       "correction": "",
+       "obstacles": "",
+       "bilan": "",
+       "aReprendre": "",
+       "devoirs": "",
+       "notesProchaine": "",
+       "updatedAt": 1798536337218,
+       "id": "rj04rec",
+       "disciplineId": "recreation",
+       "title": "Récréation",
+       "deroulement": []
+      }
+     ]
+    },
+    {
+     "id": "slot-20270104-5",
+     "disciplineId": "maths",
+     "start": "10:40",
+     "end": "11:30",
+     "activities": [
+      {
+       "niveaux": [
+        "classe"
+       ],
+       "progPeriode": "P3",
+       "progDomaine": "Nombres et calculs",
+       "progSequence": "Pairs et impairs",
+       "progSeance": "Découverte",
+       "progRef": "",
+       "organisation": [
+        "collectif",
+        "individuel"
+       ],
+       "roleEnseignant": [
+        "étayage",
+        "correction"
+       ],
+       "video": "https://www.maitrelucas.fr/",
+       "depassement": "",
+       "correction": "CE1 : pairs = 6, 10, 8, 2. CE2 ex.1 pairs = 40, 68, 90, 46, 100 ; ex.2 pairs = 12, 48, 70, 54 / impairs = 25, 63, 81, 97 ; ex.3 : faux, vrai, vrai ; ex.4 : non, 25 est impair (12 paires et il reste 1).",
+       "obstacles": "Erreurs fréquentes : croire que « pair = petit » ; regarder le mauvais chiffre ; oublier le 0 (pair). Remédiation : revenir au partage 2 par 2 concret, insister « c'est le DERNIER chiffre qui compte », afficher 0 2 4 6 8.",
+       "bilan": "",
+       "aReprendre": "",
+       "devoirs": "",
+       "notesProchaine": "",
+       "updatedAt": 1798536337218,
+       "id": "rj04mu",
+       "disciplineId": "maths",
+       "title": "Maths — Les nombres pairs et impairs (découverte)",
+       "objectif": "Découvrir les nombres pairs et impairs : un nombre est pair s'il se range 2 par 2 sans reste ; reconnaître au chiffre des unités.",
+       "competence": "Distinguer un nombre pair d'un nombre impair ; justifier (partage en 2, chiffre des unités).",
+       "competenceRef": "Programme de mathématiques du cycle 2 — BO n° 41 du 31 octobre 2024, domaine « nombres et calculs ».",
+       "deroulement": [
+        {
+         "id": "rj04m1",
+         "label": "Le défi + découverte (jeu de tri) — 25 min",
+         "note": "« Défi : j'ai 12 gommes, je veux les partager en 2 tas égaux. Et avec 7 gommes, est-ce possible ? »\n« On essaie sur l'ardoise ou avec des jetons, puis on en parle. »\n« 12, on peut : 6 et 6, rien ne reste → c'est un nombre PAIR. »\n« 7, il reste 1 tout seul → c'est un nombre IMPAIR. »\n« Le truc : je regarde le chiffre des unités. Pair = 0, 2, 4, 6, 8 ; impair = 1, 3, 5, 7, 9. »\n« Jeu de tri projeté : pair (vert) ou impair (rouge) ? On vérifie ensemble. »"
+        },
+        {
+         "id": "rj04m2",
+         "label": "Pause active (2 min)",
+         "note": "« On se lève, petite pause active de 2 minutes avant d'écrire. »\n(vue « Pause active » ; on reprend au calme.)"
+        },
+        {
+         "id": "rj04m3",
+         "label": "Vidéo Maître Lucas + exercices — 25 min",
+         "note": "« On regarde la petite vidéo de Maître Lucas sur les nombres pairs et impairs. »\n« Qu'est-ce qu'on retient ? » (pair = 2 par 2 sans reste ; on regarde les unités)\n« On colle la leçon dans le cahier rouge. »\n« Puis chacun sa fiche : CE1, je reconnais ; CE2, jusqu'à 100 + un problème. »\n« Si j'ai fini, je m'entraîne à dire si un grand nombre est pair ou impair. »\n(je lance la vidéo (bibliothèque Maître Lucas, « pairs et impairs ») ; je corrige au fil de l'eau.)"
+        }
+       ],
+       "materiel": "Diaporama « pairs et impairs » (défi + jeu de tri). Vidéo Maître Lucas (bibliothèque, « pairs et impairs »). Leçon à coller (cahier rouge). Fiches CE1/CE2. Jetons/ardoise pour la manipulation.",
+       "differenciation": "CE1 : nombres jusqu'à 20, manipulation de jetons, repérage des unités. CE2 : jusqu'à 100, tri en tableau, petit problème (partage 2 par 2). Élève fragile : jetons pour montrer le reste, file numérique colorée (pairs en vert)."
+      }
+     ]
+    },
+    {
+     "id": "slot-20270104-6",
+     "disciplineId": "cantine",
+     "start": "11:30",
+     "end": "13:30",
+     "activities": [
+      {
+       "niveaux": [
+        "classe"
+       ],
+       "progPeriode": "P3",
+       "progDomaine": "",
+       "progSequence": "",
+       "progSeance": "",
+       "progRef": "",
+       "organisation": [],
+       "roleEnseignant": [],
+       "video": "",
+       "depassement": "",
+       "correction": "",
+       "obstacles": "",
+       "bilan": "",
+       "aReprendre": "",
+       "devoirs": "",
+       "notesProchaine": "",
+       "updatedAt": 1798536337218,
+       "id": "rj04rep",
+       "disciplineId": "cantine",
+       "title": "Pause méridienne",
+       "deroulement": []
+      }
+     ]
+    },
+    {
+     "id": "slot-20270104-7",
+     "disciplineId": "francais",
+     "start": "13:30",
+     "end": "14:00",
+     "activities": [
+      {
+       "niveaux": [
+        "classe"
+       ],
+       "progPeriode": "P3",
+       "progDomaine": "Lecture",
+       "progSequence": "Rallye lecture",
+       "progSeance": "Compréhension (atelier)",
+       "progRef": "",
+       "organisation": [
+        "individuel",
+        "groupe"
+       ],
+       "roleEnseignant": [
+        "étayage"
+       ],
+       "video": "",
+       "depassement": "",
+       "correction": "",
+       "obstacles": "Erreurs fréquentes : répondre sans retourner au texte ; recopier une phrase entière au hasard. Remédiation : exiger de montrer où c'est écrit, surligner l'indice, reformuler la question.",
+       "bilan": "",
+       "aReprendre": "",
+       "devoirs": "",
+       "notesProchaine": "",
+       "updatedAt": 1798536337218,
+       "id": "rj04lect",
+       "disciplineId": "francais",
+       "title": "Lecture — Rallye lecture (atelier différencié CE1 / CE2)",
+       "objectif": "Lire un court texte et répondre à un questionnaire de compréhension, en autonomie, avec autocorrection ; atelier différencié par niveau.",
+       "competence": "Comprendre un texte lu seul ; prélever des informations pour répondre.",
+       "competenceRef": "Programme de français du cycle 2 — BO n° 41 du 31 octobre 2024, domaine « lecture et compréhension de l'écrit ».",
+       "deroulement": [
+        {
+         "id": "rj04l1",
+         "label": "Je lance les deux groupes — 5 min",
+         "note": "« On fait un rallye lecture : chacun lit un texte et répond aux questions. »\n« Les CE1 ont « Le petit renard », les CE2 « Le bonhomme de neige ». »\n« Je lis le texte dans ma tête, puis je réponds en retournant au texte pour vérifier. »\n« Quand j'ai fini, je me corrige avec les réponses au bas de la fiche et je note mon score. »\n« On travaille en silence, c'est un moment de lecture. »\n(je lance les CE2 en autonomie, puis je m'installe un moment avec les CE1 lecteurs plus fragiles.)"
+        },
+        {
+         "id": "rj04l2",
+         "label": "Je lis et je réponds — 20 min",
+         "note": "« Je prends mon temps : relire le texte aide à répondre. »\n« Pour chaque réponse, je retourne voir dans le texte où c'est écrit. »\n« J'écris des réponses courtes mais complètes (CE2 : des phrases). »\n« Si un mot est difficile, je le relis en syllabes et je continue. »\n« Quand j'ai terminé et corrigé, je peux prendre un livre du coin lecture. »\n(j'aide le groupe CE1 à prélever l'information ; je vérifie l'autocorrection des CE2.)"
+        },
+        {
+         "id": "rj04l3",
+         "label": "Bilan — 5 min",
+         "note": "« De quoi parlait ton texte ? Qui sont les personnages ? »\n« Qu'est-ce qui était difficile dans les questions ? »\n« On range sa fiche de rallye et on note son score. »\n« Bravo, vous avez tous lu et compris une histoire ! »\n« La prochaine fois, on changera de texte. »\n(je relève les fiches pour suivre les progrès.)"
+        }
+       ],
+       "materiel": "Fiches rallye lecture CE1 (« Le petit renard ») et CE2 (« Le bonhomme de neige ») — texte + questions + corrigé pour l'autocorrection. Coin lecture pour les rapides.",
+       "differenciation": "CE1 : texte court, questions à réponse localisée + dessin. CE2 : texte plus long, questions d'inférence et réponses rédigées. Élève fragile : lecture accompagnée, questions lues avec lui."
+      }
+     ]
+    },
+    {
+     "id": "slot-20270104-8",
+     "disciplineId": "anglais",
+     "start": "14:00",
+     "end": "14:30",
+     "activities": [
+      {
+       "niveaux": [
+        "classe"
+       ],
+       "progPeriode": "P3",
+       "progDomaine": "Anglais",
+       "progSequence": "The feelings",
+       "progSeance": "Séance 1 — découverte",
+       "progRef": "",
+       "organisation": [
+        "collectif"
+       ],
+       "roleEnseignant": [
+        "modèle",
+        "meneur de jeu"
+       ],
+       "video": "",
+       "depassement": "",
+       "correction": "",
+       "obstacles": "Erreurs fréquentes : confondre happy/hungry (sons proches). Remédiation : associer un geste à chaque mot, exagérer la prononciation, répéter souvent.",
+       "bilan": "",
+       "aReprendre": "",
+       "devoirs": "",
+       "notesProchaine": "",
+       "updatedAt": 1798536337218,
+       "id": "rj04ang",
+       "disciplineId": "anglais",
+       "title": "Anglais — The feelings (P3, séquence 1)",
+       "objectif": "Découvrir et dire quelques émotions en anglais : happy, angry, sleepy, hungry ; comprendre « How do you feel? ».",
+       "competence": "Comprendre et utiliser un lexique simple des émotions à l'oral ; répondre à une question rituelle.",
+       "competenceRef": "Programme de langue vivante (anglais) du cycle 2 — comprendre et s'exprimer à l'oral (lexique, consignes simples).",
+       "deroulement": [
+        {
+         "id": "rj04a1",
+         "label": "Découverte des mots — 12 min",
+         "note": "« Today, we learn the feelings! Comment on se sent. »\n« Je montre une image et je dis le mot : happy 😃… vous répétez : happy! »\n« Angry 😠, sleepy 😴, hungry 🍽️ — on répète chaque mot plusieurs fois. »\n« J'écoute bien la prononciation et je mime le feeling en même temps. »\n« How do you feel? I am happy! À vous : I am… »\n(flashcards projetées ; répétition chorale puis individuelle, toujours avec le geste.)"
+        },
+        {
+         "id": "rj04a2",
+         "label": "On joue : le mime — 13 min",
+         "note": "« Un élève vient mimer un feeling, les autres devinent : Are you happy? Are you hungry? »\n« On répond : Yes, I am! ou No, I'm not. »\n« On fait aussi « Simon says » : Simon says, be angry! »\n« Chacun dit comment il se sent aujourd'hui : I am… »\n« Bravo! Very good! On a appris 4 feelings. »\n(jeu oral, beaucoup de participation ; on valorise l'essai, pas la perfection.)"
+        }
+       ],
+       "materiel": "Diaporama « The feelings » (flashcards + prononciation + jeu de mime) à projeter. Cahier violet (anglais) pour coller les flashcards plus tard.",
+       "differenciation": "Tous à l'oral. CE2 : on vise la phrase complète « I am… » et la question « Are you…? ». CE1 : le mot seul suffit. Élève timide : rôle de « juge » qui valide les réponses."
+      }
+     ]
+    },
+    {
+     "id": "slot-20270104-9",
+     "disciplineId": "eps",
+     "start": "14:30",
+     "end": "15:10",
+     "activities": [
+      {
+       "niveaux": [
+        "classe"
+       ],
+       "progPeriode": "P3",
+       "progDomaine": "Coopérer et s'opposer",
+       "progSequence": "Jeux collectifs",
+       "progSeance": "Nouveaux jeux + arbitrage",
+       "progRef": "",
+       "organisation": [
+        "collectif"
+       ],
+       "roleEnseignant": [
+        "meneur de jeu",
+        "sécurité"
+       ],
+       "video": "",
+       "depassement": "",
+       "correction": "",
+       "obstacles": "Erreurs fréquentes : contester l'arbitre, se bousculer, sortir du terrain. Remédiation : rappeler qu'on respecte l'arbitre, re-matérialiser les limites, arrêter 10 s pour recadrer.",
+       "bilan": "",
+       "aReprendre": "",
+       "devoirs": "",
+       "notesProchaine": "",
+       "updatedAt": 1798536337218,
+       "id": "rj04eps",
+       "disciplineId": "eps",
+       "title": "EPS — Jeux collectifs : le béret / poule-renard-vipère (avec arbitrage)",
+       "objectif": "Coopérer et s'opposer dans de nouveaux jeux de cour ; courir, réagir, respecter les règles ; tenir un rôle d'arbitre.",
+       "competence": "Coopérer et s'opposer ; adapter ses déplacements ; arbitrer (observer, compter, faire respecter la règle).",
+       "competenceRef": "Programme d'EPS du cycle 2 (2018/2020) — champ « coopérer et s'opposer ».",
+       "deroulement": [
+        {
+         "id": "rj04e1",
+         "label": "Échauffement — 7 min",
+         "note": "« On va dans la cour ; on commence par trotter et réveiller le corps. »\n« Montées de genoux, petites accélérations, changements de direction. »\n« On rappelle la sécurité : on touche doucement, on ne pousse pas. »\n« On délimite le terrain avec les plots. »\n« Au sifflet, on s'arrête net : on teste le signal. »\n(j'explique qu'aujourd'hui, on change de jeu et il y aura des arbitres élèves.)"
+        },
+        {
+         "id": "rj04e2",
+         "label": "Le jeu + arbitrage — 25 min",
+         "note": "« Aujourd'hui : le béret (ou poule-renard-vipère). Je vous explique la règle. »\n« À chaque manche, un élève est ARBITRE : il surveille les touches et annonce le point. »\n« On écoute l'arbitre, on accepte sa décision, on ne discute pas. »\n« On joue plusieurs manches et on change l'arbitre à chaque fois. »\n« On encourage son équipe sans se moquer des autres. »\n(je lance le jeu, je supervise la sécurité ; l'arbitrage tourne pour que chacun essaie.)"
+        },
+        {
+         "id": "rj04e3",
+         "label": "Variables + retour au calme — 8 min",
+         "note": "« On corse un peu : on change une règle (couloir, nombre de chasseurs, déplacement imposé). »\n« Dernière manche, puis on s'arrête. »\n« Qu'est-ce qui était plus facile avec un arbitre ? »\n« On marche doucement pour faire redescendre le cœur, on respire. »\n« On range les plots et les dossards, on va boire et se laver les mains. »\n(retour au calme obligatoire ; bilan oral sur le rôle d'arbitre.)"
+        }
+       ],
+       "materiel": "Fiche EPS « Le béret » et « Poule, renard, vipère » (schéma de terrain, rôles d'arbitres, sécurité, variables). Plots, dossards, un foulard (béret).",
+       "differenciation": "Rôles adaptés : un élève fatigué/à besoins devient arbitre ou compteur de points. Variables pour ajuster la difficulté (distances, nombre de chasseurs). On n'enlève jamais un élève du jeu."
+      }
+     ]
+    },
+    {
+     "id": "slot-20270104-10",
+     "disciplineId": "recreation",
+     "start": "15:10",
+     "end": "15:40",
+     "activities": [
+      {
+       "niveaux": [
+        "classe"
+       ],
+       "progPeriode": "P3",
+       "progDomaine": "",
+       "progSequence": "",
+       "progSeance": "",
+       "progRef": "",
+       "organisation": [],
+       "roleEnseignant": [],
+       "video": "",
+       "depassement": "",
+       "correction": "",
+       "obstacles": "",
+       "bilan": "",
+       "aReprendre": "",
+       "devoirs": "",
+       "notesProchaine": "",
+       "updatedAt": 1798536337218,
+       "id": "rj04rec2",
+       "disciplineId": "recreation",
+       "title": "Récréation",
+       "deroulement": []
+      }
+     ]
+    },
+    {
+     "id": "slot-20270104-11",
+     "disciplineId": "autre",
+     "start": "15:40",
+     "end": "16:00",
+     "activities": [
+      {
+       "niveaux": [
+        "classe"
+       ],
+       "progPeriode": "P3",
+       "progDomaine": "Vie de classe",
+       "progSequence": "Rituels",
+       "progSeance": "",
+       "progRef": "",
+       "organisation": [
+        "collectif"
+       ],
+       "roleEnseignant": [
+        "étayage"
+       ],
+       "video": "",
+       "depassement": "",
+       "correction": "",
+       "obstacles": "",
+       "bilan": "",
+       "aReprendre": "",
+       "devoirs": "",
+       "notesProchaine": "",
+       "updatedAt": 1798536337218,
+       "id": "rj04net",
+       "disciplineId": "autre",
+       "title": "Nettoyage et rangement de la classe",
+       "objectif": "Prendre soin du matériel et de l'espace collectif ; ranger sa place et les espaces communs.",
+       "competence": "Participer à l'entretien de l'espace de vie ; coopérer.",
+       "competenceRef": "Transversal — autonomie, vie collective (EMC : la responsabilité, le soin du matériel commun).",
+       "deroulement": [
+        {
+         "id": "rj04n1",
+         "label": "On range la classe — 10 min",
+         "note": "« On prend 10 minutes pour remettre la classe en ordre après les vacances. »\n« Chacun range sa table, son casier, et met ses affaires à leur place. »\n« Les responsables du jour s'occupent des bacs de matériel et du coin lecture. »\n« On ramasse ce qui traîne par terre, on aligne les chaises. »\n« Merci : une classe bien rangée, c'est plus agréable pour travailler. »\n(on en profite pour trier les classeurs si besoin.)"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "slot-20270104-12",
+     "disciplineId": "qlm",
+     "start": "16:00",
+     "end": "16:30",
+     "activities": [
+      {
+       "niveaux": [
+        "classe"
+       ],
+       "progPeriode": "P3",
+       "progDomaine": "Géographie / Autour du monde",
+       "progSequence": "Le pays du jour — Asie",
+       "progSeance": "",
+       "progRef": "",
+       "organisation": [
+        "collectif"
+       ],
+       "roleEnseignant": [
+        "étayage"
+       ],
+       "video": "",
+       "depassement": "",
+       "correction": "",
+       "obstacles": "",
+       "bilan": "",
+       "aReprendre": "",
+       "devoirs": "",
+       "notesProchaine": "",
+       "updatedAt": 1798536337218,
+       "id": "rj04pays",
+       "disciplineId": "qlm",
+       "title": "Le pays du jour — Le Japon (on attaque l'Asie)",
+       "objectif": "Lancer le continent Asie dans le projet « Autour du monde » : découvrir le Japon (situer, culture, monument), à projeter.",
+       "competence": "Se repérer dans l'espace (du proche au lointain) ; situer un pays par rapport à la France.",
+       "competenceRef": "Questionner le monde — l'espace. Fil transversal « Autour du monde ».",
+       "deroulement": [
+        {
+         "id": "rj04p1",
+         "label": "Je découvre le Japon — 15 min",
+         "note": "« Nouveau continent : on quitte l'Afrique, on part en ASIE ! Premier pays : le Japon. »\n« On ouvre le projet « Autour du monde », on regarde les photos du Japon. »\n« Le Japon est très loin à l'est, fait d'îles ; sa capitale est Tokyo. »\n« On y mange des sushis, on se salue en s'inclinant, le mont Fuji est un volcan célèbre. »\n« On lit la carte d'identité et la petite dictée du pays. »\n« On regardera la vidéo et on collera les affiches du Japon. »\n(je projette depuis l'onglet Projets → Asie → Japon ; affiches à coller : PDF fourni.)"
+        }
+       ],
+       "materiel": "Onglet Projets → « Autour du monde » → Asie → Japon (diaporama, carte d'identité, dictée, vidéo). Affiches du Japon à coller : PDF fourni."
+      }
+     ]
+    }
+   ]
   }
  ],
  "templates": [],

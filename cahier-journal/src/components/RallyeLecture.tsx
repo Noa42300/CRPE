@@ -1,0 +1,81 @@
+/**
+ * Rallye lecture — fiches « texte + questions » (compréhension), CE1 et CE2.
+ * Textes ORIGINAUX (libres de droits). Autocorrection : le corrigé est en bas,
+ * en petit (le maître le découpe ou le cache). Atelier différencié : CE1 d'un
+ * côté, CE2 de l'autre.
+ */
+const FR = "#1d4ed8";
+const CURSIVE = "'Caveat','Comic Neue',cursive";
+const CONSIGNE = "'Aptos','Inter','Segoe UI',system-ui,sans-serif";
+
+function Cadre({ children }: { children: React.ReactNode }) {
+  return <div className="fiche-a4" style={{ background: "#fff", color: "#111", boxSizing: "border-box", padding: "7mm", fontFamily: "'Lexend','Nunito',system-ui,sans-serif" }}>
+    <div style={{ border: "2.5px solid #111", borderRadius: "2mm", padding: "5mm 6mm", minHeight: "283mm", boxSizing: "border-box" }}>{children}</div>
+  </div>;
+}
+function Entete({ titre, sous }: { titre: string; sous: string }) {
+  return <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", borderBottom: "2px solid #111", paddingBottom: "2mm", marginBottom: "3mm" }}>
+    <h1 style={{ fontSize: "24px", margin: 0, fontWeight: 700, fontFamily: CURSIVE, color: FR }}>🏁 {titre}</h1>
+    <span style={{ fontSize: "11px", fontWeight: 700, fontFamily: CONSIGNE }}>{sous} · Prénom : ............ Score : …/…</span>
+  </div>;
+}
+function Texte({ children }: { children: React.ReactNode }) {
+  return <div style={{ border: "1.5px solid #cbd5e1", borderRadius: "3mm", background: "#f8fafc", padding: "4mm 5mm", fontSize: "16px", lineHeight: 1.7, fontFamily: CURSIVE }}>{children}</div>;
+}
+function Q({ n, children, lignes = 1 }: { n: number; children: React.ReactNode; lignes?: number }) {
+  return <div style={{ marginTop: "3mm" }}>
+    <div style={{ fontSize: "13px", fontWeight: 700, fontFamily: CONSIGNE }}><span style={{ color: FR }}>{n}.</span> {children}</div>
+    {Array.from({ length: lignes }).map((_, i) => <div key={i} style={{ borderBottom: "1.6px solid #9aa4b2", height: "7mm", marginTop: "1.5mm" }} />)}
+  </div>;
+}
+function Corrige({ children }: { children: React.ReactNode }) {
+  return <div style={{ marginTop: "4mm", borderTop: "1px dashed #94a3b8", paddingTop: "2mm", fontSize: "10px", color: "#94a3b8", fontFamily: CONSIGNE }}>
+    ✂ <b>Réponses (maître / autocorrection)</b> : {children}
+  </div>;
+}
+
+export function RallyeLectureCE1() {
+  return (
+    <Cadre>
+      <Entete titre="Rallye lecture" sous="CE1" />
+      <div style={{ fontSize: "14px", fontWeight: 800, fontFamily: CONSIGNE, marginBottom: "1.5mm" }}>Le petit renard — <span style={{ fontWeight: 600 }}>Je lis, puis je réponds.</span></div>
+      <Texte>
+        C'est l'hiver dans la forêt. Un petit renard roux a très faim. Il cherche à manger sous la neige.
+        Soudain, il voit un lapin blanc qui court entre les arbres. Le renard le suit, mais le lapin se cache
+        vite dans un trou. Fatigué et un peu triste, le renard rentre dans sa tanière et s'endort au chaud.
+      </Texte>
+      <Q n={1}>En quelle saison se passe l'histoire ? &nbsp; (l'été / l'hiver / le printemps)</Q>
+      <Q n={2}>De quelle couleur est le renard ?</Q>
+      <Q n={3}>Pourquoi le renard cherche-t-il à manger ?</Q>
+      <Q n={4}>Qui court entre les arbres ?</Q>
+      <Q n={5}>Où le renard s'endort-il à la fin ?</Q>
+      <Q n={6} lignes={2}>Dessine le renard dans la neige (ou écris ce qu'il ressent).</Q>
+      <Corrige>1. l'hiver · 2. roux · 3. il a faim · 4. un lapin blanc · 5. dans sa tanière · 6. (réponse libre)</Corrige>
+    </Cadre>
+  );
+}
+
+export function RallyeLectureCE2() {
+  return (
+    <Cadre>
+      <Entete titre="Rallye lecture" sous="CE2" />
+      <div style={{ fontSize: "14px", fontWeight: 800, fontFamily: CONSIGNE, marginBottom: "1.5mm" }}>Le bonhomme de neige — <span style={{ fontWeight: 600 }}>Je lis, puis je réponds (en faisant des phrases).</span></div>
+      <Texte>
+        Ce matin-là, une grosse tempête de neige avait recouvert tout le village. Camille et son frère Noah
+        décidèrent de construire le plus grand bonhomme de neige du quartier. Ils roulèrent trois énormes
+        boules et les empilèrent l'une sur l'autre. Pour le visage, ils trouvèrent deux boutons noirs et une
+        longue carotte orange. Mais quand ils cherchèrent une écharpe, ils n'en trouvèrent aucune. Noah courut
+        jusqu'à la maison et revint avec la vieille écharpe rouge de leur grand-père. Le bonhomme était enfin
+        terminé ! Très fiers d'eux, les enfants rentrèrent boire un chocolat chaud, les joues toutes rouges de froid.
+      </Texte>
+      <Q n={1}>Quel temps fait-il ce matin-là ?</Q>
+      <Q n={2}>Comment s'appellent les deux enfants ?</Q>
+      <Q n={3}>Que décident-ils de faire ?</Q>
+      <Q n={4}>Combien de boules de neige roulent-ils ?</Q>
+      <Q n={5}>Qu'utilisent-ils pour faire le visage ?</Q>
+      <Q n={6}>À qui appartient l'écharpe rouge ?</Q>
+      <Q n={7} lignes={2}>À la fin, pourquoi les enfants sont-ils fiers ? Explique.</Q>
+      <Corrige>1. une (grosse) tempête de neige · 2. Camille et Noah · 3. construire le plus grand bonhomme de neige · 4. trois · 5. deux boutons noirs et une carotte · 6. au grand-père · 7. (ils ont réussi / terminé leur grand bonhomme)</Corrige>
+    </Cadre>
+  );
+}

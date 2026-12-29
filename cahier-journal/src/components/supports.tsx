@@ -26,7 +26,11 @@ import { CleopatreDiapo, CleopatreLecon, CleopatreExos } from "./EgypteCleopatre
 import { HieroglyphesDiapo, HieroglyphesLecon, FicheHieroPrenom } from "./Hieroglyphes";
 import { ProductionEcritEgypte } from "./ProductionEcritEgypte";
 import { PaysagesDiapo, PaysagesLecon, PaysagesExos } from "./PaysagesFrance";
-import { EpsSportCo6v6, EpsEpervier } from "./EpsTerrainSupport";
+import { EpsSportCo6v6, EpsEpervier, EpsBeret, EpsPouleRenardVipere } from "./EpsTerrainSupport";
+import { ProblemeDuJour } from "./RituelProblemeJour";
+import { PairsImpairsDiapo, PairsImpairsLecon, FichePairsImpairsCE1, FichePairsImpairsCE2 } from "./NombresPairsImpairs";
+import { FeelingsDiapo } from "./AnglaisFeelings";
+import { RallyeLectureCE1, RallyeLectureCE2 } from "./RallyeLecture";
 import { LireCarteLecon, FicheLireCarte } from "./GeoLireCarte";
 import { MotsFlashSportDiapo, DicteeSportFiche } from "./DicteeFlash";
 import { NombresLettresDiapo, NombresLettresLecon, NombresRef0a100, NombresLettresExosL, NombresLettresExosM } from "./NombresEnLettres";
@@ -1500,6 +1504,41 @@ export function supportsForActivity(activityId: string): SupportFourni[] {
       ];
     case "l14pays":
       return []; // Le pays du jour se projette depuis l'onglet Projets (Autour du monde — Afrique).
+
+    /* ===================== RENTRÉE P3 — Lundi 4 janvier ===================== */
+    case "rj04rit":
+      return [
+        { key: "prob-rituel", label: "Rituel — Le problème du jour (à projeter + recopier dans le cahier gris)", node: <ProblemeDuJour /> },
+      ];
+    case "rj04fr":
+      return [
+        { key: "adj-jeu1", label: "Adjectif — Jeu de cartes « Qui est-ce ? » (étiquettes animaux à décrire)", node: <JeuAdjectifsAnimaux /> },
+        { key: "adj-ce1", label: "Adjectif — Fiche CE1 (si besoin, pour ceux qui veulent s'entraîner)", node: <FicheAdjectifCE1 /> },
+        { key: "adj-ce2", label: "Adjectif — Fiche CE2 (accord · si besoin)", node: <FicheAdjectifCE2 /> },
+      ];
+    case "rj04mu":
+      return [
+        { key: "pi-diapo", label: "Pairs & impairs — Diaporama (défi + découverte + jeu de tri)", node: <PairsImpairsDiapo /> },
+        { key: "pi-lecon", label: "Pairs & impairs — Leçon à coller (cahier rouge)", node: <PairsImpairsLecon /> },
+        { key: "pi-ce1", label: "Pairs & impairs — Fiche CE1", node: <FichePairsImpairsCE1 /> },
+        { key: "pi-ce2", label: "Pairs & impairs — Fiche CE2 (jusqu'à 100 + problème)", node: <FichePairsImpairsCE2 /> },
+      ];
+    case "rj04lect":
+      return [
+        { key: "rallye-ce1", label: "Rallye lecture CE1 — « Le petit renard » (texte + questions + corrigé)", node: <RallyeLectureCE1 /> },
+        { key: "rallye-ce2", label: "Rallye lecture CE2 — « Le bonhomme de neige » (texte + questions + corrigé)", node: <RallyeLectureCE2 /> },
+      ];
+    case "rj04ang":
+      return [
+        { key: "feelings-diapo", label: "English — The feelings (happy/angry/sleepy/hungry) à projeter", node: <FeelingsDiapo /> },
+      ];
+    case "rj04eps":
+      return [
+        { key: "eps-beret", label: "EPS — Le béret (course & opposition, avec arbitrage + variables)", node: <EpsBeret /> },
+        { key: "eps-prv", label: "EPS — Poule, renard, vipère (coopérer/s'opposer, avec arbitrage)", node: <EpsPouleRenardVipere /> },
+      ];
+    case "rj04pays":
+      return []; // Pays du jour = Japon → onglet Projets (Autour du monde → Asie). Affiches : PDF fourni.
     case "m08hist":
       return [
         { key: "cleo-diapo", label: "Cléopâtre — Diaporama (vraies images : buste, Jules César…)", node: <CleopatreDiapo /> },

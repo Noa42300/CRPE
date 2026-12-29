@@ -367,3 +367,55 @@ export function EpsEpervier() {
     affective: ["Pas d'élimination : touché = on change de rôle, on continue de jouer.", "On encourage, on ne se moque pas de celui qui est pris.", "Les éperviers changent à chaque partie.", "On valorise l'esquive et l'effort, pas seulement « gagner »."],
   });
 }
+
+/** EPS — Le béret (2 équipes, courir/s'opposer, avec ARBITRAGE par un élève). */
+export function EpsBeret() {
+  return EpsTerrainSupport({
+    variant: "epervier",
+    titre: "EPS — Le béret (course & opposition, avec arbitrage)",
+    sousTitre: "Sports collectifs — courir vite, réagir à un signal, respecter la règle (dans la cour)",
+    dispositif: [
+      "2 équipes face à face, derrière leur ligne, à ~10 m l'une de l'autre. Un objet (le « béret » : foulard/plot) au milieu.",
+      "Chaque joueur reçoit un NUMÉRO ; les deux équipes ont les mêmes numéros.",
+      "Le meneur appelle un numéro : les deux joueurs portant ce numéro courent vers le béret.",
+      "On attrape le béret et on revient derrière SA ligne sans se faire toucher → 1 point ; si on est touché avec le béret → le point va à l'autre.",
+      "Un ÉLÈVE ARBITRE par manche : il donne le béret, surveille les touches et annonce le point (on tourne les arbitres).",
+    ],
+    variables: [
+      "Appeler DEUX numéros à la fois (jeu à 2 contre 2 : coopérer pour récupérer le béret).",
+      "Varier le DÉPLACEMENT d'aller (à cloche-pied, en pas chassés) — le retour se fait en courant.",
+      "Départ assis / dos tourné / allongé : travaille la réaction au signal.",
+      "Rapprocher ou éloigner les lignes selon la fatigue.",
+      "Numéros « secrets » (opérations) : le meneur dit « 3 + 2 », c'est le numéro 5 qui part (lien calcul mental).",
+    ],
+    active: ["Échauffement : course, démarrages, changements d'appui.", "On court dans son couloir, on ne se bouscule pas au moment de saisir le béret.", "On touche dans le dos, sans pousser.", "Signal d'arrêt unique testé avant ; gourde à portée."],
+    passive: ["Terrain dégagé, lignes et béret bien visibles (plots/foulards).", "Espace suffisant entre les deux équipes.", "Pas d'obstacle ni de mur derrière les lignes.", "Un seul duel à la fois quand on débute."],
+    affective: ["Équipes équilibrées ; tout le monde a un numéro et joue.", "Le rôle d'arbitre tourne (chacun arbitre une manche).", "On encourage son équipe sans se moquer des adversaires.", "On rejoue vite : pas de longue attente."],
+  });
+}
+
+/** EPS — Poule, renard, vipère (3 équipes, coopérer/s'opposer, avec arbitrage). */
+export function EpsPouleRenardVipere() {
+  return EpsTerrainSupport({
+    variant: "epervier",
+    titre: "EPS — Poule, renard, vipère (coopérer & s'opposer, avec arbitrage)",
+    sousTitre: "Sports collectifs — stratégie d'équipe, poursuite, délivrance (dans la cour)",
+    dispositif: [
+      "3 équipes (dossards de 3 couleurs), chacune sa « maison » (zone) aux 3 coins du terrain, et une « prison » à côté.",
+      "Règle du plus fort : la POULE attrape la vipère · la VIPÈRE attrape le renard · le RENARD attrape la poule (comme pierre-feuille-ciseaux).",
+      "On sort chasser : si on touche un adversaire qu'on « mange », il va dans notre prison.",
+      "Un prisonnier est DÉLIVRÉ si un coéquipier vient le toucher (coopération).",
+      "L'équipe gagnante est celle qui a fait le plus de prisonniers au signal. Un ÉLÈVE ARBITRE par équipe surveille sa prison et compte (on tourne).",
+    ],
+    variables: [
+      "Agrandir / rétrécir le terrain selon l'énergie.",
+      "Interdire de rester dans sa maison plus de 10 s (on est obligé de chasser).",
+      "Zone de délivrance protégée (on ne peut pas y toucher les prisonniers).",
+      "Changer les rôles des équipes à chaque manche (chacun devient tour à tour poule, renard, vipère).",
+      "Déplacement imposé sur une zone (pas chassés) pour varier la motricité.",
+    ],
+    active: ["Rappeler la règle du plus fort AVANT de jouer (on la refait dire par un élève).", "On touche doucement dans le dos, on ne pousse pas, on n'attrape pas les dossards.", "Signal d'arrêt unique ; on s'arrête net au sifflet.", "Pauses et hydratation entre les manches."],
+    passive: ["3 maisons et 3 prisons bien délimitées aux plots, loin des murs.", "Terrain dégagé, sol non glissant.", "Dossards de couleurs bien distinctes.", "Effectif équilibré entre les 3 équipes."],
+    affective: ["Chaque équipe a un arbitre (le rôle tourne à chaque manche).", "Pas d'élimination : on est délivré, on revient jouer.", "On valorise la coopération (aller délivrer) autant que l'attaque.", "On félicite les trois équipes à la fin."],
+  });
+}
