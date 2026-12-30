@@ -45,6 +45,7 @@ import { QuizOperations } from "./QuizOperations";
 import { DossierAutonomieCE1 } from "./DossierAutonomieCE1";
 import { FormesPhrasesDiapo, FormesPhrasesLecon, FormesPhrasesDecouverte, FicheFormesCE1, FicheFormesCE2, FicheRevisionTypesFormesCE1, FicheRevisionTypesFormesCE2, EvalTypesFormesCE1, EvalTypesFormesCE2 } from "./FormesDePhrases";
 import { AdjectifDiapo, AdjectifDecouverte, AdjectifLecon, FicheAdjectifCE1, FicheAdjectifCE2, EvalAdjectifCE1, EvalAdjectifCE2 } from "./Adjectif";
+import { JeuAdjectifsContraires, JeuAdjectifsAccord, AutocorrectionAdjectifs } from "./JeuxAdjectifs";
 import { NumerationDiapo, NumerationLecon, FicheNumerationCE1, FicheNumerationCE2, SuiteNombresDiapo, SuiteNombresLecon, SuiteNombresLeconX2, FicheSuiteCE1, FicheSuiteCE2, EvalCollectionCE1, EvalCollectionCE2, AtelierEchanges } from "./Numeration";
 import { EvalLettresCE1, EvalLettresCE2 } from "./EvalEcritureLettres";
 import { GeoVillesDiapo, GeoVillesLecon, GeoVillesExos, CarteVillesAApprendre, CarteVillesMuetteFiche, EvalVillesMersFiche } from "./GeoVillesFrance";
@@ -1512,8 +1513,11 @@ export function supportsForActivity(activityId: string): SupportFourni[] {
       ];
     case "rj04fr":
       return [
-        { key: "adj-jeu1", label: "Adjectif — Jeu de cartes « Qui est-ce ? » (étiquettes animaux à décrire)", node: <JeuAdjectifsAnimaux /> },
-        { key: "adj-ce1", label: "Adjectif — Fiche CE1 (si besoin, pour ceux qui veulent s'entraîner)", node: <FicheAdjectifCE1 /> },
+        { key: "adj-jeu1-cartes", label: "Jeu 1 — Les contraires (grosses étiquettes à découper, 2/page)", node: <JeuAdjectifsContraires /> },
+        { key: "adj-jeu2-cartes", label: "Jeu 2 — Le bon accord (étiquettes noms + adjectifs à découper)", node: <JeuAdjectifsAccord /> },
+        { key: "adj-autocorr", label: "Autocorrection — les 2 jeux (coin autocorrection)", node: <AutocorrectionAdjectifs /> },
+        { key: "adj-jeu-quiestce", label: "Bonus rapides — Jeu « Qui est-ce ? » (étiquettes animaux à décrire)", node: <JeuAdjectifsAnimaux /> },
+        { key: "adj-ce1", label: "Adjectif — Fiche CE1 (si besoin, pour s'entraîner)", node: <FicheAdjectifCE1 /> },
         { key: "adj-ce2", label: "Adjectif — Fiche CE2 (accord · si besoin)", node: <FicheAdjectifCE2 /> },
       ];
     case "rj04mu":
