@@ -27,7 +27,6 @@ import { HieroglyphesDiapo, HieroglyphesLecon, FicheHieroPrenom } from "./Hierog
 import { ProductionEcritEgypte } from "./ProductionEcritEgypte";
 import { PaysagesDiapo, PaysagesLecon, PaysagesExos } from "./PaysagesFrance";
 import { EpsSportCo6v6, EpsEpervier, EpsBeret, EpsPouleRenardVipere, EpsChatGlace } from "./EpsTerrainSupport";
-import { ProblemeDuJour } from "./RituelProblemeJour";
 import { PairsImpairsDiapo, PairsImpairsLecon, FichePairsImpairsCE1, FichePairsImpairsCE2 } from "./NombresPairsImpairs";
 import { FeelingsDiapo, FeelingsLecon, FeelingsJeu } from "./AnglaisFeelings";
 import { RallyeLectureCE1, RallyeLectureCE2 } from "./RallyeLecture";
@@ -47,6 +46,8 @@ import { FormesPhrasesDiapo, FormesPhrasesLecon, FormesPhrasesDecouverte, FicheF
 import { AdjectifDiapo, AdjectifDecouverte, AdjectifLecon, FicheAdjectifCE1, FicheAdjectifCE2, EvalAdjectifCE1, EvalAdjectifCE2 } from "./Adjectif";
 import { JeuAdjectifsContraires, JeuAdjectifsAccord, AutocorrectionAdjectifs } from "./JeuxAdjectifs";
 import { PauseActiveBouge } from "./PauseActiveBouge";
+import { CalculMentalDiapo, FicheCalculMentalCE1, FicheCalculMentalCE2 } from "./CalculMentalP3";
+import { ProblemesConcretsDiapo } from "./ProblemesConcretsP3";
 import { NumerationDiapo, NumerationLecon, FicheNumerationCE1, FicheNumerationCE2, SuiteNombresDiapo, SuiteNombresLecon, SuiteNombresLeconX2, FicheSuiteCE1, FicheSuiteCE2, EvalCollectionCE1, EvalCollectionCE2, AtelierEchanges } from "./Numeration";
 import { EvalLettresCE1, EvalLettresCE2 } from "./EvalEcritureLettres";
 import { GeoVillesDiapo, GeoVillesLecon, GeoVillesExos, CarteVillesAApprendre, CarteVillesMuetteFiche, EvalVillesMersFiche } from "./GeoVillesFrance";
@@ -1514,7 +1515,7 @@ export function supportsForActivity(activityId: string): SupportFourni[] {
     /* ===================== RENTRÉE P3 — Lundi 4 janvier ===================== */
     case "rj04rit":
       return [
-        { key: "prob-rituel", label: "Rituel — Le problème du jour (à projeter + recopier dans le cahier gris)", node: <ProblemeDuJour /> },
+        { key: "prob-concrets", label: "Rituel — Le problème du jour (contextes concrets + techniques) à projeter", node: <ProblemesConcretsDiapo /> },
       ];
     case "rj04fr":
       return [
@@ -1554,7 +1555,9 @@ export function supportsForActivity(activityId: string): SupportFourni[] {
     /* ===================== RENTRÉE P3 — Mardi 5 janvier ===================== */
     case "rj05rit":
       return [
-        { key: "prob-rituel-m", label: "Rituel — Le problème du jour (à projeter + recopier dans le cahier gris)", node: <ProblemeDuJour /> },
+        { key: "calcmental-diapo", label: "Rituel — Calcul mental (ardoise, avec méthode) à projeter", node: <CalculMentalDiapo /> },
+        { key: "calcmental-ce1", label: "Calcul mental — Fiche CE1 (+/− avec case Méthode)", node: <FicheCalculMentalCE1 /> },
+        { key: "calcmental-ce2", label: "Calcul mental — Fiche CE2 (tables avec case Méthode)", node: <FicheCalculMentalCE2 /> },
       ];
     case "rj05fr":
       return [
