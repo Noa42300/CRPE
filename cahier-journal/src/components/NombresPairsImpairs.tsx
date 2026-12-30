@@ -194,3 +194,53 @@ export function FichePairsImpairsCE2() {
 function LignesCE2() {
   return <div style={{ marginTop: "1mm" }}>{[0, 1].map((i) => <div key={i} style={{ borderBottom: "1.6px solid #9aa4b2", height: "7mm" }} />)}</div>;
 }
+
+/* ───────────────────────────────────────────────────────────────────────────
+   JEU INTERACTIF « PAIR ou IMPAIR ? » à projeter (réponse sur l'ARDOISE).
+   Un grand nombre s'affiche ; les élèves écrivent « pair » / « impair » sur
+   l'ardoise ; on révèle la réponse avec les jetons (preuve concrète).
+   ─────────────────────────────────────────────────────────────────────────── */
+const NOMBRES_JEU = [8, 15, 24, 31, 46, 53, 60, 77, 82, 99, 100, 125];
+
+export function PairsImpairsJeu() {
+  const [i, setI] = useState(0);
+  const [rev, setRev] = useState(false);
+  const n = NOMBRES_JEU[i];
+  const pair = n % 2 === 0;
+  const last = NOMBRES_JEU.length - 1;
+  const next = () => { setI((k) => (k + 1) % NOMBRES_JEU.length); setRev(false); };
+  const prev = () => { setI((k) => (k - 1 + NOMBRES_JEU.length) % NOMBRES_JEU.length); setRev(false); };
+  return (
+    <div className="flex w-[92vw] max-w-[880px] flex-col overflow-hidden rounded-2xl bg-white shadow-2xl" style={{ fontFamily: "'Lexend','Nunito',sans-serif" }}>
+      <div className="flex items-center gap-2 px-4 py-2" style={{ background: MA }}>
+        <span className="text-sm font-extrabold uppercase tracking-wide text-white">Jeu · Pair ou impair ? ✍️ sur l'ardoise</span>
+        <div className="ml-auto flex gap-1.5">{NOMBRES_JEU.map((_, k) => <span key={k} className="h-2.5 w-2.5 rounded-full" style={{ background: k === i ? "#fff" : "rgba(255,255,255,.4)" }} />)}</div>
+      </div>
+      <div className="grid min-h-[52vh] place-items-center p-6 text-center">
+        <div>
+          <p className="text-lg font-bold uppercase tracking-widest text-stone-400">Ce nombre est…</p>
+          <div className="mt-2 font-black leading-none" style={{ fontSize: "160px", color: "#1f3a63" }}>{n}</div>
+          {!rev ? (
+            <button onClick={() => setRev(true)} className="mt-6 rounded-full px-8 py-3 text-xl font-bold text-white" style={{ background: MA }}>On vérifie ! 👀</button>
+          ) : (
+            <div className="mt-5">
+              <div className="inline-block rounded-2xl px-8 py-4 text-4xl font-black" style={{ background: pair ? "#dcfce7" : "#fee2e2", color: pair ? "#16a34a" : "#dc2626" }}>
+                {pair ? "PAIR ✅" : "IMPAIR ✋"}
+              </div>
+              <p className="mt-4 text-xl text-stone-500">
+                Le chiffre des unités est <b style={{ color: "#1f3a63" }}>{n % 10}</b> →{" "}
+                {pair ? "0, 2, 4, 6 ou 8 : je peux faire des paires, c'est PAIR." : "1, 3, 5, 7 ou 9 : il en reste un tout seul, c'est IMPAIR."}
+              </p>
+              <div className="mt-3 text-2xl">{[0, 2, 4, 6, 8].includes(n % 10) ? "🔵🔵 🔵🔵 🔵🔵" : "🔵🔵 🔵🔵 🔴"}</div>
+            </div>
+          )}
+        </div>
+      </div>
+      <div className="flex items-center justify-between px-5 py-3">
+        <button onClick={prev} className="rounded-full border-2 px-5 py-2 font-bold" style={{ borderColor: MA, color: MA }}>◀</button>
+        <span className="text-xs font-bold uppercase tracking-wide text-stone-400">{i + 1}/{NOMBRES_JEU.length}{i === last ? " · dernier" : ""}</span>
+        <button onClick={next} className="rounded-full px-6 py-2 font-bold text-white" style={{ background: MA }}>Nombre suivant ▶</button>
+      </div>
+    </div>
+  );
+}

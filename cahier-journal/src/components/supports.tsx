@@ -26,7 +26,7 @@ import { CleopatreDiapo, CleopatreLecon, CleopatreExos } from "./EgypteCleopatre
 import { HieroglyphesDiapo, HieroglyphesLecon, FicheHieroPrenom } from "./Hieroglyphes";
 import { ProductionEcritEgypte } from "./ProductionEcritEgypte";
 import { PaysagesDiapo, PaysagesLecon, PaysagesExos } from "./PaysagesFrance";
-import { EpsSportCo6v6, EpsEpervier, EpsBeret, EpsPouleRenardVipere, EpsChatGlace } from "./EpsTerrainSupport";
+import { EpsSportCo6v6, EpsEpervier, EpsBeret, EpsChatGlace } from "./EpsTerrainSupport";
 import { PairsImpairsDiapo, PairsImpairsLecon, FichePairsImpairsCE1, FichePairsImpairsCE2 } from "./NombresPairsImpairs";
 import { FeelingsDiapo, FeelingsLecon, FeelingsJeu } from "./AnglaisFeelings";
 import { RallyeLectureCE1, RallyeLectureCE2 } from "./RallyeLecture";
@@ -43,11 +43,15 @@ import { RituelsPronomsLundi, RituelsPronomsMardi, RituelsPronomsLundi2, Rituels
 import { QuizOperations } from "./QuizOperations";
 import { DossierAutonomieCE1 } from "./DossierAutonomieCE1";
 import { FormesPhrasesDiapo, FormesPhrasesLecon, FormesPhrasesDecouverte, FicheFormesCE1, FicheFormesCE2, FicheRevisionTypesFormesCE1, FicheRevisionTypesFormesCE2, EvalTypesFormesCE1, EvalTypesFormesCE2 } from "./FormesDePhrases";
-import { AdjectifDiapo, AdjectifDecouverte, AdjectifLecon, FicheAdjectifCE1, FicheAdjectifCE2, EvalAdjectifCE1, EvalAdjectifCE2 } from "./Adjectif";
+import { AdjectifDiapo, AdjectifDecouverte, AdjectifLecon, FicheAdjectifCE1, FicheAdjectifCE2 } from "./Adjectif";
 import { JeuAdjectifsContraires, JeuAdjectifsAccord, AutocorrectionAdjectifs } from "./JeuxAdjectifs";
 import { PauseActiveBouge } from "./PauseActiveBouge";
 import { CalculMentalDiapo, FicheCalculMentalCE1, FicheCalculMentalCE2 } from "./CalculMentalP3";
 import { ProblemesConcretsDiapo } from "./ProblemesConcretsP3";
+import { MotsInvariablesDiapo, MotsInvariablesLecon } from "./MotsInvariables";
+import { PairsImpairsJeu } from "./NombresPairsImpairs";
+import { GauleDiapo, GauleLecon } from "./HistoireGaule";
+import { EmcDebatDiapo } from "./EmcDebat";
 import { NumerationDiapo, NumerationLecon, FicheNumerationCE1, FicheNumerationCE2, SuiteNombresDiapo, SuiteNombresLecon, SuiteNombresLeconX2, FicheSuiteCE1, FicheSuiteCE2, EvalCollectionCE1, EvalCollectionCE2, AtelierEchanges } from "./Numeration";
 import { EvalLettresCE1, EvalLettresCE2 } from "./EvalEcritureLettres";
 import { GeoVillesDiapo, GeoVillesLecon, GeoVillesExos, CarteVillesAApprendre, CarteVillesMuetteFiche, EvalVillesMersFiche } from "./GeoVillesFrance";
@@ -1561,31 +1565,49 @@ export function supportsForActivity(activityId: string): SupportFourni[] {
       ];
     case "rj05fr":
       return [
-        { key: "eval-adj-ce1", label: "Évaluation — L'adjectif CE1 (reconnaître, accord, enrichir ; + grille LSU)", node: <EvalAdjectifCE1 /> },
-        { key: "eval-adj-ce2", label: "Évaluation — L'adjectif CE2 (accord genre & nombre ; + grille LSU)", node: <EvalAdjectifCE2 /> },
+        { key: "invar-diapo", label: "Les mots invariables — Diaporama-jeu « Il change ou pas ? » à projeter", node: <MotsInvariablesDiapo /> },
+      ];
+    case "rj05fr2":
+      return [
+        { key: "invar-lecon", label: "Les mots invariables — Leçon à coller (cahier bleu)", node: <MotsInvariablesLecon /> },
       ];
     case "rj05mu":
       return [
-        { key: "pi-diapo-m", label: "Pairs & impairs — Diaporama (jeu de tri, consolidation)", node: <PairsImpairsDiapo /> },
+        { key: "pi-jeu", label: "Pair ou impair ? — Jeu interactif sur l'ardoise (à projeter)", node: <PairsImpairsJeu /> },
+      ];
+    case "rj05mu2":
+      return [
         { key: "pi-ce1-m", label: "Pairs & impairs — Fiche CE1 (consolidation)", node: <FichePairsImpairsCE1 /> },
         { key: "pi-ce2-m", label: "Pairs & impairs — Fiche CE2 (consolidation + problème)", node: <FichePairsImpairsCE2 /> },
       ];
     case "rj05lect":
       return [
-        { key: "rallye-ce1-m", label: "Rallye lecture CE1 — « Le petit renard » (texte + questions + corrigé)", node: <RallyeLectureCE1 /> },
-        { key: "rallye-ce2-m", label: "Rallye lecture CE2 — « Le bonhomme de neige » (texte + questions + corrigé)", node: <RallyeLectureCE2 /> },
+        { key: "rallye-ce1-m", label: "Rallye lecture CE1 — « Le petit renard » (texte lisible + questions + corrigé)", node: <RallyeLectureCE1 /> },
+        { key: "rallye-ce2-m", label: "Rallye lecture CE2 — « Le bonhomme de neige » (texte lisible + questions + corrigé)", node: <RallyeLectureCE2 /> },
       ];
-    case "rj05ang":
+    case "rj05dict": {
+      const dh = dicteeById("dict-hiver");
+      return dh ? [{ key: "dictee-hiver-liste", label: `Dictée — mots de l'hiver (liste à relire, ${dh.theme})`, node: <MotsAApprendre d={dh} /> }, { key: "dictee-hiver-fiche", label: "Dictée de l'hiver — fiche élève", node: <DicteeHiverFiche /> }] : [];
+    }
+    case "rj05hist":
       return [
-        { key: "feelings-diapo-m", label: "English — The feelings (révision + jeux) à projeter", node: <FeelingsDiapo /> },
+        { key: "gaule-diapo", label: "Les Gaulois et les Romains — Diaporama (vraies photos : Vercingétorix, Pont du Gard…)", node: <GauleDiapo /> },
+        { key: "gaule-lecon", label: "Les Gaulois et les Romains — Leçon à coller (cahier d'histoire)", node: <GauleLecon /> },
+      ];
+    case "rj05geo":
+      return [
+        { key: "villes-correction", label: "Villes de France — Carte muette (correction collective de l'éval)", node: <CarteVillesMuetteFiche /> },
+        { key: "villes-aapprendre", label: "Villes de France — Carte à apprendre (repères + points cardinaux)", node: <CarteVillesAApprendre /> },
       ];
     case "rj05eps":
       return [
-        { key: "eps-prv-m", label: "EPS — Poule, renard, vipère (coopérer/s'opposer, avec arbitrage)", node: <EpsPouleRenardVipere /> },
-        { key: "eps-beret-m", label: "EPS — Le béret (course & opposition, avec arbitrage)", node: <EpsBeret /> },
+        { key: "eps-beret-m", label: "EPS — Le béret (course & opposition, avec arbitrage + variables)", node: <EpsBeret /> },
+        { key: "eps-chatglace-m", label: "EPS — Le chat glacé (jeu simple : course & délivrance, avec arbitrage)", node: <EpsChatGlace /> },
       ];
-    case "rj05pays":
-      return []; // Pays du jour = Japon (suite) → onglet Projets (Autour du monde → Asie).
+    case "rj05emc":
+      return [
+        { key: "emc-debat", label: "EMC — Le débat réglé « Respecter les différences » (à projeter)", node: <EmcDebatDiapo /> },
+      ];
     case "m08hist":
       return [
         { key: "cleo-diapo", label: "Cléopâtre — Diaporama (vraies images : buste, Jules César…)", node: <CleopatreDiapo /> },
