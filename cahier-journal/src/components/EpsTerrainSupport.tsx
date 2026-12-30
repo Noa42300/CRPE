@@ -419,3 +419,29 @@ export function EpsPouleRenardVipere() {
     affective: ["Chaque équipe a un arbitre (le rôle tourne à chaque manche).", "Pas d'élimination : on est délivré, on revient jouer.", "On valorise la coopération (aller délivrer) autant que l'attaque.", "On félicite les trois équipes à la fin."],
   });
 }
+
+/** EPS — Le chat glacé (une seule règle simple, coopérer/s'opposer, avec arbitrage). */
+export function EpsChatGlace() {
+  return EpsTerrainSupport({
+    variant: "epervier",
+    titre: "EPS — Le chat glacé (course & délivrance, avec arbitrage)",
+    sousTitre: "Sports collectifs — jeu simple : poursuivre, se sauver, délivrer (dans la cour)",
+    dispositif: [
+      "Terrain délimité aux plots (tout le monde joue en même temps, règle unique facile à comprendre).",
+      "2 ou 3 « chats » (dossards). Les autres se sauvent à l'intérieur du terrain.",
+      "Si un chat te touche, tu es GLACÉ : tu t'arrêtes, les bras écartés, sans bouger.",
+      "Un camarade libre te DÉLIVRE en passant sous ton bras (ou en te touchant la main) : tu repars jouer.",
+      "Au signal, on compte combien de joueurs sont glacés. Un ÉLÈVE ARBITRE compte les glacés et surveille les touches (on tourne les rôles).",
+    ],
+    variables: [
+      "Ajouter / enlever un chat selon l'énergie du groupe.",
+      "Changer la façon de délivrer (passer dessous, taper dans la main, se faufiler entre les jambes).",
+      "Réduire le terrain pour que ce soit plus intense, l'agrandir pour souffler.",
+      "Déplacement imposé (pas chassés, cloche-pied) pour varier la motricité.",
+      "Manche chronométrée : « les chats ont 1 minute pour glacer tout le monde ».",
+    ],
+    active: ["Échauffement : trotter, changements de direction.", "On touche doucement dans le dos, on ne pousse pas, on n'attrape pas les vêtements.", "Signal d'arrêt unique testé avant ; on s'arrête net au sifflet.", "Hydratation entre les manches."],
+    passive: ["Terrain bien délimité aux plots, loin des murs.", "Sol non glissant, espace dégagé.", "Dossards bien visibles pour repérer les chats.", "Effectif adapté : 2-3 chats pour une classe."],
+    affective: ["Pas d'élimination : on est toujours délivré, on revient vite jouer.", "Le rôle de chat et d'arbitre tourne à chaque manche.", "On valorise ceux qui vont délivrer (coopération) autant que les chats.", "On félicite tout le monde à la fin."],
+  });
+}
