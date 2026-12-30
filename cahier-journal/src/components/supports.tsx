@@ -29,7 +29,7 @@ import { PaysagesDiapo, PaysagesLecon, PaysagesExos } from "./PaysagesFrance";
 import { EpsSportCo6v6, EpsEpervier, EpsBeret, EpsPouleRenardVipere } from "./EpsTerrainSupport";
 import { ProblemeDuJour } from "./RituelProblemeJour";
 import { PairsImpairsDiapo, PairsImpairsLecon, FichePairsImpairsCE1, FichePairsImpairsCE2 } from "./NombresPairsImpairs";
-import { FeelingsDiapo } from "./AnglaisFeelings";
+import { FeelingsDiapo, FeelingsLecon, FeelingsJeu } from "./AnglaisFeelings";
 import { RallyeLectureCE1, RallyeLectureCE2 } from "./RallyeLecture";
 import { LireCarteLecon, FicheLireCarte } from "./GeoLireCarte";
 import { MotsFlashSportDiapo, DicteeSportFiche } from "./DicteeFlash";
@@ -1535,6 +1535,8 @@ export function supportsForActivity(activityId: string): SupportFourni[] {
     case "rj04ang":
       return [
         { key: "feelings-diapo", label: "English — The feelings (happy/angry/sleepy/hungry) à projeter", node: <FeelingsDiapo /> },
+        { key: "feelings-jeu", label: "English — Jeu interactif « Guess the feeling! » à projeter", node: <FeelingsJeu /> },
+        { key: "feelings-lecon", label: "English — Leçon à coller (cahier violet)", node: <FeelingsLecon /> },
       ];
     case "rj04eps":
       return [
