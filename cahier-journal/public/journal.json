@@ -16641,15 +16641,15 @@
   },
   {
    "date": "2027-01-05",
-   "updatedAt": 1798537159069,
+   "updatedAt": 1798631574563,
    "info": {
     "rappels": [],
-    "devoirs": "Pour lundi prochain : revoir la leçon des nombres pairs et impairs ; mots/leçon à apprendre ; terminer les fiches non finies."
+    "devoirs": "Pour lundi prochain : apprendre la leçon sur les mots invariables (cahier bleu) ; revoir les mots de l'hiver (dictée) ; finir la fiche de pairs/impairs si besoin ; relire la leçon d'histoire « Les Gaulois et les Romains »."
    },
    "slots": [
     {
-     "id": "slot-20270105-0",
-     "disciplineId": "autre",
+     "id": "slot-20270105-rit",
+     "disciplineId": "maths",
      "start": "08:30",
      "end": "08:50",
      "activities": [
@@ -16658,11 +16658,12 @@
         "classe"
        ],
        "progPeriode": "P3",
-       "progDomaine": "Résolution de problèmes",
-       "progSequence": "Rituels",
-       "progSeance": "",
+       "progDomaine": "Calcul mental",
+       "progSequence": "Rituels P3",
+       "progSeance": "Calcul mental",
        "progRef": "",
        "organisation": [
+        "collectif",
         "individuel"
        ],
        "roleEnseignant": [
@@ -16671,93 +16672,189 @@
        "video": "",
        "depassement": "",
        "correction": "",
-       "obstacles": "Erreurs fréquentes : calculer avant de lire la question. Remédiation : reformuler, souligner la question, schématiser.",
+       "obstacles": "Erreurs fréquentes : compter un par un sur les doigts (lent) ; oublier la retenue mentale. Remédiation : donner la technique illustrée (case Méthode), s'appuyer sur la file numérique, entraîner un seul type de calcul à la fois.",
        "bilan": "",
        "aReprendre": "",
        "devoirs": "",
        "notesProchaine": "",
-       "updatedAt": 1798537159069,
+       "updatedAt": 1798631574563,
        "id": "rj05rit",
-       "disciplineId": "autre",
-       "title": "Rituel du matin — Le problème du jour",
-       "objectif": "Résoudre un petit problème recopié dans le cahier gris (compréhension, choix du calcul, phrase réponse).",
-       "competence": "Comprendre un énoncé et résoudre un problème simple.",
-       "competenceRef": "Programme de mathématiques du cycle 2 — BO n° 41 du 31 octobre 2024, domaine « résolution de problèmes ».",
+       "disciplineId": "maths",
+       "title": "Rituel du matin — Calcul mental (ardoise)",
+       "objectif": "Automatiser le calcul réfléchi : CE1 additions/soustractions qui passent la dizaine ; CE2 les tables de multiplication.",
+       "competence": "Mémoriser des faits numériques et mobiliser une procédure de calcul mental.",
+       "competenceRef": "",
        "deroulement": [
         {
          "id": "rj05r1",
-         "label": "Je recopie et je cherche — 20 min",
-         "note": "« Problème du jour au tableau : je le recopie dans le cahier gris. »\n« Je relis, je souligne la question. »\n« Je choisis mon calcul, je le fais, je vérifie. »\n« J'écris une phrase réponse. »\n« On corrige ensemble à la fin. »\n(je projette le problème suivant de la série ; j'aide à la compréhension.)"
+         "label": "Je lance le rituel — 3 min",
+         "note": "« On commence par le rituel de calcul mental, chacun son ardoise. »\n« J'affiche un calcul, vous l'écrivez et vous cherchez la réponse dans votre tête. »\n« Au signal, vous levez l'ardoise tous en même temps. »\n« Les CE1 travaillent les additions et les soustractions, les CE2 les tables. »\n« On ne crie pas la réponse : on l'écrit, c'est un entraînement. »\n(je distribue les ardoises, je projette le diaporama de calcul mental.)"
+        },
+        {
+         "id": "rj05r2",
+         "label": "On calcule et on vérifie — 15 min",
+         "note": "« Premier calcul : je vous laisse un petit temps, puis on lève les ardoises. »\n« Qui veut expliquer COMMENT il a fait pour aller vite ? »\n« Rappel de la méthode : pour +9, je fais +10 puis −1. »\n« Pour les tables, je m'appuie sur ce que je connais déjà (6×7 = 6×5 + 6×2). »\n« On continue, de plus en plus vite ! »\n(je fais verbaliser la procédure à chaque fois ; je prends à part au fond les élèves qui comptent encore sur les doigts et je leur montre la technique.)"
         }
        ],
-       "materiel": "Support « Le problème du jour » (choisir le problème du jour dans la série). Cahier gris.",
-       "differenciation": "CE1 : petits nombres. CE2 : énoncé à 2 étapes. Élève fragile : énoncé lu + schéma."
+       "materiel": "Ardoises + feutres · diaporama « Calcul mental » projeté · fiches CE1 (+/−) et CE2 (tables) avec case Méthode (cahier gris).",
+       "differenciation": "CE1 : additions/soustractions passant la dizaine. CE2 : tables (produits + nombre manquant). Pour les plus fragiles : une bande numérique sous les yeux, calculs sans franchissement d'abord.",
+       "leviers": "🧰 CE1 : « +9 = +10 puis −1 » ; « −8 = −10 puis +2 » ; compléter d'abord à la dizaine (27+6 → 27+3=30, +3). CE2 tables : commutativité (6×7 = 7×6), appui sur ×5 (6×7 = 6×5 + 6×2), ×9 = ×10 − le nombre, ×4 = double du double. Montrer la file numérique / les paquets égaux au fond de la classe."
       }
      ]
     },
     {
-     "id": "slot-20270105-1",
+     "id": "slot-20270105-fr1",
      "disciplineId": "francais",
      "start": "08:50",
-     "end": "09:30",
+     "end": "09:15",
      "activities": [
       {
        "niveaux": [
         "classe"
        ],
        "progPeriode": "P3",
-       "progDomaine": "Grammaire",
-       "progSequence": "L'adjectif",
-       "progSeance": "Évaluation",
+       "progDomaine": "Grammaire et orthographe",
+       "progSequence": "Les mots invariables",
+       "progSeance": "Découverte",
        "progRef": "",
        "organisation": [
-        "individuel"
+        "collectif"
        ],
        "roleEnseignant": [
-        "surveillance",
-        "correction"
+        "étayage",
+        "meneur de jeu"
        ],
        "video": "",
        "depassement": "",
-       "correction": "Corrigé selon les réponses attendues ; la grille LSU (4 niveaux) est remplie par le maître.",
-       "obstacles": "Erreurs fréquentes : oublier l'accord (féminin/pluriel), confondre adjectif et verbe. (Travaillé en amont ; ici on évalue.)",
+       "correction": "",
+       "obstacles": "Erreurs fréquentes : confondre invariable et « petit mot » ; vouloir accorder un mot invariable (vitesse→*vites). Remédiation : revenir au test du pluriel/féminin ; lister les invariables les plus fréquents à mémoriser.",
        "bilan": "",
        "aReprendre": "",
        "devoirs": "",
        "notesProchaine": "",
-       "updatedAt": 1798537159069,
+       "updatedAt": 1798631574563,
        "id": "rj05fr",
        "disciplineId": "francais",
-       "title": "Français — ÉVALUATION de l'adjectif",
-       "objectif": "Évaluer : reconnaître l'adjectif, l'accorder (genre, et nombre pour les CE2), enrichir un nom / une phrase avec des adjectifs.",
-       "competence": "Identifier l'adjectif et l'accorder avec le nom ; enrichir un groupe nominal.",
+       "title": "Français — Les mots invariables : découverte (jeu « Il change ou pas ? »)",
+       "objectif": "Découvrir qu'un mot invariable s'écrit toujours de la même façon (ni -s au pluriel, ni -e au féminin).",
+       "competence": "Identifier des mots invariables et comprendre qu'ils ne varient pas.",
        "competenceRef": "Programme de français du cycle 2 — BO n° 41 du 31 octobre 2024, domaine « grammaire et orthographe ».",
        "deroulement": [
         {
          "id": "rj05f1",
-         "label": "Je présente l'évaluation — 5 min",
-         "note": "« Après les jeux d'hier, voici une petite évaluation sur l'adjectif. »\n« On travaille seul, dans le calme ; prenez votre temps. »\n« Je lis bien chaque consigne avant de répondre. »\n« L'adjectif, c'est le mot qui dit comment est le nom : je le cherche, puis je l'accorde. »\n« Si je ne suis pas sûr, je relis le groupe du nom en entier. »\n(je distribue l'évaluation du bon niveau ; je rappelle la consigne 1 au tableau.)"
+         "label": "J'explique et je lance le jeu — 8 min",
+         "note": "« Aujourd'hui, on part à la chasse à des mots un peu magiques : les mots invariables. »\n« Un mot invariable, c'est un mot qui ne change JAMAIS, même au pluriel ou au féminin. »\n« On va jouer : je montre un mot dans deux phrases, et vous devinez s'il change ou pas. »\n« Vous répondez sur l'ardoise : « il change » ou « il ne change pas ». »\n« On regarde bien la fin du mot : est-ce qu'il a pris un -s ? un -e ? »\n(je projette le diaporama-jeu « Il change ou pas ? ».)"
         },
         {
          "id": "rj05f2",
-         "label": "Je fais l'évaluation — 25 min",
-         "note": "« Exercice 1 : je souligne l'adjectif (ou les adjectifs). »\n« Exercice 2 : j'accorde l'adjectif — attention au féminin (et au pluriel pour les CE2). »\n« J'enrichis le nom / la phrase avec des adjectifs qui conviennent. »\n« Je relis mes réponses avant de rendre. »\n« Je m'applique, j'écris proprement. »\n(je circule en silence, je rassure ; pas d'aide sur la tâche évaluée.)"
-        },
-        {
-         "id": "rj05f3",
-         "label": "Je rends — 5 min",
-         "note": "« On pose le crayon, on retourne la feuille. »\n« Bravo, vous vous êtes bien entraînés hier avec les jeux de cartes. »\n« Je corrigerai et je remplirai la grille de compétences. »\n« Ceux qui ont fini avant prennent une fiche d'entraînement ou un livre. »\n« On passe à la suite. »\n(grille LSU 4 niveaux remplie à la correction.)"
+         "label": "On manipule et on conclut — 17 min",
+         "note": "« Regardez : « il mange vite » / « ils mangent vite ». Le mot « vite » a-t-il changé ? »\n« Non ! « vite » reste « vite » : c'est un mot invariable. »\n« Comparons avec « petit » / « petits » : lui, il change, ce n'est pas un invariable. »\n« Mon astuce : je mets la phrase au pluriel dans ma tête ; si le mot ne bouge pas, il est invariable. »\n« On range les mots invariables en familles : le temps, la manière, les petits mots de liaison. »\n(je fais venir des élèves manipuler au tableau ; je note quelques mots invariables trouvés par la classe.)"
         }
        ],
-       "materiel": "Évaluation « L'adjectif » CE1 / CE2 (+ grille LSU). Cahier violet (évaluations de français). Feuille d'entraînement / coin lecture pour les rapides.",
-       "differenciation": "CE1 : reconnaître + accord au féminin + enrichir un nom. CE2 : accord genre ET nombre, récrire au pluriel, enrichir une phrase. Éval libre possible au fond pour les plus stressés."
+       "materiel": "Diaporama-jeu « Les mots invariables — Il change ou pas ? » projeté · ardoises.",
+       "differenciation": "CE1 : repérer/entourer les mots invariables d'une courte liste. CE2 : les classer par familles et en employer dans une phrase.",
+       "leviers": "🧰 Astuce reine : « mets la phrase au pluriel (ou au féminin) dans ta tête — si le mot ne bouge pas, il est invariable ». Faire DIRE la phrase à voix haute aux deux formes. Classer par familles pour donner du sens (quand ? → hier/demain ; comment ? → vite/bien ; petits mots → et/avec/dans)."
       }
      ]
     },
     {
-     "id": "slot-20270105-2",
+     "id": "slot-20270105-p1",
+     "disciplineId": "autre",
+     "start": "09:15",
+     "end": "09:20",
+     "activities": [
+      {
+       "niveaux": [
+        "classe"
+       ],
+       "progPeriode": "P3",
+       "progDomaine": "",
+       "progSequence": "",
+       "progSeance": "",
+       "progRef": "",
+       "organisation": [],
+       "roleEnseignant": [],
+       "video": "",
+       "depassement": "",
+       "correction": "",
+       "obstacles": "",
+       "bilan": "",
+       "aReprendre": "",
+       "devoirs": "",
+       "notesProchaine": "",
+       "updatedAt": 1798631574563,
+       "id": "slot-20270105-p1a",
+       "disciplineId": "autre",
+       "title": "Pause active 🤸 (2 min)",
+       "objectif": "Petite pause active pour relancer la concentration (bonhomme qui bouge à projeter).",
+       "competence": "",
+       "competenceRef": "",
+       "deroulement": [],
+       "materiel": "",
+       "differenciation": "",
+       "leviers": ""
+      }
+     ]
+    },
+    {
+     "id": "slot-20270105-fr2",
+     "disciplineId": "francais",
+     "start": "09:20",
+     "end": "09:45",
+     "activities": [
+      {
+       "niveaux": [
+        "classe"
+       ],
+       "progPeriode": "P3",
+       "progDomaine": "Grammaire et orthographe",
+       "progSequence": "Les mots invariables",
+       "progSeance": "Leçon + entraînement",
+       "progRef": "",
+       "organisation": [
+        "collectif",
+        "individuel"
+       ],
+       "roleEnseignant": [
+        "étayage"
+       ],
+       "video": "",
+       "depassement": "",
+       "correction": "",
+       "obstacles": "Erreurs fréquentes : classer au hasard ; écrire l'invariable avec une faute. Remédiation : relire la famille correspondante, copier le mot modèle de la leçon.",
+       "bilan": "",
+       "aReprendre": "",
+       "devoirs": "",
+       "notesProchaine": "",
+       "updatedAt": 1798631574563,
+       "id": "rj05fr2",
+       "disciplineId": "francais",
+       "title": "Français — Les mots invariables : leçon + classement",
+       "objectif": "Institutionnaliser la notion (leçon à coller) et s'entraîner à classer/employer des mots invariables.",
+       "competence": "Mémoriser une liste de mots invariables et les classer par familles.",
+       "competenceRef": "Programme de français du cycle 2 — BO n° 41 du 31 octobre 2024, domaine « grammaire et orthographe ».",
+       "deroulement": [
+        {
+         "id": "rj05f3",
+         "label": "On colle et on lit la leçon — 10 min",
+         "note": "« On colle la leçon des mots invariables dans le cahier bleu. »\n« Je lis avec vous : un mot invariable ne change jamais. »\n« On souligne en couleur les familles : le temps, la manière, les petits mots. »\n« Chacun relit la leçon à voix basse à son voisin. »\n« Ces mots, on les apprendra par cœur : c'est de l'orthographe. »\n(je distribue la leçon ; je vérifie le collage et le soulignement.)"
+        },
+        {
+         "id": "rj05f4",
+         "label": "Je m'entraîne — 15 min",
+         "note": "« Maintenant, on classe des mots invariables dans le bon tiroir : quand ? comment ? liaison. »\n« Les CE2 écriront en plus une petite phrase avec deux mots invariables. »\n« Si j'hésite, je relis la leçon : elle est juste au-dessus. »\n« Je m'applique, j'écris les mots sans faute (ils sont dans la leçon). »\n« Quand j'ai fini, je relis et j'entoure les mots invariables de ma phrase. »\n(pendant que les CE2 sont en autonomie sur la phrase, je reprends le classement avec les CE1 au tableau.)"
+        }
+       ],
+       "materiel": "Leçon « Les mots invariables » à coller (cahier bleu) · courte fiche de classement (cahier gris).",
+       "differenciation": "CE1 : classer 6 mots invariables. CE2 : classer + employer 2 invariables dans une phrase correcte.",
+       "leviers": "🧰 Donner des étiquettes-mots à déplacer physiquement dans 3 « tiroirs » (quand / comment / liaison) : le geste aide à mémoriser. Pour écrire sans faute : « le mot est dans la leçon, je le recopie en le regardant syllabe par syllabe »."
+      }
+     ]
+    },
+    {
+     "id": "slot-20270105-mu1",
      "disciplineId": "maths",
-     "start": "09:30",
+     "start": "09:45",
      "end": "10:10",
      "activities": [
       {
@@ -16765,52 +16862,53 @@
         "classe"
        ],
        "progPeriode": "P3",
-       "progDomaine": "Nombres et calculs",
+       "progDomaine": "Nombres",
        "progSequence": "Pairs et impairs",
-       "progSeance": "Consolidation",
+       "progSeance": "Réinvestissement (jeu)",
        "progRef": "",
        "organisation": [
         "collectif",
         "individuel"
        ],
        "roleEnseignant": [
-        "étayage",
-        "correction"
+        "meneur de jeu",
+        "étayage"
        ],
        "video": "",
        "depassement": "",
        "correction": "",
-       "obstacles": "Erreurs fréquentes : regarder le mauvais chiffre, oublier que 0 est pair. Remédiation : insister sur le dernier chiffre, revenir au partage 2 par 2.",
+       "obstacles": "Erreurs fréquentes : regarder le premier chiffre au lieu du chiffre des unités ; croire que tout grand nombre rond est impair. Remédiation : cacher les autres chiffres sauf les unités ; manipuler les jetons par 2.",
        "bilan": "",
        "aReprendre": "",
        "devoirs": "",
        "notesProchaine": "",
-       "updatedAt": 1798537159069,
+       "updatedAt": 1798631574563,
        "id": "rj05mu",
        "disciplineId": "maths",
-       "title": "Maths — Pairs et impairs (consolidation + jeu)",
-       "objectif": "Consolider pairs/impairs : reconnaître vite (chiffre des unités), trier, jouer au furet pair/impair, s'entraîner.",
-       "competence": "Distinguer pair et impair et justifier ; appliquer sur des nombres plus grands.",
-       "competenceRef": "Programme de mathématiques du cycle 2 — BO n° 41 du 31 octobre 2024, domaine « nombres et calculs ».",
+       "title": "Maths — Pair ou impair ? Jeu interactif (ardoise)",
+       "objectif": "Réinvestir la reconnaissance des nombres pairs et impairs de façon ludique, en justifiant par le chiffre des unités et les paires.",
+       "competence": "Reconnaître un nombre pair ou impair et justifier sa réponse.",
+       "competenceRef": "",
        "deroulement": [
         {
          "id": "rj05m1",
-         "label": "On réactive + jeu du furet — 15 min",
-         "note": "« Qui me rappelle : comment on sait si un nombre est pair ? » (il se range 2 par 2 sans reste ; unités 0,2,4,6,8)\n« Jeu du furet : je dis un nombre, le suivant doit dire si c'est pair ou impair, puis en donner un autre. »\n« On accélère : pair, impair, pair… on ne se trompe pas ! »\n« Jeu de tri projeté : vert pair, rouge impair, on vérifie. »\n« On regarde toujours le dernier chiffre. »\n(rythme rapide, tout le monde participe ; je relance les hésitants.)"
+         "label": "Je relance la notion en jouant — 10 min",
+         "note": "« On rejoue à pair ou impair : je projette un grand nombre, vous décidez. »\n« Vous écrivez « pair » ou « impair » sur l'ardoise, puis on lève tous ensemble. »\n« Pour vérifier, on regarde le chiffre des unités : 0, 2, 4, 6, 8 → pair. »\n« On peut aussi dessiner les jetons par 2 : s'il en reste un tout seul, c'est impair. »\n« Attention aux pièges comme 60 ou 100 ! »\n(je projette le jeu interactif « Pair ou impair ? » ; je révèle la preuve avec les jetons.)"
         },
         {
          "id": "rj05m2",
-         "label": "Je m'entraîne — 20 min",
-         "note": "« Chacun reprend sa fiche pairs/impairs et la termine. »\n« CE1 : je reconnais et je range 2 par 2. CE2 : jusqu'à 100 + le petit problème. »\n« Si j'ai fini, je m'entraîne avec un jeu de maths (Shut the box, dés) au coin maths. »\n« Je vérifie en relisant le chiffre des unités. »\n« On corrige ensemble les derniers items. »\n(je corrige au fil de l'eau, je repère qui confond encore.)"
+         "label": "On justifie — 15 min",
+         "note": "« Tu dis « pair » : montre-moi pourquoi. Quel est le chiffre des unités ? »\n« Range 7 jetons par 2 : il en reste un → impair, d'accord ? »\n« Plus c'est grand, plus mon astuce du chiffre des unités est utile. »\n« On accélère : série de nombres, pair ou impair, le plus vite possible. »\n« Bravo : vous savez reconnaître ET expliquer. »\n(je fais justifier systématiquement ; les jetons restent à disposition des élèves qui en ont besoin.)"
         }
        ],
-       "materiel": "Diaporama pairs/impairs (jeu de tri). Fiches CE1/CE2 (consolidation). Jeux de maths au coin (Shut the box…) pour les rapides.",
-       "differenciation": "CE1 : jusqu'à 20-30, manipulation. CE2 : jusqu'à 100 + problème. Élève fragile : file numérique (pairs en vert), jetons."
+       "materiel": "Jeu interactif « Pair ou impair ? » projeté · ardoises · jetons pour manipuler.",
+       "differenciation": "CE1 : nombres jusqu'à 100. CE2 : nombres plus grands (jusqu'à 1000) + justification écrite.",
+       "leviers": "🧰 « Je regarde seulement le chiffre des unités : 0/2/4/6/8 = pair, 1/3/5/7/9 = impair. » Et la preuve concrète : « je range les jetons par 2 ; s'il en reste un tout seul, c'est impair ». Insister sur 10, 20, 100 (pairs) et les nombres ronds."
       }
      ]
     },
     {
-     "id": "slot-20270105-3",
+     "id": "slot-20270105-rec",
      "disciplineId": "recreation",
      "start": "10:10",
      "end": "10:40",
@@ -16834,18 +16932,118 @@
        "aReprendre": "",
        "devoirs": "",
        "notesProchaine": "",
-       "updatedAt": 1798537159069,
-       "id": "rj05rec",
+       "updatedAt": 1798631574563,
+       "id": "slot-20270105-rec",
        "disciplineId": "recreation",
        "title": "Récréation",
-       "deroulement": []
+       "objectif": "",
+       "competence": "",
+       "competenceRef": "",
+       "deroulement": [],
+       "materiel": "",
+       "differenciation": "",
+       "leviers": ""
+      }
+     ],
+     "kind": "recreation"
+    },
+    {
+     "id": "slot-20270105-mu2",
+     "disciplineId": "maths",
+     "start": "10:40",
+     "end": "11:05",
+     "activities": [
+      {
+       "niveaux": [
+        "classe"
+       ],
+       "progPeriode": "P3",
+       "progDomaine": "Nombres",
+       "progSequence": "Pairs et impairs",
+       "progSeance": "Consolidation",
+       "progRef": "",
+       "organisation": [
+        "individuel"
+       ],
+       "roleEnseignant": [
+        "étayage"
+       ],
+       "video": "",
+       "depassement": "",
+       "correction": "",
+       "obstacles": "Erreurs fréquentes : trier sans regarder les unités ; oublier 0 est pair. Remédiation : surligner le chiffre des unités, manipuler.",
+       "bilan": "",
+       "aReprendre": "",
+       "devoirs": "",
+       "notesProchaine": "",
+       "updatedAt": 1798631574563,
+       "id": "rj05mu2",
+       "disciplineId": "maths",
+       "title": "Maths — Pairs et impairs : consolidation (fiche)",
+       "objectif": "Consolider par écrit la reconnaissance des pairs/impairs (tri, entourer, problème court).",
+       "competence": "Trier des nombres pairs et impairs et résoudre un petit problème.",
+       "competenceRef": "",
+       "deroulement": [
+        {
+         "id": "rj05m3",
+         "label": "Je lance la fiche — 5 min",
+         "note": "« On garde la trace de ce qu'on sait : chacun sa fiche d'entraînement. »\n« On lit ensemble la consigne et l'exemple déjà fait en haut de chaque exercice. »\n« Je peux dessiner les jetons par 2 dans la marge si j'hésite. »\n« On travaille seul, au calme ; je passe vous aider. »\n« Quand j'ai fini, je relis mes réponses. »\n(je distribue la fiche CE1/CE2, je rappelle l'exemple résolu.)"
+        },
+        {
+         "id": "rj05m4",
+         "label": "Entraînement et correction — 20 min",
+         "note": "« Exercice 1 : je trie les nombres pairs et impairs dans le tableau. »\n« Exercice du défi : je lis bien, je me demande « pair ou impair ? ». »\n« On corrige ensemble : qui vient expliquer sa réponse au tableau ? »\n« Si je m'étais trompé, je corrige en vert et je comprends pourquoi. »\n« On range la fiche dans le classeur (exercices de maths). »\n(correction collective projetée ; j'observe les procédures pour ma prochaine séance.)"
+        }
+       ],
+       "materiel": "Fiche « Pairs et impairs » CE1 et CE2 (classeur) · jetons à disposition.",
+       "differenciation": "CE1 : tri + entourer (petits nombres). CE2 : tri + problème (grands nombres).",
+       "leviers": "🧰 Même technique que le jeu : chiffre des unités + jetons par 2. Pour le problème : « je me demande combien il en reste quand je fais des paires »."
       }
      ]
     },
     {
-     "id": "slot-20270105-4",
+     "id": "slot-20270105-p2",
+     "disciplineId": "autre",
+     "start": "11:05",
+     "end": "11:10",
+     "activities": [
+      {
+       "niveaux": [
+        "classe"
+       ],
+       "progPeriode": "P3",
+       "progDomaine": "",
+       "progSequence": "",
+       "progSeance": "",
+       "progRef": "",
+       "organisation": [],
+       "roleEnseignant": [],
+       "video": "",
+       "depassement": "",
+       "correction": "",
+       "obstacles": "",
+       "bilan": "",
+       "aReprendre": "",
+       "devoirs": "",
+       "notesProchaine": "",
+       "updatedAt": 1798631574563,
+       "id": "slot-20270105-p2a",
+       "disciplineId": "autre",
+       "title": "Pause active 🤸 (2 min)",
+       "objectif": "Petite pause active pour relancer la concentration (bonhomme qui bouge à projeter).",
+       "competence": "",
+       "competenceRef": "",
+       "deroulement": [],
+       "materiel": "",
+       "differenciation": "",
+       "leviers": ""
+      }
+     ]
+    },
+    {
+     "id": "slot-20270105-lect",
      "disciplineId": "francais",
-     "start": "10:40",
+     "start": "11:10",
      "end": "11:30",
      "activities": [
       {
@@ -16867,37 +17065,38 @@
        "video": "",
        "depassement": "",
        "correction": "",
-       "obstacles": "Erreurs fréquentes : répondre sans relire. Remédiation : montrer où c'est écrit dans le texte.",
+       "obstacles": "Erreurs fréquentes : répondre sans retourner au texte ; recopier une phrase au hasard. Remédiation : exiger de montrer où c'est écrit, surligner l'indice, reformuler la question.",
        "bilan": "",
        "aReprendre": "",
        "devoirs": "",
        "notesProchaine": "",
-       "updatedAt": 1798537159069,
+       "updatedAt": 1798631574563,
        "id": "rj05lect",
        "disciplineId": "francais",
-       "title": "Lecture — Rallye lecture (atelier différencié)",
-       "objectif": "Lire un texte et répondre à un questionnaire de compréhension (autocorrection) ; atelier CE1 / CE2.",
-       "competence": "Comprendre un texte lu seul ; prélever des informations.",
+       "title": "Lecture — Rallye lecture (atelier différencié CE1 / CE2)",
+       "objectif": "Lire un court texte et répondre à un questionnaire de compréhension, en autonomie, avec autocorrection ; texte en écriture lisible.",
+       "competence": "Comprendre un texte lu seul ; prélever des informations pour répondre.",
        "competenceRef": "Programme de français du cycle 2 — BO n° 41 du 31 octobre 2024, domaine « lecture et compréhension de l'écrit ».",
        "deroulement": [
         {
          "id": "rj05l1",
-         "label": "Je lis et je réponds — 40 min",
-         "note": "« On continue le rallye lecture : CE1 « Le petit renard », CE2 « Le bonhomme de neige ». »\n« Je lis le texte dans ma tête, puis je réponds en retournant au texte. »\n« Je me corrige avec les réponses au bas de la fiche, je note mon score. »\n« Quand j'ai fini, je prends une autre fiche ou un livre du coin lecture. »\n« On lit en silence, chacun à son rythme. »\n(je prends le groupe CE1 fragile en lecture guidée ; je supervise l'autonomie des CE2.)"
+         "label": "Je lance les deux groupes — 4 min",
+         "note": "« On fait notre rallye lecture : chacun lit un texte et répond aux questions. »\n« Les CE1 ont « Le petit renard », les CE2 « Le bonhomme de neige » (un peu plus long). »\n« Je lis dans ma tête, puis je réponds en retournant au texte pour vérifier. »\n« Le texte est écrit bien lisiblement, comme au tableau : prenez votre temps. »\n« Quand j'ai fini, je me corrige avec les réponses du bas et je note mon score. »\n(je lance les CE2 en autonomie, je m'installe avec les CE1 fragiles.)"
         },
         {
          "id": "rj05l2",
-         "label": "Bilan — 10 min",
-         "note": "« Qui raconte son histoire en une phrase ? »\n« Quelles questions étaient difficiles ? »\n« On range les fiches et les scores. »\n« Bravo, vous progressez en lecture ! »\n« La prochaine fois, de nouveaux textes. »\n(je relève les fiches pour le suivi.)"
+         "label": "Je lis, je réponds, je me corrige — 16 min",
+         "note": "« Pour chaque réponse, je montre où c'est écrit dans le texte. »\n« J'écris des réponses courtes mais complètes (CE2 : des phrases). »\n« Si un mot est difficile, je le relis en syllabes et je continue. »\n« Je me relis avant de me corriger. »\n« Quand j'ai corrigé, je peux prendre un livre du coin lecture. »\n(j'aide les CE1 à prélever l'information ; je vérifie l'autocorrection des CE2.)"
         }
        ],
-       "materiel": "Fiches rallye CE1 / CE2 (texte + questions + corrigé). Coin lecture.",
-       "differenciation": "CE1 : texte court, questions localisées. CE2 : texte long, inférences, réponses rédigées. Élève fragile : lecture accompagnée."
+       "materiel": "Fiches rallye CE1 (« Le petit renard ») et CE2 (« Le bonhomme de neige ») — texte en écriture lisible + questions + corrigé.",
+       "differenciation": "CE1 : texte court, questions de prélèvement. CE2 : texte plus long, question d'inférence + réponses en phrases.",
+       "leviers": "🧰 « Je relis la question, puis je cherche le MOT de la question dans le texte : la réponse est juste à côté. » Surligner l'indice. Pour les CE2, répondre par une phrase qui réutilise les mots de la question."
       }
      ]
     },
     {
-     "id": "slot-20270105-5",
+     "id": "slot-20270105-rep",
      "disciplineId": "cantine",
      "start": "11:30",
      "end": "13:30",
@@ -16921,72 +17120,217 @@
        "aReprendre": "",
        "devoirs": "",
        "notesProchaine": "",
-       "updatedAt": 1798537159069,
-       "id": "rj05rep",
+       "updatedAt": 1798631574563,
+       "id": "slot-20270105-rep",
        "disciplineId": "cantine",
        "title": "Pause méridienne",
-       "deroulement": []
+       "objectif": "",
+       "competence": "",
+       "competenceRef": "",
+       "deroulement": [],
+       "materiel": "",
+       "differenciation": "",
+       "leviers": ""
       }
-     ]
+     ],
+     "kind": "cantine"
     },
     {
-     "id": "slot-20270105-6",
-     "disciplineId": "anglais",
+     "id": "slot-20270105-dict",
+     "disciplineId": "francais",
      "start": "13:30",
-     "end": "14:10",
+     "end": "13:55",
      "activities": [
       {
        "niveaux": [
         "classe"
        ],
        "progPeriode": "P3",
-       "progDomaine": "Anglais",
-       "progSequence": "The feelings",
-       "progSeance": "Séance 2 — réinvestissement",
+       "progDomaine": "Orthographe / dictée",
+       "progSequence": "Dictées maison — thématiques",
+       "progSeance": "Dictée « l'hiver »",
+       "progRef": "",
+       "organisation": [
+        "individuel"
+       ],
+       "roleEnseignant": [
+        "étayage"
+       ],
+       "video": "",
+       "depassement": "",
+       "correction": "",
+       "obstacles": "Erreurs fréquentes : oublier la lettre muette finale ; coller les mots ; oublier la majuscule/le point. Remédiation : frapper les syllabes, laisser un doigt d'espace, relire en pointant chaque mot.",
+       "bilan": "",
+       "aReprendre": "",
+       "devoirs": "",
+       "notesProchaine": "",
+       "updatedAt": 1798631574563,
+       "id": "rj05dict",
+       "disciplineId": "francais",
+       "title": "Français — Dictée de l'hiver (reprise des mots)",
+       "objectif": "Écrire sous la dictée les mots et phrases du thème de l'hiver travaillés ; dictée différenciée CE1/CE2 avec autocorrection supervisée.",
+       "competence": "Orthographier des mots mémorisés et écrire des phrases simples sous la dictée.",
+       "competenceRef": "Programme de français du cycle 2 — BO n° 41 du 31 octobre 2024, domaine « grammaire et orthographe » (orthographe lexicale).",
+       "deroulement": [
+        {
+         "id": "rj05d1",
+         "label": "On révise les mots — 7 min",
+         "note": "« On commence par revoir les mots de l'hiver qu'on a appris. »\n« Je les lis, vous les épelez dans votre tête, on repère les lettres difficiles. »\n« Attention aux lettres muettes : « froid » finit par un « d » qu'on n'entend pas. »\n« On ouvre le cahier vert (cahier de dictée). »\n« Je m'installe bien, je prépare mon stylo. »\n(je projette rapidement la liste, je fais épeler 2-3 mots pièges.)"
+        },
+        {
+         "id": "rj05d2",
+         "label": "Dictée et correction — 18 min",
+         "note": "« Je dicte lentement, mot par mot, puis les phrases en entier. »\n« J'écoute toute la phrase, puis j'écris ; je laisse un espace entre les mots. »\n« Je repère la majuscule au début et le point à la fin. »\n« Les CE2 écrivent les mots des CE1 et quelques mots en plus. »\n« Pour corriger, je compare avec le modèle, je souligne mes erreurs et je réécris le mot juste. »\n(je dicte ; j'épelle à l'oral pour les élèves fragiles ; autocorrection supervisée — je n'écris pas à leur place.)"
+        }
+       ],
+       "materiel": "Cahier vert (dictée). Mots de l'hiver : l'hiver, la neige, le froid, un bonnet, un gant, blanc (CE2 + la glace, glisser, un flocon). Phrases côté enseignant — CE1 : « En hiver, il fait froid. » / « La neige est blanche. » — CE2 : « Je mets un bonnet et des gants pour ne pas avoir froid. » / « Les flocons de neige glissent sur la glace. »",
+       "differenciation": "CE1 : 6 mots + 1 phrase. CE2 : mots CE1 + 3 mots + 1 à 2 phrases plus longues. Fragiles : dictée à trous (mots à compléter).",
+       "leviers": "🧰 « Je découpe le mot en syllabes avant d'écrire. » Repérer et marquer la lettre muette finale (froid→d, blanc→c). Pour les phrases : « j'écoute toute la phrase, je la répète dans ma tête, puis j'écris ». Majuscule + point systématiques."
+      }
+     ]
+    },
+    {
+     "id": "slot-20270105-p3",
+     "disciplineId": "autre",
+     "start": "13:55",
+     "end": "14:00",
+     "activities": [
+      {
+       "niveaux": [
+        "classe"
+       ],
+       "progPeriode": "P3",
+       "progDomaine": "",
+       "progSequence": "",
+       "progSeance": "",
+       "progRef": "",
+       "organisation": [],
+       "roleEnseignant": [],
+       "video": "",
+       "depassement": "",
+       "correction": "",
+       "obstacles": "",
+       "bilan": "",
+       "aReprendre": "",
+       "devoirs": "",
+       "notesProchaine": "",
+       "updatedAt": 1798631574563,
+       "id": "slot-20270105-p3a",
+       "disciplineId": "autre",
+       "title": "Pause active 🤸 (2 min)",
+       "objectif": "Petite pause active pour relancer la concentration (bonhomme qui bouge à projeter).",
+       "competence": "",
+       "competenceRef": "",
+       "deroulement": [],
+       "materiel": "",
+       "differenciation": "",
+       "leviers": ""
+      }
+     ]
+    },
+    {
+     "id": "slot-20270105-hist",
+     "disciplineId": "qlm",
+     "start": "14:00",
+     "end": "14:30",
+     "activities": [
+      {
+       "niveaux": [
+        "classe"
+       ],
+       "progPeriode": "P3",
+       "progDomaine": "Histoire (Questionner le temps)",
+       "progSequence": "L'Antiquité — Gaulois et Romains",
+       "progSeance": "Séance 1 — Gaulois et Romains",
        "progRef": "",
        "organisation": [
         "collectif"
        ],
        "roleEnseignant": [
-        "modèle",
-        "meneur de jeu"
+        "transmission",
+        "étayage"
        ],
        "video": "",
        "depassement": "",
        "correction": "",
-       "obstacles": "Confusion happy/hungry. Remédiation : geste associé, prononciation exagérée.",
+       "obstacles": "Erreurs fréquentes : confondre Gaulois et Romains ; croire qu'Astérix est un vrai personnage ; mal situer « avant Jésus-Christ ». Remédiation : code couleur Gaulois/Romains, frise visuelle, revenir aux photos réelles.",
        "bilan": "",
        "aReprendre": "",
        "devoirs": "",
        "notesProchaine": "",
-       "updatedAt": 1798537159069,
-       "id": "rj05ang",
-       "disciplineId": "anglais",
-       "title": "Anglais — The feelings (révision & jeux)",
-       "objectif": "Revoir happy, angry, sleepy, hungry ; dire « How do you feel? / I am… » ; jeux oraux.",
-       "competence": "Comprendre et utiliser le lexique des émotions à l'oral.",
-       "competenceRef": "Programme de langue vivante (anglais) du cycle 2 — comprendre et s'exprimer à l'oral.",
+       "updatedAt": 1798631574563,
+       "id": "rj05hist",
+       "disciplineId": "qlm",
+       "title": "Histoire — Les Gaulois et les Romains (Antiquité)",
+       "objectif": "Découvrir qui étaient les Gaulois, l'arrivée des Romains (Jules César), Vercingétorix et Alésia, et la Gaule romaine.",
+       "competence": "Se repérer dans le temps (l'Antiquité) ; connaître de grands repères : Gaulois, Romains, Vercingétorix, Gaule romaine.",
+       "competenceRef": "",
        "deroulement": [
         {
-         "id": "rj05a1",
-         "label": "On revoit les mots — 12 min",
-         "note": "« Let's remember! Je montre une flashcard, vous dites le feeling : happy! angry! »\n« On associe toujours le geste au mot. »\n« How do you feel today? I am… »\n« On répète la question et la réponse plusieurs fois. »\n« Very good! »\n(flashcards projetées, répétition chorale puis individuelle.)"
+         "id": "rj05h1",
+         "label": "On remonte le temps — 10 min",
+         "note": "« Aujourd'hui, on voyage très loin dans le passé : l'Antiquité, il y a plus de 2000 ans. »\n« À cette époque, notre pays s'appelait la Gaule et était habité par les Gaulois. »\n« Regardez ces photos : des guerriers gaulois, des villages. Que remarquez-vous ? »\n« Les Gaulois étaient agriculteurs, artisans, forgerons, et parfois guerriers. »\n« Leurs savants s'appelaient les druides. »\n(je projette le diaporama illustré « Les Gaulois et les Romains ».)"
         },
         {
-         "id": "rj05a2",
-         "label": "On joue — 13 min",
-         "note": "« Flashcard game : je cache une carte, qui devine le feeling ? »\n« Mime : un élève mime, les autres : Are you sleepy? → Yes, I am! / No, I'm not. »\n« Simon says: be happy! be angry! »\n« Chacun dit son humeur du jour : I am… »\n« Well done everybody! »\n(beaucoup d'oral, on valorise l'essai.)"
+         "id": "rj05h2",
+         "label": "César, Vercingétorix, la Gaule romaine — 12 min",
+         "note": "« Un peuple très puissant arrive : les Romains, menés par Jules César. »\n« Un chef gaulois, Vercingétorix, réunit les Gaulois pour résister. »\n« Grande bataille à Alésia : les Gaulois perdent, la Gaule devient romaine. »\n« Les Romains construisent des routes, des villes, des aqueducs comme le Pont du Gard. »\n« Ils parlent latin : c'est l'ancêtre de notre français ! »\n(je montre les photos réelles ; je situe sur une frise simple « avant / après Jésus-Christ ».)"
+        },
+        {
+         "id": "rj05h3",
+         "label": "On garde la trace — 8 min",
+         "note": "« On colle la leçon dans le cahier d'histoire. »\n« Je lis avec vous les mots importants : Gaulois, Romains, Vercingétorix. »\n« Qui peut me redire ce qui s'est passé à Alésia ? »\n« Qu'est-ce que les Romains nous ont laissé ? (des monuments, le latin) »\n« La prochaine fois, on regardera comment vivaient les Gallo-Romains. »\n(je distribue et fais coller la leçon ; je vérifie la compréhension par 2-3 questions.)"
         }
        ],
-       "materiel": "Diaporama « The feelings » (flashcards + jeux). Cahier violet (anglais).",
-       "differenciation": "CE2 : phrase complète + question. CE1 : le mot + le geste. Élève timide : rôle de juge."
+       "materiel": "Diaporama « Les Gaulois et les Romains » (vraies photos : Vercingétorix, Pont du Gard, Jules César) · leçon à coller (cahier d'histoire).",
+       "differenciation": "CE1 : reconnaître/relier Gaulois et Romains (images). CE2 : compléter la leçon avec les mots-clés + une phrase de synthèse.",
+       "leviers": "🧰 Ancrer dans le concret : comparer le village gaulois (bois/terre) et la ville romaine (pierre, routes). Frise simple pour situer « il y a 2000 ans ». Relier au présent : « beaucoup de mots français viennent du latin » ; montrer un aqueduc (le Pont du Gard) pour « apporter l'eau de loin »."
       }
      ]
     },
     {
-     "id": "slot-20270105-7",
+     "id": "slot-20270105-p4",
+     "disciplineId": "autre",
+     "start": "14:30",
+     "end": "14:35",
+     "activities": [
+      {
+       "niveaux": [
+        "classe"
+       ],
+       "progPeriode": "P3",
+       "progDomaine": "",
+       "progSequence": "",
+       "progSeance": "",
+       "progRef": "",
+       "organisation": [],
+       "roleEnseignant": [],
+       "video": "",
+       "depassement": "",
+       "correction": "",
+       "obstacles": "",
+       "bilan": "",
+       "aReprendre": "",
+       "devoirs": "",
+       "notesProchaine": "",
+       "updatedAt": 1798631574563,
+       "id": "slot-20270105-p4a",
+       "disciplineId": "autre",
+       "title": "Pause active 🤸 (2 min)",
+       "objectif": "Petite pause active pour relancer la concentration (bonhomme qui bouge à projeter).",
+       "competence": "",
+       "competenceRef": "",
+       "deroulement": [],
+       "materiel": "",
+       "differenciation": "",
+       "leviers": ""
+      }
+     ]
+    },
+    {
+     "id": "slot-20270105-eps",
      "disciplineId": "eps",
-     "start": "14:10",
+     "start": "14:35",
      "end": "15:10",
      "activities": [
       {
@@ -16994,56 +17338,58 @@
         "classe"
        ],
        "progPeriode": "P3",
-       "progDomaine": "Coopérer et s'opposer",
-       "progSequence": "Jeux collectifs",
-       "progSeance": "Poule-renard-vipère + arbitrage",
+       "progDomaine": "EPS — jeux collectifs",
+       "progSequence": "Jeux collectifs (courir, coopérer, s'opposer)",
+       "progSeance": "Béret + chat glacé",
        "progRef": "",
        "organisation": [
-        "collectif"
+        "collectif",
+        "groupe"
        ],
        "roleEnseignant": [
-        "meneur de jeu",
-        "sécurité"
+        "organisateur",
+        "arbitre-garant"
        ],
        "video": "",
        "depassement": "",
        "correction": "",
-       "obstacles": "Contester l'arbitre, se bousculer. Remédiation : rappeler le respect de l'arbitre, re-matérialiser les zones.",
+       "obstacles": "Erreurs fréquentes : pousser au lieu de toucher ; rester spectateur ; contester l'arbitre. Remédiation : rappeler « on touche dans le dos », donner un rôle à chacun, soutenir l'arbitre élève.",
        "bilan": "",
        "aReprendre": "",
        "devoirs": "",
        "notesProchaine": "",
-       "updatedAt": 1798537159069,
+       "updatedAt": 1798631574563,
        "id": "rj05eps",
        "disciplineId": "eps",
-       "title": "EPS — Jeux collectifs : poule-renard-vipère (+ le béret) — avec arbitrage",
-       "objectif": "Coopérer et s'opposer ; stratégie d'équipe, poursuite, délivrance ; tenir un rôle d'arbitre.",
-       "competence": "Coopérer et s'opposer ; adapter ses déplacements ; arbitrer.",
-       "competenceRef": "Programme d'EPS du cycle 2 (2018/2020) — champ « coopérer et s'opposer ».",
+       "title": "EPS — Jeux collectifs : le béret / le chat glacé (avec arbitrage)",
+       "objectif": "Poursuivre la séquence de jeux collectifs : courir, réagir à un signal, coopérer et s'opposer dans le respect des règles ; tenir le rôle d'arbitre.",
+       "competence": "Courir et s'engager dans un jeu collectif en respectant les règles ; coopérer et s'opposer.",
+       "competenceRef": "",
        "deroulement": [
         {
          "id": "rj05e1",
-         "label": "Échauffement — 8 min",
-         "note": "« On va dans la cour : on trotte, on réveille le corps, changements de direction. »\n« Sécurité : on touche doucement, on ne pousse pas, on reste dans le terrain. »\n« On met les dossards des 3 équipes, on délimite les maisons et les prisons. »\n« Signal d'arrêt testé. »\n« On rappelle qui mange qui : poule > vipère > renard > poule. »\n(je fais reformuler la règle du plus fort par un élève.)"
+         "label": "Échauffement et rappel des règles — 8 min",
+         "note": "« On commence par trotter doucement et réveiller nos muscles. »\n« On rappelle les règles de sécurité : on touche dans le dos, on ne pousse pas. »\n« Au sifflet, on s'arrête net. »\n« On garde sa gourde à portée pour boire entre les manches. »\n« Aujourd'hui : le béret, puis le chat glacé. »\n(je délimite le terrain aux plots ; je vérifie l'espace dégagé.)"
         },
         {
          "id": "rj05e2",
-         "label": "Poule-renard-vipère + arbitrage — 30 min",
-         "note": "« On joue : on sort chasser, on met en prison, on délivre ses coéquipiers. »\n« Un élève ARBITRE par équipe surveille la prison et compte (le rôle tourne). »\n« On écoute l'arbitre, on ne discute pas sa décision. »\n« Au signal, on compte les prisonniers : l'équipe qui en a le plus gagne la manche. »\n« On change les rôles des équipes à chaque manche. »\n(je supervise la sécurité ; si trop facile, on passe au béret.)"
+         "label": "Le béret puis le chat glacé — 22 min",
+         "note": "« Le béret : j'appelle un numéro, les deux joueurs courent chercher le béret. »\n« Un élève arbitre donne le béret et annonce le point ; on tourne les arbitres. »\n« Ensuite, le chat glacé : touché = glacé, bras écartés, on attend d'être délivré. »\n« Un camarade me délivre en passant sous mon bras : je repars jouer. »\n« On encourage son équipe sans se moquer. »\n(je fais tourner les rôles, j'ajuste les variables selon l'énergie du groupe.)"
         },
         {
          "id": "rj05e3",
-         "label": "Variables + retour au calme — 7 min",
-         "note": "« On corse : zone de délivrance protégée, ou interdiction de rester dans sa maison. »\n« Dernière manche, puis on s'arrête. »\n« Qu'a-t-on préféré : attaquer ou délivrer ? »\n« On marche, on respire, on fait redescendre le cœur. »\n« On range plots et dossards, on va boire et se laver les mains. »\n(retour au calme obligatoire.)"
+         "label": "Retour au calme — 5 min",
+         "note": "« On marche doucement pour faire redescendre le cœur. »\n« Qu'est-ce qui était facile ? difficile ? »\n« Est-ce qu'on a bien respecté les règles et l'arbitre ? »\n« On range le matériel tous ensemble. »\n« Bravo, belle séance, on rentre au calme. »\n(je fais verbaliser ; retour en classe en rang.)"
         }
        ],
-       "materiel": "Fiche EPS « Poule, renard, vipère » (+ « Le béret » en variante) : schéma, rôles d'arbitres, sécurité, variables. Plots, dossards 3 couleurs.",
-       "differenciation": "Rôles adaptés (arbitre/compteur pour élève fatigué). Variables de difficulté. Pas d'élimination."
+       "materiel": "Plots, foulards/bérets, dossards. Fiches « Le béret » et « Le chat glacé » (dispositif + variables + sécurité active/passive/affective + arbitrage).",
+       "differenciation": "Adapter le nombre de chats et la taille du terrain ; déplacement imposé (pas chassés) pour varier ; rôle d'arbitre pour un élève qui a besoin de souffler.",
+       "leviers": "🧰 Pour engager les plus timides : commencer par 2 chats seulement, terrain plus petit. Valoriser autant les délivreurs que les attrapeurs. Faire reformuler la règle par un élève AVANT de jouer."
       }
      ]
     },
     {
-     "id": "slot-20270105-8",
+     "id": "slot-20270105-rec2",
      "disciplineId": "recreation",
      "start": "15:10",
      "end": "15:40",
@@ -17067,17 +17413,24 @@
        "aReprendre": "",
        "devoirs": "",
        "notesProchaine": "",
-       "updatedAt": 1798537159069,
-       "id": "rj05rec2",
+       "updatedAt": 1798631574563,
+       "id": "slot-20270105-rec2",
        "disciplineId": "recreation",
        "title": "Récréation",
-       "deroulement": []
+       "objectif": "",
+       "competence": "",
+       "competenceRef": "",
+       "deroulement": [],
+       "materiel": "",
+       "differenciation": "",
+       "leviers": ""
       }
-     ]
+     ],
+     "kind": "recreation"
     },
     {
-     "id": "slot-20270105-9",
-     "disciplineId": "autre",
+     "id": "slot-20270105-geo",
+     "disciplineId": "qlm",
      "start": "15:40",
      "end": "16:00",
      "activities": [
@@ -17086,9 +17439,9 @@
         "classe"
        ],
        "progPeriode": "P3",
-       "progDomaine": "Vie de classe",
-       "progSequence": "Rituels",
-       "progSeance": "",
+       "progDomaine": "Géographie (Questionner l'espace)",
+       "progSequence": "Les villes de France",
+       "progSeance": "Correction de l'évaluation",
        "progRef": "",
        "organisation": [
         "collectif"
@@ -17099,31 +17452,39 @@
        "video": "",
        "depassement": "",
        "correction": "",
-       "obstacles": "",
+       "obstacles": "Erreurs fréquentes : inverser est/ouest ; confondre les villes. Remédiation : boussole mémo au tableau, repère « chez nous », répétition orale situant chaque ville.",
        "bilan": "",
        "aReprendre": "",
        "devoirs": "",
        "notesProchaine": "",
-       "updatedAt": 1798537159069,
-       "id": "rj05net",
-       "disciplineId": "autre",
-       "title": "Nettoyage et rangement de la classe",
-       "objectif": "Prendre soin de l'espace et du matériel communs ; ranger les classeurs.",
-       "competence": "Participer à l'entretien de l'espace de vie ; coopérer.",
-       "competenceRef": "Transversal — autonomie, vie collective (EMC).",
+       "updatedAt": 1798631574563,
+       "id": "rj05geo",
+       "disciplineId": "qlm",
+       "title": "Géographie — Correction collective de l'évaluation « Les villes de France »",
+       "objectif": "Rendre et corriger ensemble l'évaluation sur les villes de France ; replacer les villes sur la carte muette et revoir les points cardinaux.",
+       "competence": "Se repérer sur une carte de France : situer de grandes villes et utiliser les points cardinaux.",
+       "competenceRef": "",
        "deroulement": [
         {
-         "id": "rj05n1",
-         "label": "On range la classe — 10 min",
-         "note": "« On remet la classe en ordre : table, casier, affaires à leur place. »\n« On range les classeurs (français, maths, histoire, géo, anglais). »\n« Les responsables s'occupent des bacs et du coin lecture. »\n« On ramasse ce qui traîne, on aligne les chaises. »\n« Merci à tous ! »\n(on finit de ranger les pochettes noires terminées dans les classeurs.)"
+         "id": "rj05g1",
+         "label": "Je rends les évaluations — 6 min",
+         "note": "« Je vous rends votre évaluation sur les villes de France. »\n« On ne s'inquiète pas des erreurs : on est là pour comprendre et progresser. »\n« On regarde ensemble, et chacun corrigera en vert. »\n« Sortez un stylo vert pour corriger. »\n« On commence par la carte. »\n(je distribue les copies ; je projette la carte muette des villes.)"
+        },
+        {
+         "id": "rj05g2",
+         "label": "Correction collective — 14 min",
+         "note": "« Qui vient placer Paris ? et Saint-Étienne, près de chez nous ? »\n« On rappelle les points cardinaux : nord en haut, sud en bas, est à droite, ouest à gauche. »\n« Marseille est au sud, Lille au nord : on le dit avec les mots. »\n« Je corrige ma carte en vert, proprement. »\n« Ce qu'il faut retenir : savoir situer quelques grandes villes et dire où elles sont. »\n(je fais venir des élèves au tableau ; je reprends les erreurs les plus fréquentes.)"
         }
-       ]
+       ],
+       "materiel": "Évaluations « Les villes de France » à rendre · carte muette des villes projetée · carte des villes à apprendre (repères + points cardinaux) · stylo vert.",
+       "differenciation": "CE1 : replacer 3-4 villes + repères cardinaux simples. CE2 : toutes les villes + formuler la position avec nord-est, sud-ouest…",
+       "leviers": "🧰 « Le nord est toujours en haut de la carte. » Mémo des points cardinaux. Associer chaque ville à un repère concret (Saint-Étienne = près de chez nous ; Paris = la capitale). Faire pointer du doigt avant d'écrire."
       }
      ]
     },
     {
-     "id": "slot-20270105-10",
-     "disciplineId": "qlm",
+     "id": "slot-20270105-emc",
+     "disciplineId": "emc",
      "start": "16:00",
      "end": "16:30",
      "activities": [
@@ -17132,39 +17493,52 @@
         "classe"
        ],
        "progPeriode": "P3",
-       "progDomaine": "Géographie / Autour du monde",
-       "progSequence": "Le pays du jour — Asie",
-       "progSeance": "",
+       "progDomaine": "EMC — le respect d'autrui",
+       "progSequence": "Vivre ensemble / respecter les différences",
+       "progSeance": "Débat réglé",
        "progRef": "",
        "organisation": [
         "collectif"
        ],
        "roleEnseignant": [
-        "étayage"
+        "animateur",
+        "garant des règles"
        ],
        "video": "",
        "depassement": "",
        "correction": "",
-       "obstacles": "",
+       "obstacles": "Erreurs fréquentes : couper la parole ; se moquer ; rester muet. Remédiation : rappeler la règle, bâton de parole, amorces de phrases, petit groupe pour les plus timides.",
        "bilan": "",
        "aReprendre": "",
        "devoirs": "",
        "notesProchaine": "",
-       "updatedAt": 1798537159069,
-       "id": "rj05pays",
-       "disciplineId": "qlm",
-       "title": "Le pays du jour — Le Japon (suite)",
-       "objectif": "Approfondir le Japon (projet Autour du monde — Asie) : revoir la carte d'identité, coller les affiches, faire la dictée du pays.",
-       "competence": "Se repérer dans l'espace ; mémoriser quelques repères sur un pays.",
-       "competenceRef": "Questionner le monde — l'espace. Fil « Autour du monde ».",
+       "updatedAt": 1798631574563,
+       "id": "rj05emc",
+       "disciplineId": "emc",
+       "title": "EMC — Débat réglé : respecter les différences",
+       "objectif": "Participer à un débat réglé : après une courte vidéo, échanger autour d'une question sur le respect des différences, en respectant les règles de parole.",
+       "competence": "Prendre la parole en respectant les règles du débat ; exprimer et justifier un point de vue ; respecter autrui et ses différences.",
+       "competenceRef": "",
        "deroulement": [
         {
-         "id": "rj05p1",
-         "label": "Le Japon, suite — 15 min",
-         "note": "« On retrouve le Japon dans le projet Autour du monde. »\n« Qui se souvient : la capitale ? le grand volcan ? ce qu'on mange ? » (Tokyo, le mont Fuji, les sushis)\n« On colle les affiches du Japon dans la classe / le cahier. »\n« On fait la petite dictée du pays (CE1 / CE2). »\n« On regarde la vidéo si on a le temps. »\n(je projette depuis l'onglet Projets → Asie → Japon ; affiches : PDF fourni.)"
+         "id": "rj05i1",
+         "label": "Vidéo + règles du débat — 8 min",
+         "note": "« Pour finir la journée, on fait un débat : on réfléchit tous ensemble. »\n« D'abord, on regarde une courte vidéo, bien attentivement. »\n« On rappelle les règles : je lève la main, j'attends le bâton de parole, j'écoute. »\n« J'ai le droit de ne pas être d'accord, mais poliment, sans me moquer. »\n« Je commence par « je pense que… » ou « je ne suis pas d'accord parce que… ». »\n(je projette la vidéo puis le panneau des règles du débat.)"
+        },
+        {
+         "id": "rj05i2",
+         "label": "Le débat — 15 min",
+         "note": "« Notre question : nous sommes tous différents, pourquoi est-ce une richesse ? »\n« En quoi sommes-nous différents les uns des autres ? »\n« Comment se sent-on quand on se moque de nous ? »\n« Que peut-on faire pour que chacun se sente bien dans la classe ? »\n« Chacun écoute l'autre jusqu'au bout avant de répondre. »\n(je distribue le bâton de parole, je relance avec les questions, je reformule les idées.)"
+        },
+        {
+         "id": "rj05i3",
+         "label": "Ce qu'on retient — 7 min",
+         "note": "« On résume ce qu'on a compris tous ensemble. »\n« Nous sommes tous différents : c'est normal et c'est une chance. »\n« Chacun a ses qualités ; on apprend des autres. »\n« Dans la classe, on respecte tout le monde, on ne se moque pas, on s'entraide. »\n« On pourra noter cette phrase dans le cahier de la classe. »\n(je note la trace écrite au tableau ; lien avec la fusée du comportement.)"
         }
        ],
-       "materiel": "Onglet Projets → Autour du monde → Asie → Japon (carte d'identité, dictée, vidéo). Affiches Japon (PDF)."
+       "materiel": "Vidéo courte (type « 1 jour, 1 question » sur le respect / les différences) · panneau « Le débat réglé » à projeter (règles + question + trace écrite) · bâton de parole.",
+       "differenciation": "Donner un temps de réflexion individuel (dessiner/dire une idée à son voisin) avant le grand groupe pour les élèves qui osent moins.",
+       "leviers": "🧰 Donner des amorces de phrases affichées (« je pense que… », « je ne suis pas d'accord parce que… ») pour oser parler. Le bâton de parole matérialise le tour. Reformuler/valoriser chaque prise de parole, surtout des élèves réservés."
       }
      ]
     }
