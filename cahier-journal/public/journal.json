@@ -15731,7 +15731,7 @@
   },
   {
    "date": "2027-01-04",
-   "updatedAt": 1798629912925,
+   "updatedAt": 1798630500550,
    "info": {
     "rappels": [
      {
@@ -16456,7 +16456,7 @@
        "progPeriode": "P3",
        "progDomaine": "Coopérer et s'opposer",
        "progSequence": "Jeux collectifs",
-       "progSeance": "Nouveaux jeux + arbitrage",
+       "progSeance": "Béret + chat glacé + arbitrage",
        "progRef": "",
        "organisation": [
         "collectif"
@@ -16473,10 +16473,10 @@
        "aReprendre": "",
        "devoirs": "",
        "notesProchaine": "",
-       "updatedAt": 1798629912925,
+       "updatedAt": 1798630500550,
        "id": "rj04eps",
        "disciplineId": "eps",
-       "title": "EPS — Jeux collectifs : le béret / poule-renard-vipère (avec arbitrage)",
+       "title": "EPS — Jeux collectifs : le béret / le chat glacé (avec arbitrage)",
        "objectif": "Coopérer et s'opposer dans de nouveaux jeux de cour ; courir, réagir, respecter les règles ; tenir un rôle d'arbitre.",
        "competence": "Coopérer et s'opposer ; adapter ses déplacements ; arbitrer (observer, compter, faire respecter la règle).",
        "competenceRef": "Programme d'EPS du cycle 2 (2018/2020) — champ « coopérer et s'opposer ».",
@@ -16489,7 +16489,7 @@
         {
          "id": "rj04e2",
          "label": "Le jeu + arbitrage — 25 min",
-         "note": "« Aujourd'hui : le béret (ou poule-renard-vipère). Je vous explique la règle. »\n« À chaque manche, un élève est ARBITRE : il surveille les touches et annonce le point. »\n« On écoute l'arbitre, on accepte sa décision, on ne discute pas. »\n« On joue plusieurs manches et on change l'arbitre à chaque fois. »\n« On encourage son équipe sans se moquer des autres. »\n(je lance le jeu, je supervise la sécurité ; l'arbitrage tourne pour que chacun essaie.)"
+         "note": "« Aujourd'hui : le béret (ou le chat glacé). Je vous explique la règle. »\n« À chaque manche, un élève est ARBITRE : il surveille les touches et annonce le point. »\n« On écoute l'arbitre, on accepte sa décision, on ne discute pas. »\n« On joue plusieurs manches et on change l'arbitre à chaque fois. »\n« On encourage son équipe sans se moquer des autres. »\n(je lance le jeu, je supervise la sécurité ; l'arbitrage tourne pour que chacun essaie.)"
         },
         {
          "id": "rj04e3",
@@ -16497,7 +16497,7 @@
          "note": "« On corse un peu : on change une règle (couloir, nombre de chasseurs, déplacement imposé). »\n« Dernière manche, puis on s'arrête. »\n« Qu'est-ce qui était plus facile avec un arbitre ? »\n« On marche doucement pour faire redescendre le cœur, on respire. »\n« On range les plots et les dossards, on va boire et se laver les mains. »\n(retour au calme obligatoire ; bilan oral sur le rôle d'arbitre.)"
         }
        ],
-       "materiel": "Fiche EPS « Le béret » et « Poule, renard, vipère » (schéma de terrain, rôles d'arbitres, sécurité, variables). Plots, dossards, un foulard (béret).",
+       "materiel": "Fiche EPS « Le béret » et « Le chat glacé » (schéma de terrain, rôles d'arbitres, sécurité, variables). Plots, dossards, un foulard (béret).",
        "differenciation": "Rôles adaptés : un élève fatigué/à besoins devient arbitre ou compteur de points. Variables pour ajuster la difficulté (distances, nombre de chasseurs). On n'enlève jamais un élève du jeu.",
        "leviers": "Arbitre : je ne lui confie qu'UNE chose à surveiller (les touches OU la prison). Je matérialise chaque zone avec des plots de couleur. Élève passif ou fatigué : rôle de compteur de points. Je rappelle la règle du plus fort avec un schéma simple."
       }

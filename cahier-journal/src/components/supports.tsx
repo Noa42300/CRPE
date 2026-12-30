@@ -26,7 +26,7 @@ import { CleopatreDiapo, CleopatreLecon, CleopatreExos } from "./EgypteCleopatre
 import { HieroglyphesDiapo, HieroglyphesLecon, FicheHieroPrenom } from "./Hieroglyphes";
 import { ProductionEcritEgypte } from "./ProductionEcritEgypte";
 import { PaysagesDiapo, PaysagesLecon, PaysagesExos } from "./PaysagesFrance";
-import { EpsSportCo6v6, EpsEpervier, EpsBeret, EpsPouleRenardVipere } from "./EpsTerrainSupport";
+import { EpsSportCo6v6, EpsEpervier, EpsBeret, EpsPouleRenardVipere, EpsChatGlace } from "./EpsTerrainSupport";
 import { ProblemeDuJour } from "./RituelProblemeJour";
 import { PairsImpairsDiapo, PairsImpairsLecon, FichePairsImpairsCE1, FichePairsImpairsCE2 } from "./NombresPairsImpairs";
 import { FeelingsDiapo, FeelingsLecon, FeelingsJeu } from "./AnglaisFeelings";
@@ -1546,7 +1546,7 @@ export function supportsForActivity(activityId: string): SupportFourni[] {
     case "rj04eps":
       return [
         { key: "eps-beret", label: "EPS — Le béret (course & opposition, avec arbitrage + variables)", node: <EpsBeret /> },
-        { key: "eps-prv", label: "EPS — Poule, renard, vipère (coopérer/s'opposer, avec arbitrage)", node: <EpsPouleRenardVipere /> },
+        { key: "eps-chatglace", label: "EPS — Le chat glacé (jeu simple : course & délivrance, avec arbitrage)", node: <EpsChatGlace /> },
       ];
     case "rj04pays":
       return []; // Pays du jour = Japon → onglet Projets (Autour du monde → Asie). Affiches : PDF fourni.
