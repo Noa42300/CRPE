@@ -46,6 +46,7 @@ import { DossierAutonomieCE1 } from "./DossierAutonomieCE1";
 import { FormesPhrasesDiapo, FormesPhrasesLecon, FormesPhrasesDecouverte, FicheFormesCE1, FicheFormesCE2, FicheRevisionTypesFormesCE1, FicheRevisionTypesFormesCE2, EvalTypesFormesCE1, EvalTypesFormesCE2 } from "./FormesDePhrases";
 import { AdjectifDiapo, AdjectifDecouverte, AdjectifLecon, FicheAdjectifCE1, FicheAdjectifCE2, EvalAdjectifCE1, EvalAdjectifCE2 } from "./Adjectif";
 import { JeuAdjectifsContraires, JeuAdjectifsAccord, AutocorrectionAdjectifs } from "./JeuxAdjectifs";
+import { PauseActiveBouge } from "./PauseActiveBouge";
 import { NumerationDiapo, NumerationLecon, FicheNumerationCE1, FicheNumerationCE2, SuiteNombresDiapo, SuiteNombresLecon, SuiteNombresLeconX2, FicheSuiteCE1, FicheSuiteCE2, EvalCollectionCE1, EvalCollectionCE2, AtelierEchanges } from "./Numeration";
 import { EvalLettresCE1, EvalLettresCE2 } from "./EvalEcritureLettres";
 import { GeoVillesDiapo, GeoVillesLecon, GeoVillesExos, CarteVillesAApprendre, CarteVillesMuetteFiche, EvalVillesMersFiche } from "./GeoVillesFrance";
@@ -1061,6 +1062,10 @@ const DENOMBRE_CE2_2P: FicheData = {
 
 
 export function supportsForActivity(activityId: string): SupportFourni[] {
+  // Pauses actives : tout créneau de pause (id en …-p<N>a) propose la pause animée à projeter.
+  if (/-p\d+a$/.test(activityId) || activityId.startsWith("pausebouge")) {
+    return [{ key: "pause-bouge", label: "Pause active à projeter — « Bouge comme le bonhomme ! »", node: <PauseActiveBouge /> }];
+  }
   if (activityId in EPS_SEQ) {
     const f = EPS_SEQ[activityId];
     const list: SupportFourni[] = [
