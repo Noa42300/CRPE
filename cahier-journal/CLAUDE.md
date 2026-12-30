@@ -4,6 +4,31 @@ Application personnelle et privée d'un·e enseignant·e (PES, classe CE1-CE2
 à double niveau). 100 % locale (IndexedDB), hors ligne (PWA), déployée sur
 GitHub Pages. Aucune donnée élève ne quitte l'appareil.
 
+## Format de journée P3 — SÉANCES COURTES + PAUSES (IMPORTANT, permanent)
+
+- À partir de la **rentrée P3**, le format est : **séances de 25-30 min maximum**,
+  puis **une petite pause active (≈2 min)**, puis séance suivante, etc. **Plus de
+  créneaux d'1 h** : c'est trop lourd pour la concentration des CE1-CE2.
+- Respecter les **volumes horaires** (français 300 min / maths 135 min sur les 2
+  jours) et les **récréations** (10 h 10-10 h 40, 15 h 10-15 h 40) : on découpe les
+  volumes en blocs courts, on n'y touche pas au total.
+- Caler une **pause active** entre deux séances (le composant pause active existe).
+
+## Coin méthode & leviers didactiques — POUR CHAQUE ACTIVITÉ (IMPORTANT, permanent)
+
+- Chaque activité (séance **et** rituel) a un champ **`leviers`** : un **coin méthode
+  POUR LE MAÎTRE**, distinct de `obstacles`. On y range les **techniques concrètes,
+  analogies et « leviers » didactiques** à donner **sur le moment** pour expliquer
+  plus simplement et débloquer vite (l'enseignant prend les élèves en difficulté au
+  fond de la classe). C'est **le plus important** pour lui.
+- Exemples : multiplication → « on fait des **paquets égaux** » ; soustraction 28−7 →
+  « je décompose / je recule de 7 sur la file » ; accord → « je dis le groupe à voix
+  haute, j'entends le féminin ». Toujours **concret, imagé, actionnable immédiatement**.
+- S'affiche dans l'éditeur de séance (section « 🧰 Coin méthode & leviers didactiques »)
+  et sur la **fiche de préparation**. Le remplir pour **toutes** les séances/rituels.
+- Possibilité d'une **petite « case Méthode » illustrée sur la fiche élève** (ex. calcul
+  mental) montrant la technique à l'élève.
+
 ## Règle de rédaction des contenus pédagogiques (IMPORTANT)
 
 Quand j'ajoute des **séances, séquences, rituels, progressions,

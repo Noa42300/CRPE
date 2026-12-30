@@ -81,6 +81,14 @@ export interface Activity {
    */
   obstacles?: string;
 
+  /**
+   * Coin méthode / leviers didactiques POUR LE MAÎTRE : comment expliquer
+   * simplement, les techniques concrètes et les analogies à donner sur le moment
+   * (ex. multiplication → « on fait des paquets égaux »). Pensé pour prendre les
+   * élèves en difficulté au fond de la classe et débloquer vite. Anticipé AVANT.
+   */
+  leviers?: string;
+
   /** Suivi après la séance. */
   bilan: string;
   aReprendre: string;

@@ -191,6 +191,13 @@ export function FichePrepA4({
         </section>
       )}
 
+      {a.leviers && (
+        <section style={{ marginBottom: "4mm" }}>
+          <h2 style={secTitle}>🧰 Coin méthode &amp; leviers didactiques</h2>
+          <div style={{ fontSize: "13px", lineHeight: 1.5, whiteSpace: "pre-line", background: "#fef9c3", border: "1px solid #fde047", borderRadius: "4px", padding: "3mm" }}>{a.leviers}</div>
+        </section>
+      )}
+
       {/* Bilan à remplir */}
       <section>
         <h2 style={secTitle}>Bilan / observations (après la séance)</h2>

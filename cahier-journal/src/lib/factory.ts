@@ -56,6 +56,7 @@ export function emptyActivity(niveaux: string[] = ["classe"]): Activity {
     depassement: "",
     correction: "",
     obstacles: "",
+    leviers: "",
     bilan: "",
     aReprendre: "",
     devoirs: "",

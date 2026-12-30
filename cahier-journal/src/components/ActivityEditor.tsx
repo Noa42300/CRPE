@@ -346,6 +346,17 @@ export function ActivityEditor({
         </Field>
       </Disclosure>
 
+      <Disclosure title="🧰 Coin méthode & leviers didactiques" defaultOpen={!!activity.leviers}>
+        <Field label="Méthode / techniques à donner (pour le maître)" hint="Comment expliquer simplement, les techniques et analogies concrètes à donner sur le moment (ex. multiplication → « on fait des paquets égaux »).">
+          <AutoTextarea
+            className="min-h-[80px]"
+            value={activity.leviers ?? ""}
+            onChange={(e) => set("leviers", e.target.value)}
+            placeholder="ex : Pour 28 − 7 : je décompose… / Technique des paquets… / Analogie…"
+          />
+        </Field>
+      </Disclosure>
+
       <Disclosure title="Bilan (après la séance)">
         <div className="space-y-3">
           <Field label="Bilan à chaud" hint="Ce qui a fonctionné / n'a pas fonctionné, difficultés, élèves à revoir">
