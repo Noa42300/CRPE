@@ -15731,7 +15731,7 @@
   },
   {
    "date": "2027-01-04",
-   "updatedAt": 1798536337218,
+   "updatedAt": 1798629912925,
    "info": {
     "rappels": [
      {
@@ -15771,7 +15771,7 @@
        "aReprendre": "",
        "devoirs": "",
        "notesProchaine": "",
-       "updatedAt": 1798536337218,
+       "updatedAt": 1798629912925,
        "id": "rj04rit",
        "disciplineId": "autre",
        "title": "Rituel du matin — Le problème du jour",
@@ -15786,7 +15786,8 @@
         }
        ],
        "materiel": "Support « Le problème du jour » (à projeter). Cahier gris. Énoncés CE1/CE2 + correction côté maître intégrés.",
-       "differenciation": "CE1 : énoncé court, petits nombres (addition/soustraction). CE2 : énoncé plus long, 2 étapes ou multiplication. Élève fragile : énoncé lu avec lui, schéma pour visualiser."
+       "differenciation": "CE1 : énoncé court, petits nombres (addition/soustraction). CE2 : énoncé plus long, 2 étapes ou multiplication. Élève fragile : énoncé lu avec lui, schéma pour visualiser.",
+       "leviers": "Pour débloquer un élève : je lui fais REFORMULER l'histoire avec ses mots, puis je DESSINE la situation (schéma en barres : ce qu'on a / ce qu'on cherche). Je souligne la question avec lui. Technique clé : « on MET ENSEMBLE (+) ou on RETIRE (−) ? ». Petits nombres pour tester la bonne opération."
       }
      ]
     },
@@ -15820,7 +15821,7 @@
        "aReprendre": "",
        "devoirs": "",
        "notesProchaine": "",
-       "updatedAt": 1798536337218,
+       "updatedAt": 1798629912925,
        "id": "rj04fr",
        "disciplineId": "francais",
        "title": "Français — L'adjectif : ateliers jeux de cartes (révision)",
@@ -15845,15 +15846,55 @@
         }
        ],
        "materiel": "2 jeux de cartes à découper (PDF fourni) : paquet 1 « Les contraires », paquet 2 « Le bon accord ». En bonus pour les rapides : le jeu « Qui est-ce ? » (étiquettes animaux). Pochettes pour ranger.",
-       "differenciation": "CE1 : paquet « contraires » (lexique) en priorité ; aide pour lire les cartes. CE2 : paquet « accord » (genre et nombre), on exige la justification. Rapides : jeu « Qui est-ce ? » ou écrire une phrase."
+       "differenciation": "CE1 : paquet « contraires » (lexique) en priorité ; aide pour lire les cartes. CE2 : paquet « accord » (genre et nombre), on exige la justification. Rapides : jeu « Qui est-ce ? » ou écrire une phrase.",
+       "leviers": "Accord : je fais DIRE le groupe à voix haute (« une fleur… joli ou jolie ? » → on entend le féminin) ; astuce « si je peux mettre « très » devant, c'est un adjectif ». Contraires : je donne le début (« le contraire de grand, c'est p… ») + le GESTE avec les mains (grand/petit). Pour un rapide : il invente une phrase avec la paire."
+      }
+     ]
+    },
+    {
+     "id": "slot-20270104-p1",
+     "disciplineId": "autre",
+     "start": "09:15",
+     "end": "09:20",
+     "activities": [
+      {
+       "id": "slot-20270104-p1a",
+       "disciplineId": "autre",
+       "title": "Pause active 🤸 (2 min)",
+       "niveaux": [
+        "classe"
+       ],
+       "progPeriode": "P3",
+       "progDomaine": "",
+       "progSequence": "",
+       "progSeance": "",
+       "progRef": "",
+       "objectif": "Petite pause active pour relancer la concentration (étirements, jumping jacks, respiration).",
+       "competence": "",
+       "competenceRef": "",
+       "organisation": [],
+       "roleEnseignant": [],
+       "deroulement": [],
+       "materiel": "",
+       "video": "",
+       "depassement": "",
+       "correction": "",
+       "obstacles": "",
+       "leviers": "",
+       "bilan": "",
+       "aReprendre": "",
+       "devoirs": "",
+       "notesProchaine": "",
+       "differenciation": "",
+       "updatedAt": 1798629912925
       }
      ]
     },
     {
      "id": "slot-20270104-2",
      "disciplineId": "francais",
-     "start": "09:15",
-     "end": "09:40",
+     "start": "09:20",
+     "end": "09:45",
      "activities": [
       {
        "niveaux": [
@@ -15879,7 +15920,7 @@
        "aReprendre": "",
        "devoirs": "",
        "notesProchaine": "",
-       "updatedAt": 1798536337218,
+       "updatedAt": 1798629912925,
        "id": "rj04fr",
        "disciplineId": "francais",
        "title": "Français — L'adjectif : ateliers jeux de cartes (révision)",
@@ -15904,14 +15945,15 @@
         }
        ],
        "materiel": "2 jeux de cartes à découper (PDF fourni) : paquet 1 « Les contraires », paquet 2 « Le bon accord ». En bonus pour les rapides : le jeu « Qui est-ce ? » (étiquettes animaux). Pochettes pour ranger.",
-       "differenciation": "CE1 : paquet « contraires » (lexique) en priorité ; aide pour lire les cartes. CE2 : paquet « accord » (genre et nombre), on exige la justification. Rapides : jeu « Qui est-ce ? » ou écrire une phrase."
+       "differenciation": "CE1 : paquet « contraires » (lexique) en priorité ; aide pour lire les cartes. CE2 : paquet « accord » (genre et nombre), on exige la justification. Rapides : jeu « Qui est-ce ? » ou écrire une phrase.",
+       "leviers": "Accord : je fais DIRE le groupe à voix haute (« une fleur… joli ou jolie ? » → on entend le féminin) ; astuce « si je peux mettre « très » devant, c'est un adjectif ». Contraires : je donne le début (« le contraire de grand, c'est p… ») + le GESTE avec les mains (grand/petit). Pour un rapide : il invente une phrase avec la paire."
       }
      ]
     },
     {
      "id": "slot-20270104-3",
      "disciplineId": "maths",
-     "start": "09:40",
+     "start": "09:45",
      "end": "10:10",
      "activities": [
       {
@@ -15939,7 +15981,7 @@
        "aReprendre": "",
        "devoirs": "",
        "notesProchaine": "",
-       "updatedAt": 1798536337218,
+       "updatedAt": 1798629912925,
        "id": "rj04mu",
        "disciplineId": "maths",
        "title": "Maths — Les nombres pairs et impairs (découverte)",
@@ -15964,17 +16006,21 @@
         }
        ],
        "materiel": "Diaporama « pairs et impairs » (défi + jeu de tri). Vidéo Maître Lucas (bibliothèque, « pairs et impairs »). Leçon à coller (cahier rouge). Fiches CE1/CE2. Jetons/ardoise pour la manipulation.",
-       "differenciation": "CE1 : nombres jusqu'à 20, manipulation de jetons, repérage des unités. CE2 : jusqu'à 100, tri en tableau, petit problème (partage 2 par 2). Élève fragile : jetons pour montrer le reste, file numérique colorée (pairs en vert)."
+       "differenciation": "CE1 : nombres jusqu'à 20, manipulation de jetons, repérage des unités. CE2 : jusqu'à 100, tri en tableau, petit problème (partage 2 par 2). Élève fragile : jetons pour montrer le reste, file numérique colorée (pairs en vert).",
+       "leviers": "Technique des PAQUETS DE 2 : je fais ranger les jetons 2 par 2 ; s'il reste 1 tout seul → impair. Astuce rapide : « je ne regarde que le DERNIER chiffre » (0-2-4-6-8 = pair). Analogie : « un nombre pair, on peut le partager à 2 copains sans dispute ». Élève bloqué : file numérique avec les pairs coloriés en vert."
       }
      ]
     },
     {
-     "id": "slot-20270104-4",
+     "id": "slot-20270104-rec",
      "disciplineId": "recreation",
      "start": "10:10",
      "end": "10:40",
      "activities": [
       {
+       "id": "slot-20270104-recx",
+       "disciplineId": "recreation",
+       "title": "Récréation",
        "niveaux": [
         "classe"
        ],
@@ -15983,28 +16029,131 @@
        "progSequence": "",
        "progSeance": "",
        "progRef": "",
+       "objectif": "",
+       "competence": "",
+       "competenceRef": "",
        "organisation": [],
        "roleEnseignant": [],
+       "deroulement": [],
+       "materiel": "",
        "video": "",
        "depassement": "",
        "correction": "",
        "obstacles": "",
+       "leviers": "",
        "bilan": "",
        "aReprendre": "",
        "devoirs": "",
        "notesProchaine": "",
-       "updatedAt": 1798536337218,
-       "id": "rj04rec",
-       "disciplineId": "recreation",
-       "title": "Récréation",
-       "deroulement": []
+       "differenciation": "",
+       "updatedAt": 1798629912925
+      }
+     ]
+    },
+    {
+     "id": "slot-20270104-4",
+     "disciplineId": "maths",
+     "start": "10:40",
+     "end": "11:05",
+     "activities": [
+      {
+       "niveaux": [
+        "classe"
+       ],
+       "progPeriode": "P3",
+       "progDomaine": "Nombres et calculs",
+       "progSequence": "Pairs et impairs",
+       "progSeance": "Découverte",
+       "progRef": "",
+       "organisation": [
+        "collectif",
+        "individuel"
+       ],
+       "roleEnseignant": [
+        "étayage",
+        "correction"
+       ],
+       "video": "https://www.maitrelucas.fr/",
+       "depassement": "",
+       "correction": "CE1 : pairs = 6, 10, 8, 2. CE2 ex.1 pairs = 40, 68, 90, 46, 100 ; ex.2 pairs = 12, 48, 70, 54 / impairs = 25, 63, 81, 97 ; ex.3 : faux, vrai, vrai ; ex.4 : non, 25 est impair (12 paires et il reste 1).",
+       "obstacles": "Erreurs fréquentes : croire que « pair = petit » ; regarder le mauvais chiffre ; oublier le 0 (pair). Remédiation : revenir au partage 2 par 2 concret, insister « c'est le DERNIER chiffre qui compte », afficher 0 2 4 6 8.",
+       "bilan": "",
+       "aReprendre": "",
+       "devoirs": "",
+       "notesProchaine": "",
+       "updatedAt": 1798629912925,
+       "id": "rj04mu",
+       "disciplineId": "maths",
+       "title": "Maths — Les nombres pairs et impairs (découverte)",
+       "objectif": "Découvrir les nombres pairs et impairs : un nombre est pair s'il se range 2 par 2 sans reste ; reconnaître au chiffre des unités.",
+       "competence": "Distinguer un nombre pair d'un nombre impair ; justifier (partage en 2, chiffre des unités).",
+       "competenceRef": "Programme de mathématiques du cycle 2 — BO n° 41 du 31 octobre 2024, domaine « nombres et calculs ».",
+       "deroulement": [
+        {
+         "id": "rj04m1",
+         "label": "Le défi + découverte (jeu de tri) — 25 min",
+         "note": "« Défi : j'ai 12 gommes, je veux les partager en 2 tas égaux. Et avec 7 gommes, est-ce possible ? »\n« On essaie sur l'ardoise ou avec des jetons, puis on en parle. »\n« 12, on peut : 6 et 6, rien ne reste → c'est un nombre PAIR. »\n« 7, il reste 1 tout seul → c'est un nombre IMPAIR. »\n« Le truc : je regarde le chiffre des unités. Pair = 0, 2, 4, 6, 8 ; impair = 1, 3, 5, 7, 9. »\n« Jeu de tri projeté : pair (vert) ou impair (rouge) ? On vérifie ensemble. »"
+        },
+        {
+         "id": "rj04m2",
+         "label": "Pause active (2 min)",
+         "note": "« On se lève, petite pause active de 2 minutes avant d'écrire. »\n(vue « Pause active » ; on reprend au calme.)"
+        },
+        {
+         "id": "rj04m3",
+         "label": "Vidéo Maître Lucas + exercices — 25 min",
+         "note": "« On regarde la petite vidéo de Maître Lucas sur les nombres pairs et impairs. »\n« Qu'est-ce qu'on retient ? » (pair = 2 par 2 sans reste ; on regarde les unités)\n« On colle la leçon dans le cahier rouge. »\n« Puis chacun sa fiche : CE1, je reconnais ; CE2, jusqu'à 100 + un problème. »\n« Si j'ai fini, je m'entraîne à dire si un grand nombre est pair ou impair. »\n(je lance la vidéo (bibliothèque Maître Lucas, « pairs et impairs ») ; je corrige au fil de l'eau.)"
+        }
+       ],
+       "materiel": "Diaporama « pairs et impairs » (défi + jeu de tri). Vidéo Maître Lucas (bibliothèque, « pairs et impairs »). Leçon à coller (cahier rouge). Fiches CE1/CE2. Jetons/ardoise pour la manipulation.",
+       "differenciation": "CE1 : nombres jusqu'à 20, manipulation de jetons, repérage des unités. CE2 : jusqu'à 100, tri en tableau, petit problème (partage 2 par 2). Élève fragile : jetons pour montrer le reste, file numérique colorée (pairs en vert).",
+       "leviers": "Technique des PAQUETS DE 2 : je fais ranger les jetons 2 par 2 ; s'il reste 1 tout seul → impair. Astuce rapide : « je ne regarde que le DERNIER chiffre » (0-2-4-6-8 = pair). Analogie : « un nombre pair, on peut le partager à 2 copains sans dispute ». Élève bloqué : file numérique avec les pairs coloriés en vert."
+      }
+     ]
+    },
+    {
+     "id": "slot-20270104-p2",
+     "disciplineId": "autre",
+     "start": "11:05",
+     "end": "11:10",
+     "activities": [
+      {
+       "id": "slot-20270104-p2a",
+       "disciplineId": "autre",
+       "title": "Pause active 🤸 (2 min)",
+       "niveaux": [
+        "classe"
+       ],
+       "progPeriode": "P3",
+       "progDomaine": "",
+       "progSequence": "",
+       "progSeance": "",
+       "progRef": "",
+       "objectif": "Petite pause active pour relancer la concentration (étirements, jumping jacks, respiration).",
+       "competence": "",
+       "competenceRef": "",
+       "organisation": [],
+       "roleEnseignant": [],
+       "deroulement": [],
+       "materiel": "",
+       "video": "",
+       "depassement": "",
+       "correction": "",
+       "obstacles": "",
+       "leviers": "",
+       "bilan": "",
+       "aReprendre": "",
+       "devoirs": "",
+       "notesProchaine": "",
+       "differenciation": "",
+       "updatedAt": 1798629912925
       }
      ]
     },
     {
      "id": "slot-20270104-5",
      "disciplineId": "maths",
-     "start": "10:40",
+     "start": "11:10",
      "end": "11:30",
      "activities": [
       {
@@ -16032,7 +16181,7 @@
        "aReprendre": "",
        "devoirs": "",
        "notesProchaine": "",
-       "updatedAt": 1798536337218,
+       "updatedAt": 1798629912925,
        "id": "rj04mu",
        "disciplineId": "maths",
        "title": "Maths — Les nombres pairs et impairs (découverte)",
@@ -16057,17 +16206,21 @@
         }
        ],
        "materiel": "Diaporama « pairs et impairs » (défi + jeu de tri). Vidéo Maître Lucas (bibliothèque, « pairs et impairs »). Leçon à coller (cahier rouge). Fiches CE1/CE2. Jetons/ardoise pour la manipulation.",
-       "differenciation": "CE1 : nombres jusqu'à 20, manipulation de jetons, repérage des unités. CE2 : jusqu'à 100, tri en tableau, petit problème (partage 2 par 2). Élève fragile : jetons pour montrer le reste, file numérique colorée (pairs en vert)."
+       "differenciation": "CE1 : nombres jusqu'à 20, manipulation de jetons, repérage des unités. CE2 : jusqu'à 100, tri en tableau, petit problème (partage 2 par 2). Élève fragile : jetons pour montrer le reste, file numérique colorée (pairs en vert).",
+       "leviers": "Technique des PAQUETS DE 2 : je fais ranger les jetons 2 par 2 ; s'il reste 1 tout seul → impair. Astuce rapide : « je ne regarde que le DERNIER chiffre » (0-2-4-6-8 = pair). Analogie : « un nombre pair, on peut le partager à 2 copains sans dispute ». Élève bloqué : file numérique avec les pairs coloriés en vert."
       }
      ]
     },
     {
-     "id": "slot-20270104-6",
+     "id": "slot-20270104-rep",
      "disciplineId": "cantine",
      "start": "11:30",
      "end": "13:30",
      "activities": [
       {
+       "id": "slot-20270104-repx",
+       "disciplineId": "cantine",
+       "title": "Pause méridienne",
        "niveaux": [
         "classe"
        ],
@@ -16076,29 +16229,32 @@
        "progSequence": "",
        "progSeance": "",
        "progRef": "",
+       "objectif": "",
+       "competence": "",
+       "competenceRef": "",
        "organisation": [],
        "roleEnseignant": [],
+       "deroulement": [],
+       "materiel": "",
        "video": "",
        "depassement": "",
        "correction": "",
        "obstacles": "",
+       "leviers": "",
        "bilan": "",
        "aReprendre": "",
        "devoirs": "",
        "notesProchaine": "",
-       "updatedAt": 1798536337218,
-       "id": "rj04rep",
-       "disciplineId": "cantine",
-       "title": "Pause méridienne",
-       "deroulement": []
+       "differenciation": "",
+       "updatedAt": 1798629912925
       }
      ]
     },
     {
-     "id": "slot-20270104-7",
+     "id": "slot-20270104-6",
      "disciplineId": "francais",
      "start": "13:30",
-     "end": "14:00",
+     "end": "13:55",
      "activities": [
       {
        "niveaux": [
@@ -16124,7 +16280,7 @@
        "aReprendre": "",
        "devoirs": "",
        "notesProchaine": "",
-       "updatedAt": 1798536337218,
+       "updatedAt": 1798629912925,
        "id": "rj04lect",
        "disciplineId": "francais",
        "title": "Lecture — Rallye lecture (atelier différencié CE1 / CE2)",
@@ -16149,15 +16305,55 @@
         }
        ],
        "materiel": "Fiches rallye lecture CE1 (« Le petit renard ») et CE2 (« Le bonhomme de neige ») — texte + questions + corrigé pour l'autocorrection. Coin lecture pour les rapides.",
-       "differenciation": "CE1 : texte court, questions à réponse localisée + dessin. CE2 : texte plus long, questions d'inférence et réponses rédigées. Élève fragile : lecture accompagnée, questions lues avec lui."
+       "differenciation": "CE1 : texte court, questions à réponse localisée + dessin. CE2 : texte plus long, questions d'inférence et réponses rédigées. Élève fragile : lecture accompagnée, questions lues avec lui.",
+       "leviers": "Lecteur fragile : je lis la question avec lui et je lui fais SURLIGNER où c'est écrit dans le texte (« montre-moi avec ton doigt »). On lit le texte en 2 fois. Technique : relire seulement le paragraphe qui parle de la question, pas tout le texte."
       }
      ]
     },
     {
-     "id": "slot-20270104-8",
+     "id": "slot-20270104-p3",
+     "disciplineId": "autre",
+     "start": "13:55",
+     "end": "14:00",
+     "activities": [
+      {
+       "id": "slot-20270104-p3a",
+       "disciplineId": "autre",
+       "title": "Pause active 🤸 (2 min)",
+       "niveaux": [
+        "classe"
+       ],
+       "progPeriode": "P3",
+       "progDomaine": "",
+       "progSequence": "",
+       "progSeance": "",
+       "progRef": "",
+       "objectif": "Petite pause active pour relancer la concentration (étirements, jumping jacks, respiration).",
+       "competence": "",
+       "competenceRef": "",
+       "organisation": [],
+       "roleEnseignant": [],
+       "deroulement": [],
+       "materiel": "",
+       "video": "",
+       "depassement": "",
+       "correction": "",
+       "obstacles": "",
+       "leviers": "",
+       "bilan": "",
+       "aReprendre": "",
+       "devoirs": "",
+       "notesProchaine": "",
+       "differenciation": "",
+       "updatedAt": 1798629912925
+      }
+     ]
+    },
+    {
+     "id": "slot-20270104-7",
      "disciplineId": "anglais",
      "start": "14:00",
-     "end": "14:30",
+     "end": "14:25",
      "activities": [
       {
        "niveaux": [
@@ -16183,7 +16379,7 @@
        "aReprendre": "",
        "devoirs": "",
        "notesProchaine": "",
-       "updatedAt": 1798536337218,
+       "updatedAt": 1798629912925,
        "id": "rj04ang",
        "disciplineId": "anglais",
        "title": "Anglais — The feelings (P3, séquence 1)",
@@ -16203,12 +16399,52 @@
         }
        ],
        "materiel": "Diaporama « The feelings » (flashcards + prononciation + jeu de mime) à projeter. Cahier violet (anglais) pour coller les flashcards plus tard.",
-       "differenciation": "Tous à l'oral. CE2 : on vise la phrase complète « I am… » et la question « Are you…? ». CE1 : le mot seul suffit. Élève timide : rôle de « juge » qui valide les réponses."
+       "differenciation": "Tous à l'oral. CE2 : on vise la phrase complète « I am… » et la question « Are you…? ». CE1 : le mot seul suffit. Élève timide : rôle de « juge » qui valide les réponses.",
+       "leviers": "J'associe un GESTE à chaque mot (sourire = happy, poings serrés = angry, bâillement = sleepy, main sur le ventre = hungry) : le geste déclenche le mot. Je répète en rythme. Pour différencier happy / hungry : j'exagère le son de début et de fin."
       }
      ]
     },
     {
-     "id": "slot-20270104-9",
+     "id": "slot-20270104-p4",
+     "disciplineId": "autre",
+     "start": "14:25",
+     "end": "14:30",
+     "activities": [
+      {
+       "id": "slot-20270104-p4a",
+       "disciplineId": "autre",
+       "title": "Pause active 🤸 (2 min)",
+       "niveaux": [
+        "classe"
+       ],
+       "progPeriode": "P3",
+       "progDomaine": "",
+       "progSequence": "",
+       "progSeance": "",
+       "progRef": "",
+       "objectif": "Petite pause active pour relancer la concentration (étirements, jumping jacks, respiration).",
+       "competence": "",
+       "competenceRef": "",
+       "organisation": [],
+       "roleEnseignant": [],
+       "deroulement": [],
+       "materiel": "",
+       "video": "",
+       "depassement": "",
+       "correction": "",
+       "obstacles": "",
+       "leviers": "",
+       "bilan": "",
+       "aReprendre": "",
+       "devoirs": "",
+       "notesProchaine": "",
+       "differenciation": "",
+       "updatedAt": 1798629912925
+      }
+     ]
+    },
+    {
+     "id": "slot-20270104-8",
      "disciplineId": "eps",
      "start": "14:30",
      "end": "15:10",
@@ -16237,7 +16473,7 @@
        "aReprendre": "",
        "devoirs": "",
        "notesProchaine": "",
-       "updatedAt": 1798536337218,
+       "updatedAt": 1798629912925,
        "id": "rj04eps",
        "disciplineId": "eps",
        "title": "EPS — Jeux collectifs : le béret / poule-renard-vipère (avec arbitrage)",
@@ -16262,17 +16498,21 @@
         }
        ],
        "materiel": "Fiche EPS « Le béret » et « Poule, renard, vipère » (schéma de terrain, rôles d'arbitres, sécurité, variables). Plots, dossards, un foulard (béret).",
-       "differenciation": "Rôles adaptés : un élève fatigué/à besoins devient arbitre ou compteur de points. Variables pour ajuster la difficulté (distances, nombre de chasseurs). On n'enlève jamais un élève du jeu."
+       "differenciation": "Rôles adaptés : un élève fatigué/à besoins devient arbitre ou compteur de points. Variables pour ajuster la difficulté (distances, nombre de chasseurs). On n'enlève jamais un élève du jeu.",
+       "leviers": "Arbitre : je ne lui confie qu'UNE chose à surveiller (les touches OU la prison). Je matérialise chaque zone avec des plots de couleur. Élève passif ou fatigué : rôle de compteur de points. Je rappelle la règle du plus fort avec un schéma simple."
       }
      ]
     },
     {
-     "id": "slot-20270104-10",
+     "id": "slot-20270104-rec2",
      "disciplineId": "recreation",
      "start": "15:10",
      "end": "15:40",
      "activities": [
       {
+       "id": "slot-20270104-rec2x",
+       "disciplineId": "recreation",
+       "title": "Récréation",
        "niveaux": [
         "classe"
        ],
@@ -16281,26 +16521,29 @@
        "progSequence": "",
        "progSeance": "",
        "progRef": "",
+       "objectif": "",
+       "competence": "",
+       "competenceRef": "",
        "organisation": [],
        "roleEnseignant": [],
+       "deroulement": [],
+       "materiel": "",
        "video": "",
        "depassement": "",
        "correction": "",
        "obstacles": "",
+       "leviers": "",
        "bilan": "",
        "aReprendre": "",
        "devoirs": "",
        "notesProchaine": "",
-       "updatedAt": 1798536337218,
-       "id": "rj04rec2",
-       "disciplineId": "recreation",
-       "title": "Récréation",
-       "deroulement": []
+       "differenciation": "",
+       "updatedAt": 1798629912925
       }
      ]
     },
     {
-     "id": "slot-20270104-11",
+     "id": "slot-20270104-9",
      "disciplineId": "autre",
      "start": "15:40",
      "end": "16:00",
@@ -16328,7 +16571,7 @@
        "aReprendre": "",
        "devoirs": "",
        "notesProchaine": "",
-       "updatedAt": 1798536337218,
+       "updatedAt": 1798629912925,
        "id": "rj04net",
        "disciplineId": "autre",
        "title": "Nettoyage et rangement de la classe",
@@ -16341,12 +16584,13 @@
          "label": "On range la classe — 10 min",
          "note": "« On prend 10 minutes pour remettre la classe en ordre après les vacances. »\n« Chacun range sa table, son casier, et met ses affaires à leur place. »\n« Les responsables du jour s'occupent des bacs de matériel et du coin lecture. »\n« On ramasse ce qui traîne par terre, on aligne les chaises. »\n« Merci : une classe bien rangée, c'est plus agréable pour travailler. »\n(on en profite pour trier les classeurs si besoin.)"
         }
-       ]
+       ],
+       "leviers": "Je nomme des responsables (bacs, coin lecture) pour que chacun ait une mission claire. Minuteur visuel de 10 min : « on range jusqu'à ce que le sablier soit fini »."
       }
      ]
     },
     {
-     "id": "slot-20270104-12",
+     "id": "slot-20270104-10",
      "disciplineId": "qlm",
      "start": "16:00",
      "end": "16:30",
@@ -16374,7 +16618,7 @@
        "aReprendre": "",
        "devoirs": "",
        "notesProchaine": "",
-       "updatedAt": 1798536337218,
+       "updatedAt": 1798629912925,
        "id": "rj04pays",
        "disciplineId": "qlm",
        "title": "Le pays du jour — Le Japon (on attaque l'Asie)",
@@ -16388,7 +16632,8 @@
          "note": "« Nouveau continent : on quitte l'Afrique, on part en ASIE ! Premier pays : le Japon. »\n« On ouvre le projet « Autour du monde », on regarde les photos du Japon. »\n« Le Japon est très loin à l'est, fait d'îles ; sa capitale est Tokyo. »\n« On y mange des sushis, on se salue en s'inclinant, le mont Fuji est un volcan célèbre. »\n« On lit la carte d'identité et la petite dictée du pays. »\n« On regardera la vidéo et on collera les affiches du Japon. »\n(je projette depuis l'onglet Projets → Asie → Japon ; affiches à coller : PDF fourni.)"
         }
        ],
-       "materiel": "Onglet Projets → « Autour du monde » → Asie → Japon (diaporama, carte d'identité, dictée, vidéo). Affiches du Japon à coller : PDF fourni."
+       "materiel": "Onglet Projets → « Autour du monde » → Asie → Japon (diaporama, carte d'identité, dictée, vidéo). Affiches du Japon à coller : PDF fourni.",
+       "leviers": "J'accroche avec ce qu'ils connaissent déjà (sushis, mangas, Pokémon) puis je situe sur le globe : « très loin, à l'EST, de l'autre côté de la Terre ». Carte d'identité lue ensemble, un repère à la fois."
       }
      ]
     }
